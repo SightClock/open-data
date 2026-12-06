@@ -1,0 +1,52 @@
+# CC BY 4.0 — SightClock — https://sightclock.com/en/data/ — generated 2026-12-06
+qid,attraction,city,adult_price,currency,ticket_label,checked,source_url
+Q64436,Arc de Triomphe,Paris,€16,EUR,Tarif (standard admission),2026-11-28,https://www.paris-arc-de-triomphe.fr/
+Q184407,Basilica of Saint-Denis,Paris,€17,EUR,Tarif (standard admission),2026-11-28,https://www.saint-denis-basilique.fr/
+Q28924,Catacombs of Paris,Paris,€31,EUR,"Full rate, audio guide included",2026-12-03,https://www.catacombes.paris.fr/en/visit/individual-rates
+Q243,Eiffel Tower,Paris,€36.70,EUR,The top — ticket with elevator access,2026-11-28,https://www.toureiffel.paris/en/rates-opening-times
+Q19675,Louvre,Paris,€32,EUR,Non-EEA visitor rate,2026-11-28,https://www.louvre.fr/en/visit/hours-admission
+Q23402,Musée d'Orsay,Paris,€16,EUR,"General admission, purchased online",2026-12-03,https://www.musee-orsay.fr/en/visit/rates
+Q2946,Palace of Versailles,Paris,€25,EUR,"Passport, low season rate (1 Nov–31 Mar)",2026-11-28,https://en.chateauversailles.fr/plan-your-visit/tickets-and-prices
+Q187840,Palais Garnier,Paris,€25,EUR,"Self-guided visit, adults (outside EEA)",2026-12-03,https://www.operadeparis.fr/en/visits/palais-garnier
+Q188856,Panthéon,Paris,€13,EUR,Tarif (standard admission),2026-11-28,https://www.paris-pantheon.fr/
+Q28785,Sacré-Cœur,Paris,Free,EUR,Free entry to the basilica (dome tour €8),2026-12-03,https://www.sacre-coeur-montmartre.com/en/homepage/
+Q193193,Sainte-Chapelle,Paris,€22,EUR,Tarif (standard admission),2026-11-28,https://www.sainte-chapelle.fr/
+Q131013,Acropolis of Athens,Athens,€30,EUR,"Full ticket, Acropolis and its Slopes",2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2384
+Q395367,Ancient Agora of Athens,Athens,€20,EUR,"Full ticket, site and museum of the Ancient Agora",2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2485
+Q208811,Panathenaic Stadium,Athens,€12,EUR,General admission (includes the Stadium Museum),2026-12-06,https://www.panathenaicstadium.gr/en/visit/
+Q384813,Temple of Athena Nike,Athens,€30,EUR,Acropolis ticket (combined; the temple is on the Acropolis),2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2384
+Q1123019,Temple of Olympian Zeus,Athens,€20,EUR,"Full ticket, Olympieio archaeological site",2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2488
+Q1227044,Theatre of Dionysus,Athens,€30,EUR,"Combined ticket, Acropolis and its Slopes (incl. South Slope)",2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2409
+Q573881,Basilica of San Lorenzo,Florence,€9,EUR,"Basilica complex: basilica, cloisters, treasury, Old Sacristy",2026-12-05,https://sanlorenzofirenze.it/info-visite/
+Q191739,Florence Cathedral,Florence,Free,EUR,"Cathedral entry is free (Dome, Bell Tower, Baptistery, Museum need a pass)",2026-12-05,https://duomo.firenze.it/en/713/tickets
+Q10855544,Galleria dell'Accademia,Florence,€20,EUR,Full price admission,2026-12-04,https://www.galleriaaccademiafirenze.it/en/tickets/
+Q911047,Palazzo Medici Riccardi,Florence,€10,EUR,"Full price, 2 Nov to 28 Feb",2026-12-04,https://www.palazzomediciriccardi.it/en/timetable-and-tickets/
+Q29286,Palazzo Pitti,Florence,€16,EUR,"Regular, bought on the day of the visit",2026-12-04,https://www.uffizi.it/en/tickets
+Q271928,Palazzo Vecchio,Florence,€18,EUR,"Museum, full price (Museo - intero)",2026-12-04,https://musefirenze.it/musei/museo-di-palazzo-vecchio/
+Q51177,Santa Croce,Florence,€10,EUR,"Full price, individual visitors",2026-12-04,https://www.santacroceopera.it/en/organise-your-visit/
+Q51175,Santa Maria Novella,Florence,€10,EUR,Full ticket,2026-12-04,https://www.smn.it/en/tickets/
+Q51252,Uffizi,Florence,€25,EUR,"Regular, bought on the day of the visit",2026-12-04,https://www.uffizi.it/en/tickets
+Q913058,Vasari Corridor,Florence,€43,EUR,"Uffizi + Vasari Corridor, bought on the day",2026-12-04,https://www.uffizi.it/en/tickets
+Q12512,St. Peter's Basilica,Rome,Free,EUR,Free entry to the basilica (dome ticketed separately),2026-12-03,https://www.basilicasanpietro.va/en/products/the-basilica
+Q182955,Vatican Museums,Rome,€20,EUR,Full entry ticket (without online booking),2026-11-28,https://www.museivaticani.va/content/museivaticani/en/organizza-visita/tariffe-e-biglietti.html
+Q165366,Anne Frank House,Amsterdam,€16.50,EUR,"Adult, incl. €1 booking fee (online only)",2026-12-03,https://www.annefrank.org/en/museum/tickets/
+Q190804,Rijksmuseum,Amsterdam,€25,EUR,Adults,2026-12-03,https://www.rijksmuseum.nl/en/visit
+Q1056152,Royal Palace of Amsterdam,Amsterdam,€13.50,EUR,Adults,2026-12-03,https://www.paleisamsterdam.nl/en/visit/
+Q224124,Van Gogh Museum,Amsterdam,€25,EUR,"Adults, from",2026-12-03,https://tickets.vangoghmuseum.com/en/tickets
+Q461371,Casa Batlló,Barcelona,€29,EUR,"General Visit, from (price varies by date)",2026-11-28,https://www.casabatllo.es/en/online-tickets/
+Q207870,La Pedrera,Barcelona,€29,EUR,General admission,2026-12-03,https://www.lapedrera.com/en/tickets/
+Q861252,Museu Nacional d'Art de Catalunya,Barcelona,€12,EUR,"General admission (collection, exhibitions, rooftop)",2026-12-03,https://www.museunacional.cat/en/opening-hours-and-prices
+Q212867,Park Güell,Barcelona,€18,EUR,General ticket,2026-11-28,https://parkguell.barcelona/en/planning-your-visit/prices-and-times
+Q48435,Sagrada Família,Barcelona,€26,EUR,"Sagrada Família, base price (audioguide app)",2026-11-28,https://sagradafamilia.org/en/prices
+Q908802,Santa Maria del Mar,Barcelona,€8,EUR,"Cultural visit (interior, galleries, crypt, towers, rooftops)",2026-12-03,https://www.santamariadelmar.barcelona/ca/horaris-i-tarifes/
+Q41225,Big Ben,London,£55,GBP,"Adult, guided Big Ben tour (tours from 1 August 2026)",2026-12-06,https://www.parliament.uk/visiting/visiting-and-tours/big-ben-tour/
+Q6373,British Museum,London,Free,GBP,Free entry (free timed ticket advised),2026-12-03,https://www.britishmuseum.org/visit
+Q42182,Buckingham Palace,London,£35,GBP,"Adult, State Rooms, summer 2027 (8 Jul-26 Sep), booked in advance",2026-12-06,https://www.rct.uk/visit/buckingham-palace
+Q160659,London Eye,London,£29,GBP,"Standard, online from (walk-up £39)",2026-12-03,https://www.londoneye.com/tickets-and-prices/entry-tickets/
+Q173882,St Paul's Cathedral,London,£27,GBP,"Adults 18+, Mon-Sat sightseeing",2026-12-03,https://www.stpauls.co.uk/ticket-types-and-prices
+Q18536,The Shard,London,£28,GBP,"Standard (13+), from",2026-12-03,https://www.theviewfromtheshard.com/ticket-types/
+Q62378,Tower of London,London,£38,GBP,"Adult (18-64), day ticket",2026-12-03,https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/
+Q5933,Westminster Abbey,London,£32,GBP,"Adults, general admission",2026-12-03,https://www.westminster-abbey.org/visit-us/opening-times-and-prices/
+Q9188,Empire State Building,New York,US$46,USD,"86th Floor Observation Deck, from (price varies by date)",2026-12-05,https://www.esbnyc.com/buy-tickets
+Q160236,Metropolitan Museum of Art,New York,US$30,USD,"General admission, adults",2026-12-05,https://www.metmuseum.org/plan-your-visit
+Q9202,Statue of Liberty,New York,US$26,USD,"Ferry ticket, adult 13+ (no entrance fee; ferry required)",2026-12-05,https://www.nps.gov/stli/planyourvisit/fees.htm

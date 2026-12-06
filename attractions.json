@@ -1,0 +1,1014 @@
+{
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "SightClock",
+  "source_notes": [
+    "Online interest index: English Wikipedia page views (CC0); a proxy for attention, not visitor numbers.",
+    "When-to-go score: editorial score from online interest, weather fit and public holidays; not a measurement of crowding.",
+    "Climate normals: NOAA GHCN-Daily (public domain); averages, not a forecast.",
+    "Official prices: observed manually on official websites; facts only (amount, currency, ticket label, date, URL)."
+  ],
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-06T13:52:36.142Z",
+  "data": [
+    {
+      "qid": "Q64436",
+      "name": "Arc de Triomphe",
+      "city": "Paris",
+      "country": "France",
+      "url": "https://sightclock.com/en/france/paris/arc-de-triomphe/",
+      "lat": 48.87378,
+      "lon": 2.29504
+    },
+    {
+      "qid": "Q184407",
+      "name": "Basilica of Saint-Denis",
+      "city": "Paris",
+      "country": "France",
+      "url": "https://sightclock.com/en/france/paris/basilica-of-saint-denis/",
+      "lat": 48.93556,
+      "lon": 2.35972
+    },
+    {
+      "qid": "Q28924",
+      "name": "Catacombs of Paris",
+      "city": "Paris",
+      "country": "France",
+      "url": "https://sightclock.com/en/france/paris/catacombs-of-paris/",
+      "lat": 48.83397,
+      "lon": 2.33245
+    },
+    {
+      "qid": "Q243",
+      "name": "Eiffel Tower",
+      "city": "Paris",
+      "country": "France",
+      "url": "https://sightclock.com/en/france/paris/eiffel-tower/",
+      "lat": 48.8583,
+      "lon": 2.29448
+    },
+    {
+      "qid": "Q19675",
+      "name": "Louvre",
+      "city": "Paris",
+      "country": "France",
+      "url": "https://sightclock.com/en/france/paris/louvre/",
+      "lat": 48.86111,
+      "lon": 2.33583
+    },
+    {
+      "qid": "Q23402",
+      "name": "Musée d'Orsay",
+      "city": "Paris",
+      "country": "France",
+      "url": "https://sightclock.com/en/france/paris/musee-dorsay/",
+      "lat": 48.85997,
+      "lon": 2.32653
+    },
+    {
+      "qid": "Q2981",
+      "name": "Notre-Dame de Paris",
+      "city": "Paris",
+      "country": "France",
+      "url": "https://sightclock.com/en/france/paris/notre-dame-de-paris/",
+      "lat": 48.853,
+      "lon": 2.3498
+    },
+    {
+      "qid": "Q2946",
+      "name": "Palace of Versailles",
+      "city": "Paris",
+      "country": "France",
+      "url": "https://sightclock.com/en/france/paris/palace-of-versailles/",
+      "lat": 48.80472,
+      "lon": 2.12028
+    },
+    {
+      "qid": "Q187840",
+      "name": "Palais Garnier",
+      "city": "Paris",
+      "country": "France",
+      "url": "https://sightclock.com/en/france/paris/palais-garnier/",
+      "lat": 48.87194,
+      "lon": 2.33167
+    },
+    {
+      "qid": "Q188856",
+      "name": "Panthéon",
+      "city": "Paris",
+      "country": "France",
+      "url": "https://sightclock.com/en/france/paris/pantheon/",
+      "lat": 48.8462,
+      "lon": 2.34611
+    },
+    {
+      "qid": "Q311",
+      "name": "Père Lachaise Cemetery",
+      "city": "Paris",
+      "country": "France",
+      "url": "https://sightclock.com/en/france/paris/pere-lachaise-cemetery/",
+      "lat": 48.86111,
+      "lon": 2.39417
+    },
+    {
+      "qid": "Q189503",
+      "name": "Place de la Concorde",
+      "city": "Paris",
+      "country": "France",
+      "url": "https://sightclock.com/en/france/paris/place-de-la-concorde/",
+      "lat": 48.86563,
+      "lon": 2.32124
+    },
+    {
+      "qid": "Q28785",
+      "name": "Sacré-Cœur",
+      "city": "Paris",
+      "country": "France",
+      "url": "https://sightclock.com/en/france/paris/sacre-coeur/",
+      "lat": 48.88665,
+      "lon": 2.34295
+    },
+    {
+      "qid": "Q193193",
+      "name": "Sainte-Chapelle",
+      "city": "Paris",
+      "country": "France",
+      "url": "https://sightclock.com/en/france/paris/sainte-chapelle/",
+      "lat": 48.85537,
+      "lon": 2.34503
+    },
+    {
+      "qid": "Q13205",
+      "name": "Stade de France",
+      "city": "Paris",
+      "country": "France",
+      "url": "https://sightclock.com/en/france/paris/stade-de-france/",
+      "lat": 48.92444,
+      "lon": 2.36
+    },
+    {
+      "qid": "Q421084",
+      "name": "Acropolis Museum",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/acropolis-museum/",
+      "lat": 37.96842,
+      "lon": 23.72847
+    },
+    {
+      "qid": "Q131013",
+      "name": "Acropolis of Athens",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/acropolis-of-athens/",
+      "lat": 37.97167,
+      "lon": 23.72611
+    },
+    {
+      "qid": "Q15284032",
+      "name": "Agia Sophia Stadium",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/agia-sophia-stadium/",
+      "lat": 38.03715,
+      "lon": 23.74154
+    },
+    {
+      "qid": "Q395367",
+      "name": "Ancient Agora of Athens",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/ancient-agora-of-athens/",
+      "lat": 37.975,
+      "lon": 23.7225
+    },
+    {
+      "qid": "Q981372",
+      "name": "Metropolitan Cathedral of Athens",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/metropolitan-cathedral-of-athens/",
+      "lat": 37.97528,
+      "lon": 23.73
+    },
+    {
+      "qid": "Q637187",
+      "name": "National Archaeological Museum",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/national-archaeological-museum/",
+      "lat": 37.98917,
+      "lon": 23.73222
+    },
+    {
+      "qid": "Q7084890",
+      "name": "Old Royal Palace",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/old-royal-palace/",
+      "lat": 37.97528,
+      "lon": 23.73694
+    },
+    {
+      "qid": "Q208811",
+      "name": "Panathenaic Stadium",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/panathenaic-stadium/",
+      "lat": 37.96833,
+      "lon": 23.74111
+    },
+    {
+      "qid": "Q384813",
+      "name": "Temple of Athena Nike",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/temple-of-athena-nike/",
+      "lat": 37.9715,
+      "lon": 23.7249
+    },
+    {
+      "qid": "Q1123019",
+      "name": "Temple of Olympian Zeus",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/temple-of-olympian-zeus/",
+      "lat": 37.96937,
+      "lon": 23.73308
+    },
+    {
+      "qid": "Q1227044",
+      "name": "Theatre of Dionysus",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/theatre-of-dionysus/",
+      "lat": 37.9704,
+      "lon": 23.72778
+    },
+    {
+      "qid": "Q573881",
+      "name": "Basilica of San Lorenzo",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/basilica-of-san-lorenzo/",
+      "lat": 43.775,
+      "lon": 11.25389
+    },
+    {
+      "qid": "Q732511",
+      "name": "Florence Baptistery",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/florence-baptistery/",
+      "lat": 43.77306,
+      "lon": 11.255
+    },
+    {
+      "qid": "Q191739",
+      "name": "Florence Cathedral",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/florence-cathedral/",
+      "lat": 43.77306,
+      "lon": 11.25694
+    },
+    {
+      "qid": "Q10855544",
+      "name": "Galleria dell'Accademia",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/galleria-dellaccademia/",
+      "lat": 43.77694,
+      "lon": 11.25889
+    },
+    {
+      "qid": "Q911047",
+      "name": "Palazzo Medici Riccardi",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/palazzo-medici-riccardi/",
+      "lat": 43.77529,
+      "lon": 11.25599
+    },
+    {
+      "qid": "Q29286",
+      "name": "Palazzo Pitti",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/palazzo-pitti/",
+      "lat": 43.76515,
+      "lon": 11.25001
+    },
+    {
+      "qid": "Q271928",
+      "name": "Palazzo Vecchio",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/palazzo-vecchio/",
+      "lat": 43.76944,
+      "lon": 11.25611
+    },
+    {
+      "qid": "Q849846",
+      "name": "Piazza della Signoria",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/piazza-della-signoria/",
+      "lat": 43.76972,
+      "lon": 11.25556
+    },
+    {
+      "qid": "Q1348158",
+      "name": "Piazzale Michelangelo",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/piazzale-michelangelo/",
+      "lat": 43.76292,
+      "lon": 11.26516
+    },
+    {
+      "qid": "Q208633",
+      "name": "Ponte Vecchio",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/ponte-vecchio/",
+      "lat": 43.76799,
+      "lon": 11.25319
+    },
+    {
+      "qid": "Q51177",
+      "name": "Santa Croce",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/santa-croce/",
+      "lat": 43.76845,
+      "lon": 11.26274
+    },
+    {
+      "qid": "Q51175",
+      "name": "Santa Maria Novella",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/santa-maria-novella/",
+      "lat": 43.7743,
+      "lon": 11.24937
+    },
+    {
+      "qid": "Q51252",
+      "name": "Uffizi",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/uffizi/",
+      "lat": 43.76833,
+      "lon": 11.25528
+    },
+    {
+      "qid": "Q913058",
+      "name": "Vasari Corridor",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/vasari-corridor/",
+      "lat": 43.769,
+      "lon": 11.25638
+    },
+    {
+      "qid": "Q189417",
+      "name": "Appian Way",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/appian-way/",
+      "lat": 41.84139,
+      "lon": 12.5325
+    },
+    {
+      "qid": "Q486382",
+      "name": "Castel Sant'Angelo",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/castel-santangelo/",
+      "lat": 41.90304,
+      "lon": 12.46631
+    },
+    {
+      "qid": "Q10285",
+      "name": "Colosseum",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/colosseum/",
+      "lat": 41.89028,
+      "lon": 12.49222
+    },
+    {
+      "qid": "Q841506",
+      "name": "Galleria Borghese",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/galleria-borghese/",
+      "lat": 41.91421,
+      "lon": 12.49214
+    },
+    {
+      "qid": "Q99309",
+      "name": "Pantheon",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/pantheon/",
+      "lat": 41.89861,
+      "lon": 12.47695
+    },
+    {
+      "qid": "Q180212",
+      "name": "Roman Forum",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/roman-forum/",
+      "lat": 41.8922,
+      "lon": 12.4852
+    },
+    {
+      "qid": "Q2943",
+      "name": "Sistine Chapel",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/sistine-chapel/",
+      "lat": 41.90296,
+      "lon": 12.45443
+    },
+    {
+      "qid": "Q159884",
+      "name": "Stadio Olimpico",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/stadio-olimpico/",
+      "lat": 41.93389,
+      "lon": 12.45472
+    },
+    {
+      "qid": "Q12512",
+      "name": "St. Peter's Basilica",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/st-peters-basilica/",
+      "lat": 41.90222,
+      "lon": 12.45342
+    },
+    {
+      "qid": "Q185382",
+      "name": "Trevi Fountain",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/trevi-fountain/",
+      "lat": 41.90093,
+      "lon": 12.48331
+    },
+    {
+      "qid": "Q182955",
+      "name": "Vatican Museums",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/vatican-museums/",
+      "lat": 41.90639,
+      "lon": 12.45444
+    },
+    {
+      "qid": "Q506234",
+      "name": "Victor Emmanuel II Monument",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/victor-emmanuel-ii-monument/",
+      "lat": 41.89472,
+      "lon": 12.48306
+    },
+    {
+      "qid": "Q165366",
+      "name": "Anne Frank House",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/anne-frank-house/",
+      "lat": 52.37515,
+      "lon": 4.88404
+    },
+    {
+      "qid": "Q1350750",
+      "name": "Basilica of Saint Nicholas",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/basilica-of-saint-nicholas/",
+      "lat": 52.37653,
+      "lon": 4.90111
+    },
+    {
+      "qid": "Q849957",
+      "name": "Concertgebouw",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/concertgebouw/",
+      "lat": 52.35631,
+      "lon": 4.87908
+    },
+    {
+      "qid": "Q839050",
+      "name": "Dam Square",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/dam-square/",
+      "lat": 52.37306,
+      "lon": 4.89278
+    },
+    {
+      "qid": "Q207109",
+      "name": "Johan Cruyff Arena",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/johan-cruyff-arena/",
+      "lat": 52.31417,
+      "lon": 4.94194
+    },
+    {
+      "qid": "Q1409805",
+      "name": "Leidseplein",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/leidseplein/",
+      "lat": 52.36413,
+      "lon": 4.88297
+    },
+    {
+      "qid": "Q503319",
+      "name": "Olympic Stadium",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/olympic-stadium/",
+      "lat": 52.34342,
+      "lon": 4.85419
+    },
+    {
+      "qid": "Q623558",
+      "name": "Oude Kerk",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/oude-kerk/",
+      "lat": 52.37417,
+      "lon": 4.89806
+    },
+    {
+      "qid": "Q1853707",
+      "name": "Portuguese Synagogue",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/portuguese-synagogue/",
+      "lat": 52.3675,
+      "lon": 4.90528
+    },
+    {
+      "qid": "Q190804",
+      "name": "Rijksmuseum",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/rijksmuseum/",
+      "lat": 52.36,
+      "lon": 4.88528
+    },
+    {
+      "qid": "Q1056152",
+      "name": "Royal Palace of Amsterdam",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/royal-palace-of-amsterdam/",
+      "lat": 52.37317,
+      "lon": 4.89136
+    },
+    {
+      "qid": "Q924335",
+      "name": "Stedelijk Museum Amsterdam",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/stedelijk-museum-amsterdam/",
+      "lat": 52.35778,
+      "lon": 4.87972
+    },
+    {
+      "qid": "Q224124",
+      "name": "Van Gogh Museum",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/van-gogh-museum/",
+      "lat": 52.35833,
+      "lon": 4.88111
+    },
+    {
+      "qid": "Q1419691",
+      "name": "Vondelpark",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/vondelpark/",
+      "lat": 52.35694,
+      "lon": 4.86639
+    },
+    {
+      "qid": "Q1130722",
+      "name": "Westerkerk",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/westerkerk/",
+      "lat": 52.3745,
+      "lon": 4.8839
+    },
+    {
+      "qid": "Q631075",
+      "name": "Arc de Triomf",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/arc-de-triomf/",
+      "lat": 41.39111,
+      "lon": 2.18056
+    },
+    {
+      "qid": "Q17155",
+      "name": "Barcelona Cathedral",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/barcelona-cathedral/",
+      "lat": 41.38389,
+      "lon": 2.17639
+    },
+    {
+      "qid": "Q159848",
+      "name": "Camp Nou",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/camp-nou/",
+      "lat": 41.38083,
+      "lon": 2.12278
+    },
+    {
+      "qid": "Q461371",
+      "name": "Casa Batlló",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/casa-batllo/",
+      "lat": 41.39158,
+      "lon": 2.16492
+    },
+    {
+      "qid": "Q746333",
+      "name": "Casa Vicens",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/casa-vicens/",
+      "lat": 41.40349,
+      "lon": 2.15064
+    },
+    {
+      "qid": "Q207870",
+      "name": "La Pedrera",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/la-pedrera/",
+      "lat": 41.39528,
+      "lon": 2.16167
+    },
+    {
+      "qid": "Q861252",
+      "name": "Museu Nacional d'Art de Catalunya",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/museu-nacional-dart-de-catalunya/",
+      "lat": 41.36833,
+      "lon": 2.15331
+    },
+    {
+      "qid": "Q327940",
+      "name": "Palau de la Música Catalana",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/palau-de-la-musica-catalana/",
+      "lat": 41.38767,
+      "lon": 2.17528
+    },
+    {
+      "qid": "Q597051",
+      "name": "Palau Güell",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/palau-guell/",
+      "lat": 41.37882,
+      "lon": 2.17439
+    },
+    {
+      "qid": "Q301135",
+      "name": "Parc de la Ciutadella",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/parc-de-la-ciutadella/",
+      "lat": 41.38811,
+      "lon": 2.18752
+    },
+    {
+      "qid": "Q212867",
+      "name": "Park Güell",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/park-guell/",
+      "lat": 41.41361,
+      "lon": 2.15278
+    },
+    {
+      "qid": "Q48435",
+      "name": "Sagrada Família",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/sagrada-familia/",
+      "lat": 41.40369,
+      "lon": 2.17433
+    },
+    {
+      "qid": "Q908802",
+      "name": "Santa Maria del Mar",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/santa-maria-del-mar/",
+      "lat": 41.38361,
+      "lon": 2.18194
+    },
+    {
+      "qid": "Q1189293",
+      "name": "Temple Expiatori del Sagrat Cor",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/temple-expiatori-del-sagrat-cor/",
+      "lat": 41.42207,
+      "lon": 2.11886
+    },
+    {
+      "qid": "Q336246",
+      "name": "Torre Glòries",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/torre-glories/",
+      "lat": 41.40349,
+      "lon": 2.18952
+    },
+    {
+      "qid": "Q41225",
+      "name": "Big Ben",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://sightclock.com/en/united-kingdom/london/big-ben/",
+      "lat": 51.50067,
+      "lon": -0.12457
+    },
+    {
+      "qid": "Q6373",
+      "name": "British Museum",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://sightclock.com/en/united-kingdom/london/british-museum/",
+      "lat": 51.51944,
+      "lon": -0.12694
+    },
+    {
+      "qid": "Q42182",
+      "name": "Buckingham Palace",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://sightclock.com/en/united-kingdom/london/buckingham-palace/",
+      "lat": 51.501,
+      "lon": -0.142
+    },
+    {
+      "qid": "Q565521",
+      "name": "Clarence House",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://sightclock.com/en/united-kingdom/london/clarence-house/",
+      "lat": 51.504,
+      "lon": -0.1385
+    },
+    {
+      "qid": "Q130206",
+      "name": "London Bridge",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://sightclock.com/en/united-kingdom/london/london-bridge/",
+      "lat": 51.50806,
+      "lon": -0.08778
+    },
+    {
+      "qid": "Q160659",
+      "name": "London Eye",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://sightclock.com/en/united-kingdom/london/london-eye/",
+      "lat": 51.50333,
+      "lon": -0.11972
+    },
+    {
+      "qid": "Q193639",
+      "name": "Royal Albert Hall",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://sightclock.com/en/united-kingdom/london/royal-albert-hall/",
+      "lat": 51.50105,
+      "lon": -0.17748
+    },
+    {
+      "qid": "Q173882",
+      "name": "St Paul's Cathedral",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://sightclock.com/en/united-kingdom/london/st-pauls-cathedral/",
+      "lat": 51.51378,
+      "lon": -0.09831
+    },
+    {
+      "qid": "Q18536",
+      "name": "The Shard",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://sightclock.com/en/united-kingdom/london/the-shard/",
+      "lat": 51.50444,
+      "lon": -0.08667
+    },
+    {
+      "qid": "Q55074091",
+      "name": "Tottenham Hotspur Stadium",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://sightclock.com/en/united-kingdom/london/tottenham-hotspur-stadium/",
+      "lat": 51.60444,
+      "lon": -0.06639
+    },
+    {
+      "qid": "Q83125",
+      "name": "Tower Bridge",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://sightclock.com/en/united-kingdom/london/tower-bridge/",
+      "lat": 51.50556,
+      "lon": -0.07528
+    },
+    {
+      "qid": "Q62378",
+      "name": "Tower of London",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://sightclock.com/en/united-kingdom/london/tower-of-london/",
+      "lat": 51.5082,
+      "lon": -0.0762
+    },
+    {
+      "qid": "Q129143",
+      "name": "Trafalgar Square",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://sightclock.com/en/united-kingdom/london/trafalgar-square/",
+      "lat": 51.50806,
+      "lon": -0.12806
+    },
+    {
+      "qid": "Q128468",
+      "name": "Wembley Stadium",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://sightclock.com/en/united-kingdom/london/wembley-stadium/",
+      "lat": 51.55556,
+      "lon": -0.27944
+    },
+    {
+      "qid": "Q5933",
+      "name": "Westminster Abbey",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://sightclock.com/en/united-kingdom/london/westminster-abbey/",
+      "lat": 51.4994,
+      "lon": -0.12737
+    },
+    {
+      "qid": "Q217717",
+      "name": "American Museum of Natural History",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/american-museum-of-natural-history/",
+      "lat": 40.78083,
+      "lon": -73.97444
+    },
+    {
+      "qid": "Q125006",
+      "name": "Brooklyn Bridge",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/brooklyn-bridge/",
+      "lat": 40.70567,
+      "lon": -73.99633
+    },
+    {
+      "qid": "Q160409",
+      "name": "Central Park",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/central-park/",
+      "lat": 40.7825,
+      "lon": -73.96611
+    },
+    {
+      "qid": "Q9188",
+      "name": "Empire State Building",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/empire-state-building/",
+      "lat": 40.74833,
+      "lon": -73.98556
+    },
+    {
+      "qid": "Q843869",
+      "name": "High Line",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/high-line/",
+      "lat": 40.7483,
+      "lon": -74.005
+    },
+    {
+      "qid": "Q160236",
+      "name": "Metropolitan Museum of Art",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/metropolitan-museum-of-art/",
+      "lat": 40.77944,
+      "lon": -73.96333
+    },
+    {
+      "qid": "Q188740",
+      "name": "Museum of Modern Art",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/museum-of-modern-art/",
+      "lat": 40.76145,
+      "lon": -73.97761
+    },
+    {
+      "qid": "Q1136137",
+      "name": "National September 11 Memorial & Museum",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/national-september-11-memorial-museum/",
+      "lat": 40.71139,
+      "lon": -74.01361
+    },
+    {
+      "qid": "Q11245",
+      "name": "One World Trade Center",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/one-world-trade-center/",
+      "lat": 40.713,
+      "lon": -74.0135
+    },
+    {
+      "qid": "Q11277",
+      "name": "Rockefeller Center",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/rockefeller-center/",
+      "lat": 40.75861,
+      "lon": -73.97919
+    },
+    {
+      "qid": "Q201469",
+      "name": "Solomon R. Guggenheim Museum",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/solomon-r-guggenheim-museum/",
+      "lat": 40.78306,
+      "lon": -73.95889
+    },
+    {
+      "qid": "Q9202",
+      "name": "Statue of Liberty",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/statue-of-liberty/",
+      "lat": 40.68921,
+      "lon": -74.04443
+    },
+    {
+      "qid": "Q11259",
+      "name": "Times Square",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/times-square/",
+      "lat": 40.7575,
+      "lon": -73.98583
+    },
+    {
+      "qid": "Q753529",
+      "name": "Yankee Stadium",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/yankee-stadium/",
+      "lat": 40.82957,
+      "lon": -73.92639
+    }
+  ]
+}
