@@ -5,11 +5,11 @@
   "source_notes": [
     "Online interest index: English Wikipedia page views (CC0); a proxy for attention, not visitor numbers.",
     "When-to-go score: editorial score from online interest, weather fit and public holidays; not a measurement of crowding.",
-    "Climate normals: NOAA GHCN-Daily (public domain); averages, not a forecast.",
+    "Climate normals: NOAA GHCN-Daily or, where it has no complete record, NOAA Global Summary of the Day (both public domain); averages, not a forecast.",
     "Official prices: observed manually on official websites; facts only (amount, currency, ticket label, date, URL)."
   ],
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-12T18:00:06.025Z",
+  "generated_at": "2026-12-13T17:57:14.642Z",
   "data": [
     {
       "qid": "Q371908",
@@ -30,6 +30,24 @@
       "lon": 16.2653
     },
     {
+      "qid": "Q693869",
+      "name": "Augustinian Church",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/augustinian-church/",
+      "lat": 48.20567,
+      "lon": 16.3677
+    },
+    {
+      "qid": "Q304037",
+      "name": "Austrian National Library",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/austrian-national-library/",
+      "lat": 48.20538,
+      "lon": 16.36528
+    },
+    {
       "qid": "Q211818",
       "name": "Belvedere",
       "city": "Vienna",
@@ -39,6 +57,33 @@
       "lon": 16.38052
     },
     {
+      "qid": "Q308720",
+      "name": "Burgtheater",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/burgtheater/",
+      "lat": 48.21028,
+      "lon": 16.36139
+    },
+    {
+      "qid": "Q697944",
+      "name": "Capuchin Church",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/capuchin-church/",
+      "lat": 48.20572,
+      "lon": 16.36995
+    },
+    {
+      "qid": "Q675964",
+      "name": "DC Towers",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/dc-towers/",
+      "lat": 48.23161,
+      "lon": 16.41356
+    },
+    {
       "qid": "Q185741",
       "name": "Ernst-Happel-Stadion",
       "city": "Vienna",
@@ -46,6 +91,51 @@
       "url": "https://sightclock.com/en/austria/vienna/ernst-happel-stadion/",
       "lat": 48.20722,
       "lon": 16.42083
+    },
+    {
+      "qid": "Q696476",
+      "name": "Franz Horr Stadium",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/franz-horr-stadium/",
+      "lat": 48.16231,
+      "lon": 16.38669
+    },
+    {
+      "qid": "Q689043",
+      "name": "Gartenpalais Liechtenstein",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/gartenpalais-liechtenstein/",
+      "lat": 48.2225,
+      "lon": 16.3594
+    },
+    {
+      "qid": "Q460607",
+      "name": "Haus des Meeres",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/haus-des-meeres/",
+      "lat": 48.1977,
+      "lon": 16.3529
+    },
+    {
+      "qid": "Q700128",
+      "name": "Heldenplatz",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/heldenplatz/",
+      "lat": 48.20628,
+      "lon": 16.36376
+    },
+    {
+      "qid": "Q3785350",
+      "name": "Herzgruft",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/herzgruft/",
+      "lat": 48.20572,
+      "lon": 16.36722
     },
     {
       "qid": "Q46242",
@@ -66,6 +156,24 @@
       "lon": 16.36972
     },
     {
+      "qid": "Q317701",
+      "name": "Imperial Treasury",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/imperial-treasury/",
+      "lat": 48.20657,
+      "lon": 16.36542
+    },
+    {
+      "qid": "Q869983",
+      "name": "Judenplatz Holocaust Memorial",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/judenplatz-holocaust-memorial/",
+      "lat": 48.21165,
+      "lon": 16.36942
+    },
+    {
       "qid": "Q408847",
       "name": "Karlskirche",
       "city": "Vienna",
@@ -82,6 +190,51 @@
       "url": "https://sightclock.com/en/austria/vienna/kunsthistorisches-museum/",
       "lat": 48.20388,
       "lon": 16.3616
+    },
+    {
+      "qid": "Q688468",
+      "name": "Minoritenkirche",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/minoritenkirche/",
+      "lat": 48.20972,
+      "lon": 16.36389
+    },
+    {
+      "qid": "Q700751",
+      "name": "Museum of Military History",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/museum-of-military-history/",
+      "lat": 48.18536,
+      "lon": 16.38739
+    },
+    {
+      "qid": "Q688704",
+      "name": "Natural History Museum (Vienna)",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/natural-history-museum-vienna/",
+      "lat": 48.20513,
+      "lon": 16.35993
+    },
+    {
+      "qid": "Q693884",
+      "name": "Peterskirche",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/peterskirche/",
+      "lat": 48.20944,
+      "lon": 16.37
+    },
+    {
+      "qid": "Q688614",
+      "name": "Plague Column",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/plague-column/",
+      "lat": 48.20872,
+      "lon": 16.3698
     },
     {
       "qid": "Q264752",
@@ -102,6 +255,15 @@
       "lon": 16.31227
     },
     {
+      "qid": "Q752283",
+      "name": "Schönbrunn Zoo",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/schonbrunn-zoo/",
+      "lat": 48.18222,
+      "lon": 16.3025
+    },
+    {
       "qid": "Q265129",
       "name": "Secession Building",
       "city": "Vienna",
@@ -111,6 +273,33 @@
       "lon": 16.36593
     },
     {
+      "qid": "Q177008",
+      "name": "Soviet War Memorial",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/soviet-war-memorial/",
+      "lat": 48.19802,
+      "lon": 16.37634
+    },
+    {
+      "qid": "Q701662",
+      "name": "Stephansplatz",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/stephansplatz/",
+      "lat": 48.2084,
+      "lon": 16.3725
+    },
+    {
+      "qid": "Q695321",
+      "name": "St. Marx Cemetery",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/st-marx-cemetery/",
+      "lat": 48.18278,
+      "lon": 16.40167
+    },
+    {
       "qid": "Q5943",
       "name": "St. Stephen's Cathedral",
       "city": "Vienna",
@@ -118,6 +307,15 @@
       "url": "https://sightclock.com/en/austria/vienna/st-stephens-cathedral/",
       "lat": 48.20843,
       "lon": 16.37326
+    },
+    {
+      "qid": "Q374336",
+      "name": "Theater an der Wien",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/theater-an-der-wien/",
+      "lat": 48.19968,
+      "lon": 16.36393
     },
     {
       "qid": "Q240744",
@@ -136,15 +334,6 @@
       "url": "https://sightclock.com/en/austria/vienna/vienna-state-opera/",
       "lat": 48.20333,
       "lon": 16.36917
-    },
-    {
-      "qid": "Q871525",
-      "name": "Vindobona",
-      "city": "Vienna",
-      "country": "Austria",
-      "url": "https://sightclock.com/en/austria/vienna/vindobona/",
-      "lat": 48.21083,
-      "lon": 16.37028
     },
     {
       "qid": "Q254476",
@@ -172,6 +361,15 @@
       "url": "https://sightclock.com/en/austria/vienna/wiener-stadthalle/",
       "lat": 48.20231,
       "lon": 16.33244
+    },
+    {
+      "qid": "Q3487269",
+      "name": "Wurstelprater",
+      "city": "Vienna",
+      "country": "Austria",
+      "url": "https://sightclock.com/en/austria/vienna/wurstelprater/",
+      "lat": 48.2147,
+      "lon": 16.4022
     },
     {
       "qid": "Q204871",
@@ -478,15 +676,6 @@
       "url": "https://sightclock.com/en/france/paris/louvre-palace/",
       "lat": 48.86103,
       "lon": 2.33589
-    },
-    {
-      "qid": "Q270273",
-      "name": "Lutetia",
-      "city": "Paris",
-      "country": "France",
-      "url": "https://sightclock.com/en/france/paris/lutetia/",
-      "lat": 48.85472,
-      "lon": 2.3475
     },
     {
       "qid": "Q329852",
@@ -1749,6 +1938,24 @@
       "lon": 12.5325
     },
     {
+      "qid": "Q623612",
+      "name": "Ara Pacis",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/ara-pacis/",
+      "lat": 41.90639,
+      "lon": 12.47555
+    },
+    {
+      "qid": "Q5786",
+      "name": "Arch of Constantine",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/arch-of-constantine/",
+      "lat": 41.88983,
+      "lon": 12.49061
+    },
+    {
       "qid": "Q723887",
       "name": "Arch of Titus",
       "city": "Rome",
@@ -1756,6 +1963,42 @@
       "url": "https://sightclock.com/en/italy/rome/arch-of-titus/",
       "lat": 41.89072,
       "lon": 12.48859
+    },
+    {
+      "qid": "Q371921",
+      "name": "Basilica of Maxentius",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/basilica-of-maxentius/",
+      "lat": 41.89194,
+      "lon": 12.48833
+    },
+    {
+      "qid": "Q502098",
+      "name": "Baths of Caracalla",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/baths-of-caracalla/",
+      "lat": 41.88026,
+      "lon": 12.49276
+    },
+    {
+      "qid": "Q836108",
+      "name": "Baths of Diocletian",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/baths-of-diocletian/",
+      "lat": 41.90278,
+      "lon": 12.49833
+    },
+    {
+      "qid": "Q333906",
+      "name": "Capitoline Museums",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/capitoline-museums/",
+      "lat": 41.89306,
+      "lon": 12.48278
     },
     {
       "qid": "Q486382",
@@ -1767,6 +2010,24 @@
       "lon": 12.46631
     },
     {
+      "qid": "Q741051",
+      "name": "Catacombs of Rome",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/catacombs-of-rome/",
+      "lat": 41.89444,
+      "lon": 12.49833
+    },
+    {
+      "qid": "Q719794",
+      "name": "Church of the Gesù",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/church-of-the-gesu/",
+      "lat": 41.89583,
+      "lon": 12.47972
+    },
+    {
       "qid": "Q207808",
       "name": "Circus Maximus",
       "city": "Rome",
@@ -1774,6 +2035,15 @@
       "url": "https://sightclock.com/en/italy/rome/circus-maximus/",
       "lat": 41.8859,
       "lon": 12.4857
+    },
+    {
+      "qid": "Q746102",
+      "name": "Cloaca Maxima",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/cloaca-maxima/",
+      "lat": 41.88889,
+      "lon": 12.48028
     },
     {
       "qid": "Q10285",
@@ -1785,6 +2055,24 @@
       "lon": 12.49222
     },
     {
+      "qid": "Q265384",
+      "name": "Column of Marcus Aurelius",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/column-of-marcus-aurelius/",
+      "lat": 41.90083,
+      "lon": 12.48
+    },
+    {
+      "qid": "Q622438",
+      "name": "Domus Aurea",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/domus-aurea/",
+      "lat": 41.89139,
+      "lon": 12.49528
+    },
+    {
       "qid": "Q841506",
       "name": "Galleria Borghese",
       "city": "Rome",
@@ -1792,6 +2080,24 @@
       "url": "https://sightclock.com/en/italy/rome/galleria-borghese/",
       "lat": 41.91421,
       "lon": 12.49214
+    },
+    {
+      "qid": "Q848394",
+      "name": "Lateran Palace",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/lateran-palace/",
+      "lat": 41.88667,
+      "lon": 12.50528
+    },
+    {
+      "qid": "Q770847",
+      "name": "Mausoleum of Augustus",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/mausoleum-of-augustus/",
+      "lat": 41.90611,
+      "lon": 12.47639
     },
     {
       "qid": "Q200642",
@@ -1812,6 +2118,33 @@
       "lon": 12.47695
     },
     {
+      "qid": "Q824997",
+      "name": "Piazza del Popolo",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/piazza-del-popolo/",
+      "lat": 41.91071,
+      "lon": 12.47632
+    },
+    {
+      "qid": "Q463400",
+      "name": "Piazza Navona",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/piazza-navona/",
+      "lat": 41.89871,
+      "lon": 12.47316
+    },
+    {
+      "qid": "Q223079",
+      "name": "Quirinal Palace",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/quirinal-palace/",
+      "lat": 41.9,
+      "lon": 12.4875
+    },
+    {
       "qid": "Q180212",
       "name": "Roman Forum",
       "city": "Rome",
@@ -1821,6 +2154,42 @@
       "lon": 12.4852
     },
     {
+      "qid": "Q1137391",
+      "name": "Santa Maria in Trastevere",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/santa-maria-in-trastevere/",
+      "lat": 41.88944,
+      "lon": 12.46972
+    },
+    {
+      "qid": "Q823685",
+      "name": "Santa Maria sopra Minerva",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/santa-maria-sopra-minerva/",
+      "lat": 41.89806,
+      "lon": 12.47833
+    },
+    {
+      "qid": "Q1465674",
+      "name": "Sant'Ignazio",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/santignazio/",
+      "lat": 41.89904,
+      "lon": 12.47973
+    },
+    {
+      "qid": "Q1768461",
+      "name": "Scala Sancta",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/scala-sancta/",
+      "lat": 41.88722,
+      "lon": 12.50694
+    },
+    {
       "qid": "Q2943",
       "name": "Sistine Chapel",
       "city": "Rome",
@@ -1828,6 +2197,15 @@
       "url": "https://sightclock.com/en/italy/rome/sistine-chapel/",
       "lat": 41.90296,
       "lon": 12.45443
+    },
+    {
+      "qid": "Q1348100",
+      "name": "Stadio Flaminio",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/stadio-flaminio/",
+      "lat": 41.92694,
+      "lon": 12.47222
     },
     {
       "qid": "Q159884",
@@ -1846,6 +2224,24 @@
       "url": "https://sightclock.com/en/italy/rome/st-peters-basilica/",
       "lat": 41.90222,
       "lon": 12.45342
+    },
+    {
+      "qid": "Q83425",
+      "name": "St. Peter's Square",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/st-peters-square/",
+      "lat": 41.90218,
+      "lon": 12.45724
+    },
+    {
+      "qid": "Q192784",
+      "name": "Trajan's Column",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/trajans-column/",
+      "lat": 41.89583,
+      "lon": 12.48417
     },
     {
       "qid": "Q185382",
@@ -1873,6 +2269,15 @@
       "url": "https://sightclock.com/en/italy/rome/victor-emmanuel-ii-monument/",
       "lat": 41.89472,
       "lon": 12.48306
+    },
+    {
+      "qid": "Q678313",
+      "name": "Villa Borghese gardens",
+      "city": "Rome",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/rome/villa-borghese-gardens/",
+      "lat": 41.91365,
+      "lon": 12.4851
     },
     {
       "qid": "Q52517",
@@ -2728,15 +3133,6 @@
       "url": "https://sightclock.com/en/portugal/lisbon/monument-of-the-discoveries/",
       "lat": 38.69368,
       "lon": -9.20569
-    },
-    {
-      "qid": "Q3781561",
-      "name": "Olisipo",
-      "city": "Lisbon",
-      "country": "Portugal",
-      "url": "https://sightclock.com/en/portugal/lisbon/olisipo/",
-      "lat": 38.71222,
-      "lon": -9.13397
     },
     {
       "qid": "Q1478288",
@@ -3666,6 +4062,96 @@
       "lon": 29.0111
     },
     {
+      "qid": "Q16471100",
+      "name": "At the Top",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "url": "https://sightclock.com/en/united-arab-emirates/dubai/at-the-top/",
+      "lat": 25.1975,
+      "lon": 55.27917
+    },
+    {
+      "qid": "Q12495",
+      "name": "Burj Khalifa",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "url": "https://sightclock.com/en/united-arab-emirates/dubai/burj-khalifa/",
+      "lat": 25.19722,
+      "lon": 55.27417
+    },
+    {
+      "qid": "Q2384491",
+      "name": "Dubai Fountain",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "url": "https://sightclock.com/en/united-arab-emirates/dubai/dubai-fountain/",
+      "lat": 25.19519,
+      "lon": 55.27506
+    },
+    {
+      "qid": "Q5310547",
+      "name": "Dubai Gold Souk",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "url": "https://sightclock.com/en/united-arab-emirates/dubai/dubai-gold-souk/",
+      "lat": 25.27167,
+      "lon": 55.29861
+    },
+    {
+      "qid": "Q3269086",
+      "name": "Dubai International Financial Centre",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "url": "https://sightclock.com/en/united-arab-emirates/dubai/dubai-international-financial-centre/",
+      "lat": 25.21417,
+      "lon": 55.28139
+    },
+    {
+      "qid": "Q2125281",
+      "name": "Dubai Museum",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "url": "https://sightclock.com/en/united-arab-emirates/dubai/dubai-museum/",
+      "lat": 25.26306,
+      "lon": 55.29722
+    },
+    {
+      "qid": "Q369338",
+      "name": "Dubai World Trade Centre",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "url": "https://sightclock.com/en/united-arab-emirates/dubai/dubai-world-trade-centre/",
+      "lat": 25.22558,
+      "lon": 55.28877
+    },
+    {
+      "qid": "Q1049027",
+      "name": "Jumeirah Emirates Towers Hotel",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "url": "https://sightclock.com/en/united-arab-emirates/dubai/jumeirah-emirates-towers-hotel/",
+      "lat": 25.2175,
+      "lon": 55.28194
+    },
+    {
+      "qid": "Q22948398",
+      "name": "Museum of the Future",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "url": "https://sightclock.com/en/united-arab-emirates/dubai/museum-of-the-future/",
+      "lat": 25.21912,
+      "lon": 55.2821
+    },
+    {
+      "qid": "Q7590104",
+      "name": "St. Mary's Catholic Church",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "url": "https://sightclock.com/en/united-arab-emirates/dubai/st-marys-catholic-church/",
+      "lat": 25.2405,
+      "lon": 55.31759
+    },
+    {
       "qid": "Q212834",
       "name": "20 Fenchurch Street",
       "city": "London",
@@ -4026,6 +4512,60 @@
       "lon": -0.12737
     },
     {
+      "qid": "Q2631268",
+      "name": "111 West 57th Street",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/111-west-57th-street/",
+      "lat": 40.76489,
+      "lon": -73.9775
+    },
+    {
+      "qid": "Q15264266",
+      "name": "30 Hudson Yards",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/30-hudson-yards/",
+      "lat": 40.75397,
+      "lon": -74.00075
+    },
+    {
+      "qid": "Q4635219",
+      "name": "33 Thomas Street",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/33-thomas-street/",
+      "lat": 40.71654,
+      "lon": -74.00592
+    },
+    {
+      "qid": "Q941908",
+      "name": "3 World Trade Center",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/3-world-trade-center/",
+      "lat": 40.71092,
+      "lon": -74.01161
+    },
+    {
+      "qid": "Q218305",
+      "name": "40 Wall Street",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/40-wall-street/",
+      "lat": 40.70694,
+      "lon": -74.00972
+    },
+    {
+      "qid": "Q233940",
+      "name": "432 Park Avenue",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/432-park-avenue/",
+      "lat": 40.76167,
+      "lon": -73.97194
+    },
+    {
       "qid": "Q270066",
       "name": "7 World Trade Center",
       "city": "New York",
@@ -4044,6 +4584,15 @@
       "lon": -73.97444
     },
     {
+      "qid": "Q609551",
+      "name": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/arthur-ashe-stadium/",
+      "lat": 40.74989,
+      "lon": -73.84703
+    },
+    {
       "qid": "Q125006",
       "name": "Brooklyn Bridge",
       "city": "New York",
@@ -4051,6 +4600,15 @@
       "url": "https://sightclock.com/en/united-states/new-york/brooklyn-bridge/",
       "lat": 40.70567,
       "lon": -73.99633
+    },
+    {
+      "qid": "Q865655",
+      "name": "Cathedral of St. John the Divine",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/cathedral-of-st-john-the-divine/",
+      "lat": 40.8036,
+      "lon": -73.9617
     },
     {
       "qid": "Q160409",
@@ -4080,6 +4638,24 @@
       "lon": -73.97572
     },
     {
+      "qid": "Q1072882",
+      "name": "Citi Field",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/citi-field/",
+      "lat": 40.75699,
+      "lon": -73.84578
+    },
+    {
+      "qid": "Q391243",
+      "name": "Citigroup Center",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/citigroup-center/",
+      "lat": 40.75861,
+      "lon": -73.97028
+    },
+    {
       "qid": "Q9188",
       "name": "Empire State Building",
       "city": "New York",
@@ -4087,6 +4663,60 @@
       "url": "https://sightclock.com/en/united-states/new-york/empire-state-building/",
       "lat": 40.74833,
       "lon": -73.98556
+    },
+    {
+      "qid": "Q28916452",
+      "name": "Fearless Girl",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/fearless-girl/",
+      "lat": 40.7067,
+      "lon": -74.0109
+    },
+    {
+      "qid": "Q745296",
+      "name": "Flushing Meadows–Corona Park",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/flushing-meadows-corona-park/",
+      "lat": 40.74375,
+      "lon": -73.84479
+    },
+    {
+      "qid": "Q682827",
+      "name": "Frick Collection",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/frick-collection/",
+      "lat": 40.77111,
+      "lon": -73.96722
+    },
+    {
+      "qid": "Q1025105",
+      "name": "Grant's Tomb",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/grants-tomb/",
+      "lat": 40.81344,
+      "lon": -73.96301
+    },
+    {
+      "qid": "Q239043",
+      "name": "Green-Wood Cemetery",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/green-wood-cemetery/",
+      "lat": 40.65241,
+      "lon": -73.99024
+    },
+    {
+      "qid": "Q859452",
+      "name": "Hearst Tower",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/hearst-tower/",
+      "lat": 40.76655,
+      "lon": -73.98361
     },
     {
       "qid": "Q843869",
@@ -4105,6 +4735,24 @@
       "url": "https://sightclock.com/en/united-states/new-york/madison-square-garden/",
       "lat": 40.7505,
       "lon": -73.99345
+    },
+    {
+      "qid": "Q125050",
+      "name": "Manhattan Bridge",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/manhattan-bridge/",
+      "lat": 40.70722,
+      "lon": -73.99083
+    },
+    {
+      "qid": "Q464482",
+      "name": "MetLife Building",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/metlife-building/",
+      "lat": 40.75333,
+      "lon": -73.97667
     },
     {
       "qid": "Q160236",
@@ -4134,6 +4782,15 @@
       "lon": -74.01361
     },
     {
+      "qid": "Q18398409",
+      "name": "One Vanderbilt",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/one-vanderbilt/",
+      "lat": 40.753,
+      "lon": -73.9785
+    },
+    {
       "qid": "Q11245",
       "name": "One World Trade Center",
       "city": "New York",
@@ -4143,6 +4800,15 @@
       "lon": -74.0135
     },
     {
+      "qid": "Q753437",
+      "name": "Radio City Music Hall",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/radio-city-music-hall/",
+      "lat": 40.75972,
+      "lon": -73.97917
+    },
+    {
       "qid": "Q11277",
       "name": "Rockefeller Center",
       "city": "New York",
@@ -4150,6 +4816,15 @@
       "url": "https://sightclock.com/en/united-states/new-york/rockefeller-center/",
       "lat": 40.75861,
       "lon": -73.97919
+    },
+    {
+      "qid": "Q737484",
+      "name": "Seagram Building",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/seagram-building/",
+      "lat": 40.75844,
+      "lon": -73.97214
     },
     {
       "qid": "Q201469",
@@ -4170,6 +4845,15 @@
       "lon": -74.04443
     },
     {
+      "qid": "Q624556",
+      "name": "St. Patrick's Cathedral",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/st-patricks-cathedral/",
+      "lat": 40.75861,
+      "lon": -73.97639
+    },
+    {
       "qid": "Q607212",
       "name": "Studio 54",
       "city": "New York",
@@ -4188,6 +4872,15 @@
       "lon": -73.98583
     },
     {
+      "qid": "Q866896",
+      "name": "Trinity Church",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/trinity-church/",
+      "lat": 40.70801,
+      "lon": -74.01221
+    },
+    {
       "qid": "Q868772",
       "name": "Trump Tower",
       "city": "New York",
@@ -4195,6 +4888,33 @@
       "url": "https://sightclock.com/en/united-states/new-york/trump-tower/",
       "lat": 40.7625,
       "lon": -73.97417
+    },
+    {
+      "qid": "Q1351288",
+      "name": "USS Intrepid",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/uss-intrepid/",
+      "lat": 40.7648,
+      "lon": -74.001
+    },
+    {
+      "qid": "Q125673",
+      "name": "Verrazzano–Narrows Bridge",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/verrazzano-narrows-bridge/",
+      "lat": 40.60639,
+      "lon": -74.04555
+    },
+    {
+      "qid": "Q217652",
+      "name": "Woolworth Building",
+      "city": "New York",
+      "country": "United States",
+      "url": "https://sightclock.com/en/united-states/new-york/woolworth-building/",
+      "lat": 40.7124,
+      "lon": -74.00822
     },
     {
       "qid": "Q753529",

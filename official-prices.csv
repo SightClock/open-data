@@ -1,17 +1,27 @@
-# CC BY 4.0 — SightClock — https://sightclock.com/en/data/ — generated 2026-12-12
+# CC BY 4.0 — SightClock — https://sightclock.com/en/data/ — generated 2026-12-13
 qid,attraction,city,adult_price,currency,ticket_label,checked,source_url
 Q371908,Albertina,Vienna,€20.90,EUR,Albertina admission,2026-12-10,https://www.albertina.at/besuch/tickets/
 Q17310225,Allianz Stadion,Vienna,€16,EUR,"Open combined tour: Allianz Stadion and Rapideum (90 min), full price",2026-12-10,https://www.skrapid.at/stadion/stadiontour/
+Q304037,Austrian National Library,Vienna,€12,EUR,"State Hall (Prunksaal), adults",2026-12-13,https://www.onb.ac.at/en/opening-hours/admission-fees
 Q211818,Belvedere,Vienna,€23,EUR,"Upper Belvedere admission, current-day price (varies by date)",2026-12-10,https://www.belvedere.at/en/visit/upper-belvedere
+Q308720,Burgtheater,Vienna,€12.50,EUR,"Guided tour of the Burgtheater, adults (German; English on selected dates)",2026-12-13,https://www.burgtheater.at/fuehrung-durch-das-burgtheater
+Q696476,Franz Horr Stadium,Vienna,€17,EUR,"Stadium tour with Austria museum, full price (age 19+)",2026-12-13,https://fk-austria.at/tickets/stadiontour-museum/stadiontour
+Q460607,Haus des Meeres,Vienna,€23.50,EUR,"Adult, online ticket (2026 price)",2026-12-13,https://www.haus-des-meeres.at/zoo/preise-und-tickets
+Q3785350,Herzgruft,Vienna,€5,EUR,Guided tour of the Heart Crypt (about 30 min); not open without a tour,2026-12-13,https://augustinerkirche.at/en/pages/augustinerkirche.html
 Q46242,Hofburg,Vienna,€27,EUR,"Day ticket: Imperial Apartments, Sisi Museum, Silver Collection",2026-12-10,https://www.sisimuseum-hofburg.at/en/tickets/tickets-prices
 Q662652,Imperial Crypt,Vienna,€15,EUR,Adults,2026-12-10,https://www.kapuzinergruft.com/
+Q317701,Imperial Treasury,Vienna,€18,EUR,"Adults, bought on site",2026-12-13,https://www.kaiserliche-schatzkammer.at/en/visit/visitors-information/entrance-fees/
 Q408847,Karlskirche,Vienna,€9.50,EUR,"Church visit incl. audio guide, panorama terrace, treasury",2026-12-10,https://www.karlskirche.at/besucherinfos/
 Q95569,Kunsthistorisches Museum,Vienna,€24,EUR,"Adults, bought on site",2026-12-10,https://www.khm.at/en/visit
+Q700751,Museum of Military History,Vienna,€3.50,EUR,"Full price (reduced rate while halls are renovated, since 1 April 2025)",2026-12-13,https://www.hgm.at/en/visit-our-museums/museum-of-military-history/opening-times-and-ticket-prices
+Q688704,Natural History Museum (Vienna),Vienna,€18,EUR,Adults,2026-12-13,https://www.nhm.at/en/visit/information-tickets
 Q131330,Schönbrunn Palace,Vienna,€30,EUR,State Apartments with audio guide (c. 40 min),2026-12-10,https://www.schoenbrunn.at/en/tickets-and-prices/all-tickets-tours
+Q752283,Schönbrunn Zoo,Vienna,€30,EUR,"Day ticket, adults",2026-12-13,https://www.zoovienna.at/en/zoo-and-visitors/visitor-information/
 Q265129,Secession Building,Vienna,€13,EUR,Beethoven Frieze and exhibitions; free on the first Wednesday of the month,2026-12-10,https://secession.at/informationen_tickets
 Q5943,St. Stephen's Cathedral,Vienna,€8,EUR,Free entry to the rear of the church; nave with audio guide EUR 8,2026-12-10,https://stephansdom-wien.at/tickets
 Q209937,Vienna State Opera,Vienna,€18,EUR,"Standard guided tour (c. 40 min), adults 27 and up",2026-12-10,https://www.wiener-staatsoper.at/en/guided-tours/
 Q697578,Wiener Riesenrad,Vienna,€14.50,EUR,"Ticket, from (online, for a chosen date)",2026-12-10,https://wienerriesenrad.com/en/tickets/
+Q3487269,Wurstelprater,Vienna,Free,EUR,Free entry to the amusement park; each ride paid separately,2026-12-13,https://www.praterwien.com/faq/
 Q1453427,Church of Our Lady before Týn,Prague,Free,CZK,Free entry; donation suggested CZK 50 (EUR 2),2026-12-10,https://prague.eu/en/objevujte/church-of-our-lady-before-tyn-chram-matky-bozi-pred-tynem/
 Q64858,Fortuna Arena,Prague,CZK 350,CZK,"Slavia Museum and Stadium Tour, standard entry",2026-12-10,https://www.slavia.cz/cze/stadium-tour-a-museum
 Q603573,Infant Jesus of Prague,Prague,Free,CZK,Free entry to the church,2026-12-10,https://pragjesu.cz/
@@ -55,7 +65,12 @@ Q749172,Stadion An der Alten Försterei,Berlin,€12,EUR,"Public stadium tour (9
 Q819081,Topography of Terror,Berlin,Free,EUR,Free admission,2026-12-11,https://www.topographie.de/en/
 Q131013,Acropolis of Athens,Athens,€30,EUR,"Full ticket, Acropolis and its Slopes",2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2384
 Q395367,Ancient Agora of Athens,Athens,€20,EUR,"Full ticket, site and museum of the Ancient Agora",2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2485
+Q500444,Daphni Monastery,Athens,Free,EUR,Free admission,2026-12-13,https://www.hh.gr/en/destinations/dafni-monastery/
+Q651638,Greek cruiser Georgios Averof,Athens,€5,EUR,"General admission, visitors aged 18–64",2026-12-13,https://averof.hellenicnavy.gr/plirofories/ores-leitourgias-kai-eisitiria/
+Q1455447,Hadrian's Library,Athens,€10,EUR,"Full ticket, Hadrian's Library",2026-12-13,https://www.hh.gr/en/destinations/hadrian-library/
+Q637187,National Archaeological Museum,Athens,€20,EUR,Admission fee,2026-12-13,https://www.namuseum.gr/en/episkepsi/
 Q208811,Panathenaic Stadium,Athens,€12,EUR,General admission (includes the Stadium Museum),2026-12-06,https://www.panathenaicstadium.gr/en/visit/
+Q1435551,Roman Agora,Athens,€10,EUR,"Full ticket, Roman Agora",2026-12-13,https://www.hh.gr/en/destinations/roman-agora-athens/
 Q384813,Temple of Athena Nike,Athens,€30,EUR,Acropolis ticket (combined; the temple is on the Acropolis),2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2384
 Q1123019,Temple of Olympian Zeus,Athens,€20,EUR,"Full ticket, Olympieio archaeological site",2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2488
 Q1227044,Theatre of Dionysus,Athens,€30,EUR,"Combined ticket, Acropolis and its Slopes (incl. South Slope)",2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2409
@@ -73,7 +88,9 @@ Q1071570,Basilica of Sant'Ambrogio,Milan,Free,EUR,"Basilica only, individual vis
 Q5471,La Scala,Milan,€12,EUR,"Museum ticket 2026, full price (view of the hall from boxes when no rehearsal)",2026-12-07,https://www.museoscala.org/en/visit/museum-and-theater/tickets-and-opening-times.html
 Q18068,Milan Cathedral,Milan,€8,EUR,"Duomo and Museum, from (full price)",2026-12-07,https://ticket.duomomilano.it/en/biglietti-2/
 Q261233,Museo del Novecento,Milan,€10,EUR,Biglietto intero: permanent collection and temporary exhibitions,2026-12-07,https://www.museodelnovecento.org/en/visita/biglietti-abbonamenti-card
+Q150066,Pinacoteca di Brera,Milan,€20,EUR,Full price Grande Brera ticket (Pinacoteca and Palazzo Citterio),2026-12-13,https://www.yesmilano.it/en/see-and-do/venues/pinacoteca-di-brera
 Q734371,San Bernardino alle Ossa,Milan,Free,EUR,Free entry (place of worship),2026-12-07,https://www.sanbernardinoalleossa.it/page/visite.htm
+Q133566,San Siro,Milan,€24.50,EUR,"Classic: stadium museum and tour, from",2026-12-13,https://tickets.sansirostadium.com/
 Q23354,Sforza Castle,Milan,€10,EUR,"Biglietto intero: all Castle museums, valid for the day",2026-12-07,https://www.milanocastello.it/en/visita/orari-biglietti-abbonamenti-e-card
 Q128910,The Last Supper,Milan,€15,EUR,"Intero (full), age 25 and over; booking compulsory",2026-12-07,https://cenacolovinciano.org/info/
 Q486382,Castel Sant'Angelo,Rome,€18,EUR,Ordinary ticket,2026-12-10,https://www.turismoroma.it/it/luoghi/castel-santangelo
@@ -146,6 +163,7 @@ Q954839,Corral del Carbón,Granada,€8.48,EUR,Andalusian monuments ticket (4 mo
 Q525811,Generalife,Granada,€12.73,EUR,"Gardens day visit (Generalife, Partal, Alcazaba; no Nasrid Palaces)",2026-12-12,https://www.alhambra-patronato.es/en/visita/alhambra-y-generalife-visita-diurna-a-jardines
 Q5419362,Granada Cathedral,Granada,€7,EUR,Individual ticket,2026-12-12,https://ticketsgranadacristiana.com/es/monumentos/catedral-granada/
 Q2961287,Granada Charterhouse,Granada,€7,EUR,Individual / group ticket,2026-12-12,https://ticketsgranadacristiana.com/es/monumentos/monasterio-cartuja-granada/
+Q6012246,Granada Mosque,Granada,Free,EUR,Free entry to the garden; no ticket or booking,2026-12-12,https://mezquitadegranada.com/visitar-la-mezquita-de-granada/
 Q1955435,Monasterio de San Jerónimo,Granada,€8,EUR,Individual / group ticket,2026-12-12,https://ticketsgranadacristiana.com/es/monumentos/monasterio-de-san-jeronimo/
 Q2046808,Palace of Charles V,Granada,Free,EUR,Free entry to the Palace of Charles V and the Alhambra Museum,2026-12-12,https://www.alhambra-patronato.es/en/visita/alhambra-y-generalife-visita-diurna-general
 Q72622974,Partal Palace,Granada,€12.73,EUR,Inside only with an Alhambra ticket: Gardens day visit (includes the Partal),2026-12-12,https://www.alhambra-patronato.es/en/visita/alhambra-y-generalife-visita-diurna-a-jardines

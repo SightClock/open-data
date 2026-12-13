@@ -1,23 +1,45 @@
-# CC BY 4.0 — SightClock — https://sightclock.com/en/data/ — generated 2026-12-12
+# CC BY 4.0 — SightClock — https://sightclock.com/en/data/ — generated 2026-12-13
 qid,attraction,city,score_version,january,february,march,april,may,june,july,august,september,october,november,december
 Q371908,Albertina,Vienna,wtg-1,66,88,69,71,55,83,78,65,73,66,75,59
 Q17310225,Allianz Stadion,Vienna,wtg-1,75,90,52,62,71,89,72,46,83,80,84,61
+Q693869,Augustinian Church,Vienna,wtg-1,68,86,80,82,45,84,82,78,83,75,48,39
+Q304037,Austrian National Library,Vienna,wtg-1,68,82,72,78,42,73,78,73,83,74,73,52
 Q211818,Belvedere,Vienna,wtg-1,62,88,70,60,43,68,72,67,81,78,80,44
+Q308720,Burgtheater,Vienna,wtg-1,58,76,63,65,64,87,78,82,79,71,69,56
+Q697944,Capuchin Church,Vienna,wtg-1,65,83,76,83,60,88,83,75,86,68,46,39
+Q675964,DC Towers,Vienna,wtg-1,38,74,63,53,58,79,68,65,87,85,84,58
 Q185741,Ernst-Happel-Stadion,Vienna,wtg-1,74,83,73,93,46,50,50,46,100,95,73,71
+Q696476,Franz Horr Stadium,Vienna,wtg-1,69,79,73,83,57,72,58,46,81,74,79,60
+Q689043,Gartenpalais Liechtenstein,Vienna,wtg-1,49,58,43,68,73,91,90,75,78,70,88,61
+Q460607,Haus des Meeres,Vienna,wtg-1,55,84,70,75,55,83,71,65,53,77,72,51
+Q700128,Heldenplatz,Vienna,wtg-1,47,88,70,73,49,74,74,69,79,74,75,41
+Q3785350,Herzgruft,Vienna,wtg-1,25,91,66,93,56,98,84,92,93,74,80,21
 Q46242,Hofburg,Vienna,wtg-1,48,88,73,78,56,78,75,67,81,74,55,39
 Q662652,Imperial Crypt,Vienna,wtg-1,42,87,69,86,67,89,89,83,89,74,46,21
+Q317701,Imperial Treasury,Vienna,wtg-1,65,78,74,71,62,73,68,61,83,75,75,63
+Q869983,Judenplatz Holocaust Memorial,Vienna,wtg-1,43,86,65,54,42,80,85,82,77,66,76,56
 Q408847,Karlskirche,Vienna,wtg-1,73,89,69,71,48,72,76,65,74,70,78,64
 Q95569,Kunsthistorisches Museum,Vienna,wtg-1,66,85,64,75,59,84,77,70,75,68,71,53
+Q688468,Minoritenkirche,Vienna,wtg-1,78,98,76,72,49,73,75,72,78,72,72,39
+Q700751,Museum of Military History,Vienna,wtg-1,67,77,63,71,53,70,68,67,79,77,83,73
+Q688704,Natural History Museum (Vienna),Vienna,wtg-1,62,83,67,73,53,86,74,66,81,73,70,60
+Q693884,Peterskirche,Vienna,wtg-1,83,92,67,74,49,70,69,71,70,70,77,55
+Q688614,Plague Column,Vienna,wtg-1,61,100,75,73,47,74,70,63,71,65,85,30
 Q264752,Prater,Vienna,wtg-1,55,89,66,71,54,76,68,57,71,75,80,50
 Q131330,Schönbrunn Palace,Vienna,wtg-1,51,92,73,75,55,79,74,63,78,75,67,31
+Q752283,Schönbrunn Zoo,Vienna,wtg-1,55,83,65,64,48,75,68,59,80,73,85,59
 Q265129,Secession Building,Vienna,wtg-1,68,82,65,76,53,72,73,75,78,63,71,71
+Q177008,Soviet War Memorial,Vienna,wtg-1,59,67,65,69,42,82,71,65,73,74,88,59
+Q701662,Stephansplatz,Vienna,wtg-1,53,90,73,77,59,84,78,67,82,75,63,21
+Q695321,St. Marx Cemetery,Vienna,wtg-1,48,86,64,52,56,78,89,81,73,70,77,38
 Q5943,St. Stephen's Cathedral,Vienna,wtg-1,73,91,70,73,55,75,76,69,72,66,75,53
+Q374336,Theater an der Wien,Vienna,wtg-1,52,77,63,70,65,85,89,80,71,69,73,54
 Q240744,Vienna Central Cemetery,Vienna,wtg-1,49,82,72,73,61,78,71,65,74,65,72,51
 Q209937,Vienna State Opera,Vienna,wtg-1,53,79,64,74,48,79,87,78,78,70,73,65
-Q871525,Vindobona,Vienna,wtg-1,29,84,78,88,76,89,72,72,93,95,46,21
 Q254476,Votivkirche,Vienna,wtg-1,86,100,77,76,49,76,69,61,70,65,78,39
 Q697578,Wiener Riesenrad,Vienna,wtg-1,48,87,64,82,60,71,68,63,74,70,79,47
 Q698140,Wiener Stadthalle,Vienna,wtg-1,75,100,91,100,35,85,90,46,83,64,70,25
+Q3487269,Wurstelprater,Vienna,wtg-1,70,100,78,68,45,65,50,46,78,75,90,54
 Q204871,Charles Bridge,Prague,wtg-1,66,81,46,56,38,59,41,69,52,43,71,42
 Q1453427,Church of Our Lady before Týn,Prague,wtg-1,80,94,71,76,63,71,63,73,63,60,78,58
 Q64858,Fortuna Arena,Prague,wtg-1,94,73,29,92,12,78,88,47,39,58,17,66
@@ -52,7 +74,6 @@ Q330564,La Madeleine,Paris,wtg-1,76,84,67,70,49,76,65,65,82,77,76,73
 Q3075489,Louis Vuitton Foundation,Paris,wtg-1,76,89,65,67,56,87,75,73,91,85,83,46
 Q19675,Louvre,Paris,wtg-1,65,86,70,79,64,88,77,77,90,50,66,89
 Q1075988,Louvre Palace,Paris,wtg-1,76,90,72,84,63,82,65,59,83,50,73,85
-Q270273,Lutetia,Paris,wtg-1,69,87,76,80,55,78,65,70,85,80,44,70
 Q329852,Luxembourg Palace,Paris,wtg-1,85,95,68,72,43,63,50,65,72,71,86,90
 Q272208,Montparnasse Cemetery,Paris,wtg-1,73,87,73,73,57,77,61,58,78,74,73,75
 Q23402,Musée d'Orsay,Paris,wtg-1,69,83,66,71,48,75,66,70,75,74,77,86
@@ -159,17 +180,17 @@ Q573881,Basilica of San Lorenzo,Florence,wtg-1,73,83,63,56,52,68,78,76,70,61,84,
 Q732511,Florence Baptistery,Florence,wtg-1,68,84,55,64,56,71,82,85,75,71,87,55
 Q191739,Florence Cathedral,Florence,wtg-1,73,89,68,60,54,61,74,75,65,65,85,81
 Q10855544,Galleria dell'Accademia,Florence,wtg-1,71,85,56,57,46,64,69,68,71,75,96,89
-Q911047,Palazzo Medici Riccardi,Florence,wtg-1,38,56,38,38,43,57,73,60,60,51,78,70
+Q911047,Palazzo Medici Riccardi,Florence,wtg-1,60,72,60,60,63,72,62,53,74,68,85,80
 Q29286,Palazzo Pitti,Florence,wtg-1,77,88,62,58,51,60,74,70,67,67,91,86
-Q271928,Palazzo Vecchio,Florence,wtg-1,60,78,45,40,28,42,56,46,53,53,84,78
-Q599034,Perseus with the Head of Medusa,Florence,wtg-1,29,65,44,57,39,63,56,70,55,53,57,74
-Q849846,Piazza della Signoria,Florence,wtg-1,72,60,45,35,17,42,60,63,42,54,90,83
-Q1348158,Piazzale Michelangelo,Florence,wtg-1,76,95,41,30,17,33,45,49,50,49,94,83
-Q208633,Ponte Vecchio,Florence,wtg-1,12,73,47,39,31,39,27,69,64,71,94,83
+Q271928,Palazzo Vecchio,Florence,wtg-1,74,86,64,61,53,62,51,44,69,70,90,85
+Q599034,Perseus with the Head of Medusa,Florence,wtg-1,54,78,63,72,60,76,51,59,71,70,72,83
+Q849846,Piazza della Signoria,Florence,wtg-1,82,74,64,58,46,62,53,55,63,70,94,89
+Q1348158,Piazzale Michelangelo,Florence,wtg-1,84,97,62,55,46,56,43,46,68,67,96,89
+Q208633,Ponte Vecchio,Florence,wtg-1,43,83,66,60,55,60,32,59,77,81,96,89
 Q51177,Santa Croce,Florence,wtg-1,74,89,59,56,46,63,77,80,70,63,90,86
 Q51175,Santa Maria Novella,Florence,wtg-1,68,83,58,59,57,70,84,82,72,60,80,79
-Q270474,Stadio Artemio Franchi,Florence,wtg-1,59,77,38,47,17,81,94,29,71,54,78,60
-Q51252,Uffizi,Florence,wtg-1,59,79,41,42,20,49,64,60,60,56,61,71
+Q270474,Stadio Artemio Franchi,Florence,wtg-1,73,85,60,65,46,88,75,33,81,70,85,74
+Q51252,Uffizi,Florence,wtg-1,73,87,62,62,48,67,56,53,74,71,75,81
 Q913058,Vasari Corridor,Florence,wtg-1,49,70,62,68,65,82,83,79,86,86,96,39
 Q1088761,Arena Civica,Milan,wtg-1,60,68,51,17,17,83,85,76,55,63,40,69
 Q1071570,Basilica of Sant'Ambrogio,Milan,wtg-1,73,84,68,68,56,75,86,80,80,55,80,45
@@ -191,22 +212,46 @@ Q244952,Santa Maria delle Grazie,Milan,wtg-1,63,89,62,60,60,78,53,69,79,77,81,80
 Q23354,Sforza Castle,Milan,wtg-1,63,81,41,38,17,46,54,62,51,47,85,81
 Q128910,The Last Supper,Milan,wtg-1,33,74,13,40,71,92,23,57,79,72,70,60
 Q1156274,Torre Velasca,Milan,wtg-1,12,77,51,17,31,69,91,93,92,69,89,83
-Q145093,Apostolic Palace,Rome,wtg-1,62,41,45,17,17,81,99,90,79,78,79,33
-Q189417,Appian Way,Rome,wtg-1,55,78,54,43,37,71,28,52,68,57,65,57
-Q723887,Arch of Titus,Rome,wtg-1,59,86,58,63,62,54,29,35,72,39,57,49
-Q486382,Castel Sant'Angelo,Rome,wtg-1,47,71,45,25,17,56,63,74,68,60,76,65
-Q207808,Circus Maximus,Rome,wtg-1,21,78,60,54,34,81,23,37,68,62,78,70
-Q10285,Colosseum,Rome,wtg-1,31,68,45,46,40,66,55,61,72,66,48,66
+Q145093,Apostolic Palace,Rome,wtg-1,75,62,64,46,46,88,78,73,87,85,86,56
+Q189417,Appian Way,Rome,wtg-1,71,86,70,63,59,81,32,48,79,72,77,72
+Q623612,Ara Pacis,Rome,wtg-1,60,69,53,60,60,85,74,69,78,63,71,69
+Q5786,Arch of Constantine,Rome,wtg-1,73,90,72,70,60,74,55,59,63,46,75,79
+Q723887,Arch of Titus,Rome,wtg-1,73,91,73,76,75,70,33,37,82,60,72,67
+Q371921,Basilica of Maxentius,Rome,wtg-1,71,69,68,69,60,79,67,59,73,60,65,70
+Q502098,Baths of Caracalla,Rome,wtg-1,43,88,63,68,70,82,39,66,88,78,62,68
+Q836108,Baths of Diocletian,Rome,wtg-1,62,73,61,62,62,79,57,58,80,69,73,74
+Q333906,Capitoline Museums,Rome,wtg-1,62,73,59,65,58,70,80,79,78,69,81,75
+Q486382,Castel Sant'Angelo,Rome,wtg-1,66,81,64,51,46,71,55,62,79,74,85,77
+Q741051,Catacombs of Rome,Rome,wtg-1,63,77,66,60,60,69,57,59,82,65,75,77
+Q719794,Church of the Gesù,Rome,wtg-1,66,80,61,46,50,79,91,89,78,65,75,75
+Q207808,Circus Maximus,Rome,wtg-1,48,86,74,70,57,88,29,38,79,75,85,80
+Q746102,Cloaca Maxima,Rome,wtg-1,66,56,68,64,74,80,67,60,72,70,71,61
+Q10285,Colosseum,Rome,wtg-1,55,79,64,65,61,78,50,54,82,78,66,78
+Q265384,Column of Marcus Aurelius,Rome,wtg-1,62,77,62,70,65,80,52,63,80,77,65,56
+Q622438,Domus Aurea,Rome,wtg-1,60,80,60,66,66,79,52,51,78,68,79,72
 Q841506,Galleria Borghese,Rome,wtg-1,50,80,57,61,57,75,83,80,73,71,82,81
-Q200642,Palatine Hill,Rome,wtg-1,53,69,41,37,33,54,54,54,63,57,75,75
-Q99309,Pantheon,Rome,wtg-1,55,78,40,39,26,38,60,66,56,46,81,78
-Q180212,Roman Forum,Rome,wtg-1,53,55,41,38,26,46,63,70,64,57,71,81
+Q848394,Lateran Palace,Rome,wtg-1,69,88,76,46,46,90,72,72,94,82,65,65
+Q770847,Mausoleum of Augustus,Rome,wtg-1,62,77,71,70,70,84,61,39,74,71,68,62
+Q200642,Palatine Hill,Rome,wtg-1,69,80,62,59,56,70,49,49,76,72,84,84
+Q99309,Pantheon,Rome,wtg-1,71,86,61,60,52,60,53,57,72,65,88,85
+Q824997,Piazza del Popolo,Rome,wtg-1,75,73,60,61,53,68,52,56,69,62,90,89
+Q463400,Piazza Navona,Rome,wtg-1,68,81,58,48,46,59,52,61,78,76,96,89
+Q223079,Quirinal Palace,Rome,wtg-1,73,81,73,46,46,77,71,67,91,80,89,72
+Q180212,Roman Forum,Rome,wtg-1,69,71,62,60,52,65,55,59,77,72,81,88
+Q1137391,Santa Maria in Trastevere,Rome,wtg-1,80,87,67,46,46,66,88,85,77,58,80,81
+Q823685,Santa Maria sopra Minerva,Rome,wtg-1,81,88,68,46,46,77,88,85,78,62,83,79
+Q1465674,Sant'Ignazio,Rome,wtg-1,73,85,68,57,46,65,73,75,72,63,84,89
+Q1768461,Scala Sancta,Rome,wtg-1,73,88,62,46,51,69,63,48,80,68,80,89
 Q2943,Sistine Chapel,Rome,wtg-1,65,74,63,46,46,87,93,84,93,85,90,80
-Q159884,Stadio Olimpico,Rome,wtg-1,50,23,12,51,25,40,81,83,94,87,94,83
+Q1348100,Stadio Flaminio,Rome,wtg-1,76,50,43,91,85,70,45,64,98,84,53,85
+Q159884,Stadio Olimpico,Rome,wtg-1,68,50,43,68,51,61,67,68,96,91,96,89
 Q12512,St. Peter's Basilica,Rome,wtg-1,73,88,70,46,46,85,94,92,88,80,85,70
-Q185382,Trevi Fountain,Rome,wtg-1,67,95,41,38,26,33,51,61,54,66,52,81
+Q83425,St. Peter's Square,Rome,wtg-1,69,81,66,46,46,85,76,74,83,80,93,83
+Q192784,Trajan's Column,Rome,wtg-1,62,76,62,65,59,80,60,60,75,67,77,66
+Q185382,Trevi Fountain,Rome,wtg-1,78,97,62,60,52,56,47,54,70,78,69,88
 Q182955,Vatican Museums,Rome,wtg-1,63,76,56,46,46,80,87,83,84,76,85,80
 Q506234,Victor Emmanuel II Monument,Rome,wtg-1,78,88,62,55,51,61,78,81,75,68,80,76
+Q678313,Villa Borghese gardens,Rome,wtg-1,72,80,53,50,50,69,56,54,73,70,90,89
 Q52517,Bridge of Sighs,Venice,wtg-1,63,45,38,46,17,31,54,51,73,66,90,83
 Q820872,Ca' d'Oro,Venice,wtg-1,45,64,26,39,49,53,67,65,65,53,67,69
 Q189883,Doge's Palace,Venice,wtg-1,68,63,32,39,29,40,62,60,59,61,80,71
@@ -224,46 +269,46 @@ Q588926,Stadio Pier Luigi Penzo,Venice,wtg-1,41,68,38,35,17,19,85,51,81,84,94,74
 Q172988,St Mark's Basilica,Venice,wtg-1,78,88,64,56,51,61,74,75,69,65,86,84
 Q966625,St Mark's Clocktower,Venice,wtg-1,63,88,12,53,34,56,69,69,69,61,81,72
 Q226221,Venice Lido,Venice,wtg-1,76,95,60,54,42,38,33,17,23,62,94,83
-Q1036028,Aoyama Cemetery,Tokyo,wtg-1,53,72,49,42,47,81,61,65,67,25,36,50
-Q631237,Chichibunomiya Rugby Stadium,Tokyo,wtg-1,51,46,44,67,40,41,47,66,41,71,45,86
+Q1036028,Aoyama Cemetery,Tokyo,wtg-1,69,82,67,62,65,88,75,77,78,51,58,68
+Q631237,Chichibunomiya Rugby Stadium,Tokyo,wtg-1,68,65,64,79,61,62,65,78,62,81,64,91
 Q1191042,Edo-Tokyo Museum,Tokyo,wtg-1,59,65,61,70,59,87,75,81,68,73,66,76
 Q947907,Ghibli Museum,Tokyo,wtg-1,43,61,46,46,64,89,88,87,77,85,89,95
 Q11634381,Gōtoku-ji,Tokyo,wtg-1,63,78,52,55,59,88,89,89,70,58,55,85
-Q863180,Hanayashiki,Tokyo,wtg-1,31,60,51,43,39,55,72,56,71,57,58,54
+Q863180,Hanayashiki,Tokyo,wtg-1,55,74,68,63,60,71,82,71,81,72,73,70
 Q2660430,Holy Resurrection Cathedral,Tokyo,wtg-1,63,68,58,56,53,89,82,79,78,72,70,73
-Q6631907,Imperial Palace East Garden,Tokyo,wtg-1,83,88,17,17,26,86,67,70,64,44,56,86
-Q14862239,Japan National Stadium,Tokyo,wtg-1,71,62,71,79,53,77,25,17,12,88,83,73
-Q4389857,Korakuen Hall,Tokyo,wtg-1,13,63,66,53,16,62,61,31,60,65,79,74
-Q944559,Meiji Jingu Stadium,Tokyo,wtg-1,74,83,28,26,13,58,43,52,58,49,56,100
-Q287165,Meiji Shrine,Tokyo,wtg-1,42,67,30,31,16,65,67,76,65,51,46,88
-Q1030463,Mode Gakuen Cocoon Tower,Tokyo,wtg-1,47,62,37,48,37,69,76,72,45,37,47,69
+Q6631907,Imperial Palace East Garden,Tokyo,wtg-1,89,93,46,46,52,91,79,80,77,64,72,91
+Q14862239,Japan National Stadium,Tokyo,wtg-1,81,75,81,86,70,85,51,46,43,92,89,83
+Q4389857,Korakuen Hall,Tokyo,wtg-1,43,76,78,70,45,75,75,55,74,77,87,83
+Q944559,Meiji Jingu Stadium,Tokyo,wtg-1,83,89,53,52,44,73,63,69,73,67,72,100
+Q287165,Meiji Shrine,Tokyo,wtg-1,63,78,55,55,45,78,79,85,78,68,65,93
+Q1030463,Mode Gakuen Cocoon Tower,Tokyo,wtg-1,66,75,59,66,59,80,85,82,64,59,66,80
 Q4410434,Mori Art Museum,Tokyo,wtg-1,61,72,54,68,53,81,74,77,71,70,77,84
 Q74940,National Museum of Nature and Science,Tokyo,wtg-1,60,70,65,66,63,85,77,70,81,68,58,76
 Q1362629,National Museum of Western Art,Tokyo,wtg-1,57,72,67,64,61,85,79,79,69,59,66,85
-Q386246,Nippon Budokan,Tokyo,wtg-1,33,40,46,60,48,79,52,51,69,66,29,72
-Q2090752,NTT Docomo Yoyogi Building,Tokyo,wtg-1,64,76,39,17,25,77,71,66,50,35,46,79
-Q1046736,Rainbow Bridge,Tokyo,wtg-1,33,55,28,31,34,69,65,71,59,53,63,85
+Q386246,Nippon Budokan,Tokyo,wtg-1,57,61,65,74,66,87,69,68,80,78,54,82
+Q2090752,NTT Docomo Yoyogi Building,Tokyo,wtg-1,77,84,60,46,51,85,81,78,68,58,65,87
+Q1046736,Rainbow Bridge,Tokyo,wtg-1,57,71,53,55,57,80,77,81,73,70,76,90
 Q3425473,Renkō-ji,Tokyo,wtg-1,43,83,81,80,77,72,74,46,85,91,86,88
-Q1771772,Roppongi Hills Mori Tower,Tokyo,wtg-1,27,49,35,51,42,78,72,65,53,48,58,71
+Q1771772,Roppongi Hills Mori Tower,Tokyo,wtg-1,53,67,58,68,62,86,82,77,69,66,73,81
 Q3176144,Sengaku-ji,Tokyo,wtg-1,52,72,57,52,61,92,78,81,58,77,80,81
 Q615183,Sensō-ji,Tokyo,wtg-1,63,78,55,53,43,78,82,88,76,67,70,88
-Q21083961,Shibuya Crossing,Tokyo,wtg-1,37,62,33,17,15,64,58,84,68,54,69,86
-Q64026922,Shibuya Scramble Square,Tokyo,wtg-1,37,63,35,35,29,71,69,72,60,56,46,74
-Q776863,Shinjuku Gyo-en,Tokyo,wtg-1,45,55,17,17,31,77,79,80,63,63,58,90
-Q62124995,Statue of Hachikō,Tokyo,wtg-1,53,69,17,22,49,86,75,79,74,49,40,38
+Q21083961,Shibuya Crossing,Tokyo,wtg-1,59,75,56,46,45,77,73,90,79,70,80,91
+Q64026922,Shibuya Scramble Square,Tokyo,wtg-1,59,76,58,58,54,81,80,82,74,71,65,83
+Q776863,Shinjuku Gyo-en,Tokyo,wtg-1,64,71,46,46,55,85,86,87,76,76,73,93
+Q62124995,Statue of Hachikō,Tokyo,wtg-1,69,80,46,50,67,91,84,86,83,67,61,60
 Q1193480,St. Mary's Cathedral,Tokyo,wtg-1,70,78,50,57,49,89,88,85,76,69,68,63
-Q602942,Sunshine 60,Tokyo,wtg-1,35,55,47,61,31,71,67,38,62,56,53,72
-Q500681,Tokyo Imperial Palace,Tokyo,wtg-1,72,85,57,26,17,56,61,61,46,34,54,76
+Q602942,Sunshine 60,Tokyo,wtg-1,58,71,65,75,55,81,79,60,75,71,69,82
+Q500681,Tokyo Imperial Palace,Tokyo,wtg-1,82,90,72,52,46,72,75,75,65,57,70,84
 Q1710283,Tokyo Mosque,Tokyo,wtg-1,48,63,48,58,66,86,85,76,75,79,77,79
 Q653433,Tokyo National Museum,Tokyo,wtg-1,58,68,50,46,55,90,87,85,73,67,68,93
-Q57965,Tokyo Skytree,Tokyo,wtg-1,33,29,40,42,34,77,63,70,59,54,65,77
-Q183536,Tokyo Tower,Tokyo,wtg-1,40,54,42,38,35,81,63,69,68,54,68,35
-Q11633916,Toyosu Market,Tokyo,wtg-1,24,56,24,52,46,81,70,61,55,60,58,60
-Q746216,Ueno Park,Tokyo,wtg-1,32,53,17,17,38,90,63,81,76,67,76,90
-Q162722,Ueno Zoo,Tokyo,wtg-1,42,63,17,48,44,78,76,75,62,63,53,28
-Q242803,Yasukuni Shrine,Tokyo,wtg-1,67,85,67,51,66,60,81,47,53,17,45,67
-Q1069457,Yoyogi National Stadium,Tokyo,wtg-1,56,72,43,43,25,68,53,42,58,57,44,87
-Q1204253,Yoyogi Park,Tokyo,wtg-1,32,47,19,17,29,76,71,70,67,65,65,91
+Q57965,Tokyo Skytree,Tokyo,wtg-1,57,54,61,62,57,85,76,80,73,70,78,85
+Q183536,Tokyo Tower,Tokyo,wtg-1,61,70,62,60,58,88,76,80,79,70,79,58
+Q11633916,Toyosu Market,Tokyo,wtg-1,51,72,50,69,65,88,80,75,71,74,73,74
+Q746216,Ueno Park,Tokyo,wtg-1,56,69,46,46,60,93,76,88,84,79,84,93
+Q162722,Ueno Zoo,Tokyo,wtg-1,63,76,46,66,64,86,85,84,75,76,69,53
+Q242803,Yasukuni Shrine,Tokyo,wtg-1,78,90,79,68,78,74,88,65,69,46,64,78
+Q1069457,Yoyogi National Stadium,Tokyo,wtg-1,72,82,63,63,51,79,70,62,73,72,63,92
+Q1204253,Yoyogi Park,Tokyo,wtg-1,56,66,47,46,54,84,81,80,78,77,78,94
 Q2855971,Yūshūkan,Tokyo,wtg-1,58,75,63,65,63,79,80,63,74,70,75,78
 Q249139,Zōjō-ji,Tokyo,wtg-1,60,73,61,61,53,83,80,85,73,68,68,75
 Q165366,Anne Frank House,Amsterdam,wtg-1,34,68,49,65,49,73,80,77,88,73,70,72
@@ -302,7 +347,6 @@ Q1807096,Marquis of Pombal Square,Lisbon,wtg-1,87,89,63,58,43,73,72,68,58,62,87,
 Q1463929,MEO Arena,Lisbon,wtg-1,84,71,53,73,43,76,76,88,88,67,76,85
 Q1776168,Monastery of São Vicente de Fora,Lisbon,wtg-1,80,87,61,66,53,63,73,69,73,64,80,84
 Q1133712,Monument of the Discoveries,Lisbon,wtg-1,92,91,69,64,46,65,74,67,59,55,81,89
-Q3781561,Olisipo,Lisbon,wtg-1,80,90,74,85,75,88,89,85,89,46,46,40
 Q1478288,Palace of Ajuda,Lisbon,wtg-1,70,76,63,66,56,73,82,76,73,70,75,72
 Q1073173,Palace of Queluz,Lisbon,wtg-1,70,83,58,64,55,72,83,61,73,67,83,81
 Q999002,Praça do Comércio,Lisbon,wtg-1,77,83,55,57,51,72,72,70,69,70,88,89
@@ -364,48 +408,58 @@ Q1140249,Temple of Debod,Madrid,wtg-1,73,79,65,66,55,74,83,81,67,60,72,85
 Q176251,Thyssen-Bornemisza Museum,Madrid,wtg-1,61,83,59,67,63,85,87,83,71,60,71,74
 Q1364394,Torre Picasso,Madrid,wtg-1,74,86,80,76,72,87,63,58,50,66,79,39
 Q983806,Vallecas Stadium,Madrid,wtg-1,82,50,90,100,73,100,79,25,53,92,64,48
-Q216511,Basilica Cistern,Istanbul,wtg-1,69,88,37,30,0,62,49,65,55,38,82,96
-Q14914703,Beşiktaş Stadium,Istanbul,wtg-1,71,85,58,75,0,51,70,20,56,74,83,88
-Q794349,Beylerbeyi Palace,Istanbul,wtg-1,58,69,31,38,24,67,62,51,62,51,79,79
+Q216511,Basilica Cistern,Istanbul,wtg-1,80,93,59,55,35,75,67,77,71,60,88,98
+Q14914703,Beşiktaş Stadium,Istanbul,wtg-1,81,90,73,84,35,68,80,48,72,83,89,93
+Q794349,Beylerbeyi Palace,Istanbul,wtg-1,73,80,55,60,51,78,75,68,75,68,87,87
 Q80541,Blue Mosque,Istanbul,wtg-1,74,88,59,57,45,80,77,80,74,67,65,88
-Q4484,Bosphorus Bridge,Istanbul,wtg-1,51,23,46,65,49,83,58,60,55,34,78,86
-Q1003322,Boukoleon Palace,Istanbul,wtg-1,44,86,31,17,19,92,81,69,77,52,65,42
+Q4484,Bosphorus Bridge,Istanbul,wtg-1,68,50,65,77,67,89,73,74,71,57,86,91
+Q1003322,Boukoleon Palace,Istanbul,wtg-1,64,91,55,46,48,95,88,80,85,69,78,63
 Q18341384,Çamlıca Mosque,Istanbul,wtg-1,73,86,56,60,50,81,75,66,71,58,85,94
 Q810122,Church of Saint Anthony of Padua,Istanbul,wtg-1,70,88,59,60,54,87,85,80,75,65,65,68
 Q1950180,Church of Saint Mary of the Mongols,Istanbul,wtg-1,65,95,80,80,65,76,74,67,71,54,66,64
-Q273225,Çırağan Palace,Istanbul,wtg-1,65,82,56,63,35,23,48,48,58,51,77,76
-Q1247287,Column of Constantine,Istanbul,wtg-1,66,79,46,58,26,58,69,61,47,39,54,67
-Q274141,Dolmabahçe Palace,Istanbul,wtg-1,62,82,37,35,1,64,63,53,64,49,76,79
+Q273225,Çırağan Palace,Istanbul,wtg-1,77,88,71,76,58,50,66,66,73,68,85,84
+Q1247287,Column of Constantine,Istanbul,wtg-1,78,87,65,73,52,73,80,75,66,60,70,78
+Q274141,Dolmabahçe Palace,Istanbul,wtg-1,75,88,59,58,36,77,76,70,77,67,84,87
 Q956677,Eyüp Sultan Mosque,Istanbul,wtg-1,72,82,56,50,50,83,77,70,79,70,82,87
 Q756189,Fatih Mosque,Istanbul,wtg-1,68,82,58,52,35,84,82,80,82,79,77,78
-Q369967,Fatih Sultan Mehmet Bridge,Istanbul,wtg-1,52,65,28,49,40,73,38,62,72,42,74,77
-Q81523,Galata Bridge,Istanbul,wtg-1,38,65,29,48,31,72,67,66,59,47,69,76
-Q91274,Galata Tower,Istanbul,wtg-1,58,78,48,47,15,53,49,53,59,40,76,91
-Q505954,Grand Bazaar,Istanbul,wtg-1,35,58,31,38,23,67,66,66,63,48,76,96
+Q369967,Fatih Sultan Mehmet Bridge,Istanbul,wtg-1,69,78,53,67,61,83,60,75,82,62,83,85
+Q81523,Galata Bridge,Istanbul,wtg-1,60,78,54,66,55,82,79,78,73,65,80,84
+Q91274,Galata Tower,Istanbul,wtg-1,73,86,66,65,45,69,67,70,73,61,84,94
+Q505954,Grand Bazaar,Istanbul,wtg-1,58,73,55,60,50,78,78,78,76,66,84,98
 Q736676,Hagia Irene,Istanbul,wtg-1,68,78,54,61,48,83,83,82,78,66,78,76
 Q12506,Hagia Sophia,Istanbul,wtg-1,58,82,50,63,49,86,79,80,75,70,83,80
 Q636978,Istanbul Archaeology Museums,Istanbul,wtg-1,70,80,57,62,52,81,80,71,68,70,78,86
-Q1721042,Kafes,Istanbul,wtg-1,57,77,60,69,56,65,17,56,86,69,81,47
+Q1721042,Kafes,Istanbul,wtg-1,72,85,74,80,72,78,46,71,91,80,88,66
 Q1144576,Little Hagia Sophia,Istanbul,wtg-1,60,76,56,65,53,85,81,78,79,65,78,79
-Q848397,Maiden's Tower,Istanbul,wtg-1,61,78,42,44,23,72,54,47,59,43,73,72
+Q848397,Maiden's Tower,Istanbul,wtg-1,75,86,62,64,50,82,70,65,73,63,83,82
 Q911720,New Mosque,Istanbul,wtg-1,78,92,68,63,51,73,77,69,64,58,77,87
-Q763854,Obelisk of Theodosius,Istanbul,wtg-1,67,81,40,47,21,64,65,62,46,35,60,79
+Q763854,Obelisk of Theodosius,Istanbul,wtg-1,79,88,61,65,48,77,77,75,65,58,74,87
 Q176380,Ortaköy Mosque,Istanbul,wtg-1,68,80,48,56,49,83,76,74,79,66,84,91
-Q879941,Palace of Blachernae,Istanbul,wtg-1,43,72,40,44,35,79,67,57,67,46,65,53
+Q879941,Palace of Blachernae,Istanbul,wtg-1,63,82,61,64,58,87,79,72,78,65,78,69
 Q1420984,Pammakaristos Church,Istanbul,wtg-1,62,83,63,61,43,83,81,77,81,75,73,72
-Q81492,Rams Park,Istanbul,wtg-1,58,37,56,80,12,86,94,58,23,35,76,100
-Q1770357,Recep Tayyip Erdoğan Stadium,Istanbul,wtg-1,47,67,24,54,54,88,69,44,28,53,85,56
-Q90801,Rumelihisarı,Istanbul,wtg-1,46,73,30,43,13,68,61,60,63,46,81,87
+Q81492,Rams Park,Istanbul,wtg-1,73,59,71,87,43,91,96,73,50,58,84,100
+Q1770357,Recep Tayyip Erdoğan Stadium,Istanbul,wtg-1,65,78,50,70,70,93,80,64,53,70,90,72
+Q90801,Rumelihisarı,Istanbul,wtg-1,65,83,55,63,43,79,75,74,76,65,88,92
 Q644677,Şehzade Mosque,Istanbul,wtg-1,65,82,47,65,58,85,80,73,77,69,80,75
-Q588892,Serpent Column,Istanbul,wtg-1,53,64,39,60,28,74,70,65,54,42,63,59
-Q668641,Spice Bazaar,Istanbul,wtg-1,44,38,15,17,12,100,94,94,60,33,71,90
-Q222865,Şükrü Saracoğlu Stadium,Istanbul,wtg-1,83,72,42,62,42,23,63,17,40,42,92,100
+Q588892,Serpent Column,Istanbul,wtg-1,70,77,60,74,53,83,80,77,70,62,76,73
+Q668641,Spice Bazaar,Istanbul,wtg-1,64,60,45,46,43,100,96,96,74,56,81,93
+Q222865,Şükrü Saracoğlu Stadium,Istanbul,wtg-1,89,82,62,75,63,50,76,46,61,62,95,100
 Q178643,Süleymaniye Mosque,Istanbul,wtg-1,70,82,55,58,51,82,79,75,74,64,81,85
-Q736072,Taksim Square,Istanbul,wtg-1,46,69,20,31,14,74,60,58,51,53,88,100
+Q736072,Taksim Square,Istanbul,wtg-1,65,80,48,55,44,83,74,73,68,70,93,100
 Q849489,The Chora,Istanbul,wtg-1,86,70,70,66,35,82,85,80,82,75,83,83
 Q15961492,The Museum of Innocence,Istanbul,wtg-1,65,77,54,60,53,80,80,75,72,63,88,91
-Q170495,Topkapı Palace,Istanbul,wtg-1,58,77,33,40,24,69,58,57,58,46,72,77
-Q911734,Yıldız Palace,Istanbul,wtg-1,49,72,26,44,26,77,51,46,69,57,77,76
+Q170495,Topkapı Palace,Istanbul,wtg-1,73,85,56,61,51,80,73,72,73,65,82,85
+Q911734,Yıldız Palace,Istanbul,wtg-1,67,82,52,64,52,85,68,65,80,72,85,84
+Q16471100,At the Top,Dubai,wtg-1,41,68,63,55,57,47,54,56,56,47,71,73
+Q12495,Burj Khalifa,Dubai,wtg-1,41,62,60,38,38,58,60,55,58,55,82,84
+Q2384491,Dubai Fountain,Dubai,wtg-1,41,54,48,36,49,65,71,65,61,47,75,74
+Q5310547,Dubai Gold Souk,Dubai,wtg-1,45,53,45,40,56,71,72,66,59,32,67,68
+Q3269086,Dubai International Financial Centre,Dubai,wtg-1,52,75,58,47,47,16,57,60,55,52,78,79
+Q2125281,Dubai Museum,Dubai,wtg-1,41,43,56,47,72,97,100,90,89,80,75,75
+Q369338,Dubai World Trade Centre,Dubai,wtg-1,41,41,64,33,45,75,72,72,58,48,80,95
+Q1049027,Jumeirah Emirates Towers Hotel,Dubai,wtg-1,45,64,64,57,57,71,62,41,45,40,65,65
+Q22948398,Museum of the Future,Dubai,wtg-1,41,41,60,65,75,100,100,70,87,75,75,83
+Q7590104,St. Mary's Catholic Church,Dubai,wtg-1,77,82,50,65,86,92,74,81,87,79,68,41
 Q212834,20 Fenchurch Street,London,wtg-1,63,50,74,83,77,88,76,50,79,71,70,62
 Q18602,22 Bishopsgate,London,wtg-1,50,50,65,50,71,91,82,86,83,79,69,62
 Q254650,Alexandra Palace,London,wtg-1,50,94,90,98,88,100,100,100,100,90,73,43
@@ -446,23 +500,49 @@ Q129143,Trafalgar Square,London,wtg-1,53,78,51,66,56,78,76,84,83,75,70,59
 Q213322,Victoria and Albert Museum,London,wtg-1,62,73,60,68,68,86,78,73,81,76,84,75
 Q128468,Wembley Stadium,London,wtg-1,76,77,47,73,43,50,73,73,89,88,83,75
 Q5933,Westminster Abbey,London,wtg-1,63,80,63,70,66,84,81,79,81,79,78,59
+Q2631268,111 West 57th Street,New York,wtg-1,48,87,85,74,58,86,67,86,78,50,70,58
+Q15264266,30 Hudson Yards,New York,wtg-1,43,82,83,79,73,83,69,80,51,73,72,58
+Q4635219,33 Thomas Street,New York,wtg-1,49,84,57,98,56,93,93,50,74,87,43,87
+Q941908,3 World Trade Center,New York,wtg-1,60,88,83,83,73,74,74,74,46,74,79,91
+Q218305,40 Wall Street,New York,wtg-1,44,54,50,85,77,87,80,91,66,83,76,85
+Q233940,432 Park Avenue,New York,wtg-1,63,95,98,92,59,82,70,85,72,50,56,46
 Q270066,7 World Trade Center,New York,wtg-1,75,96,85,67,70,71,73,78,46,88,88,96
 Q217717,American Museum of Natural History,New York,wtg-1,48,70,61,73,74,81,77,82,78,77,70,74
+Q609551,Arthur Ashe Stadium,New York,wtg-1,63,93,98,100,87,78,46,50,46,100,93,96
 Q125006,Brooklyn Bridge,New York,wtg-1,25,81,77,86,46,75,61,61,78,90,88,96
+Q865655,Cathedral of St. John the Divine,New York,wtg-1,50,84,78,75,70,75,85,80,70,68,73,55
 Q160409,Central Park,New York,wtg-1,47,80,69,71,67,76,78,79,75,73,70,62
 Q2631701,Central Park Tower,New York,wtg-1,41,85,80,83,71,75,51,77,67,71,68,76
 Q11274,Chrysler Building,New York,wtg-1,25,75,75,79,70,81,76,83,73,69,70,80
+Q1072882,Citi Field,New York,wtg-1,75,96,89,66,60,66,50,69,70,50,86,96
+Q391243,Citigroup Center,New York,wtg-1,67,96,100,50,46,86,89,79,55,59,80,93
 Q9188,Empire State Building,New York,wtg-1,38,76,72,75,59,84,82,84,63,71,67,75
+Q28916452,Fearless Girl,New York,wtg-1,58,93,50,57,55,79,76,79,63,78,78,80
+Q745296,Flushing Meadows–Corona Park,New York,wtg-1,64,65,88,82,76,73,73,50,46,92,78,96
+Q682827,Frick Collection,New York,wtg-1,83,91,50,50,60,75,73,78,80,84,75,73
+Q1025105,Grant's Tomb,New York,wtg-1,48,69,74,62,71,72,63,78,83,81,60,83
+Q239043,Green-Wood Cemetery,New York,wtg-1,25,69,75,80,76,75,75,79,82,76,68,80
+Q859452,Hearst Tower,New York,wtg-1,53,81,67,88,84,85,87,88,66,73,72,46
 Q843869,High Line,New York,wtg-1,57,87,66,71,56,65,75,77,66,59,73,95
 Q186125,Madison Square Garden,New York,wtg-1,57,77,73,63,46,92,96,97,93,50,58,82
+Q125050,Manhattan Bridge,New York,wtg-1,39,85,75,80,60,63,75,79,80,81,82,47
+Q464482,MetLife Building,New York,wtg-1,25,75,65,82,77,79,80,91,76,65,63,75
 Q160236,Metropolitan Museum of Art,New York,wtg-1,58,73,70,76,46,81,78,82,80,81,74,84
 Q188740,Museum of Modern Art,New York,wtg-1,45,70,63,66,67,84,83,81,78,76,73,77
 Q1136137,National September 11 Memorial & Museum,New York,wtg-1,65,95,50,86,74,86,89,84,46,88,93,96
+Q18398409,One Vanderbilt,New York,wtg-1,43,79,71,77,75,80,70,76,68,68,65,76
 Q11245,One World Trade Center,New York,wtg-1,48,81,78,78,60,75,75,77,46,81,83,90
+Q753437,Radio City Music Hall,New York,wtg-1,77,85,72,89,90,55,79,94,84,88,53,46
 Q11277,Rockefeller Center,New York,wtg-1,43,83,78,87,74,86,82,86,75,78,52,46
+Q737484,Seagram Building,New York,wtg-1,47,74,68,68,64,82,76,88,68,70,69,70
 Q201469,Solomon R. Guggenheim Museum,New York,wtg-1,64,76,67,74,71,81,80,88,82,50,79,74
 Q9202,Statue of Liberty,New York,wtg-1,43,77,50,75,73,83,55,84,76,79,74,80
+Q624556,St. Patrick's Cathedral,New York,wtg-1,73,76,66,68,68,86,85,85,80,79,67,46
 Q607212,Studio 54,New York,wtg-1,47,70,70,66,75,71,79,86,74,86,72,68
 Q11259,Times Square,New York,wtg-1,25,73,65,76,67,85,86,87,74,77,71,70
+Q866896,Trinity Church,New York,wtg-1,65,83,75,70,66,74,73,80,65,74,72,65
 Q868772,Trump Tower,New York,wtg-1,28,70,50,90,89,96,71,98,76,78,43,90
+Q1351288,USS Intrepid,New York,wtg-1,64,80,71,73,55,71,70,75,75,83,74,71
+Q125673,Verrazzano–Narrows Bridge,New York,wtg-1,52,84,67,68,66,76,74,71,79,83,43,84
+Q217652,Woolworth Building,New York,wtg-1,46,75,70,71,76,85,80,82,61,63,67,70
 Q753529,Yankee Stadium,New York,wtg-1,75,96,93,69,68,65,65,78,70,50,81,96
