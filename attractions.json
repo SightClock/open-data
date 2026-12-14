@@ -9,7 +9,7 @@
     "Official prices: observed manually on official websites; facts only (amount, currency, ticket label, date, URL)."
   ],
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-13T17:57:14.642Z",
+  "generated_at": "2026-12-14T19:47:55.708Z",
   "data": [
     {
       "qid": "Q371908",
@@ -1389,6 +1389,15 @@
       "lon": 23.74148
     },
     {
+      "qid": "Q242741",
+      "name": "Erechtheion",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/erechtheion/",
+      "lat": 37.97208,
+      "lon": 23.72653
+    },
+    {
       "qid": "Q1362125",
       "name": "First Cemetery of Athens",
       "city": "Athens",
@@ -1425,6 +1434,15 @@
       "lon": 23.66454
     },
     {
+      "qid": "Q630974",
+      "name": "Kerameikos",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/kerameikos/",
+      "lat": 37.97833,
+      "lon": 23.71861
+    },
+    {
       "qid": "Q620473",
       "name": "Leoforos Alexandras Stadium",
       "city": "Athens",
@@ -1441,6 +1459,15 @@
       "url": "https://sightclock.com/en/greece/athens/metropolitan-cathedral-of-athens/",
       "lat": 37.97528,
       "lon": 23.73
+    },
+    {
+      "qid": "Q1357713",
+      "name": "Mount Lycabettus",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/mount-lycabettus/",
+      "lat": 37.98306,
+      "lon": 23.74694
     },
     {
       "qid": "Q637187",
@@ -1486,6 +1513,15 @@
       "url": "https://sightclock.com/en/greece/athens/panathenaic-stadium/",
       "lat": 37.96833,
       "lon": 23.74111
+    },
+    {
+      "qid": "Q10288",
+      "name": "Parthenon",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/parthenon/",
+      "lat": 37.97153,
+      "lon": 23.7266
     },
     {
       "qid": "Q2720176",
@@ -1569,6 +1605,15 @@
       "lon": 23.7249
     },
     {
+      "qid": "Q756824",
+      "name": "Temple of Hephaestus",
+      "city": "Athens",
+      "country": "Greece",
+      "url": "https://sightclock.com/en/greece/athens/temple-of-hephaestus/",
+      "lat": 37.97562,
+      "lon": 23.72139
+    },
+    {
       "qid": "Q1123019",
       "name": "Temple of Olympian Zeus",
       "city": "Athens",
@@ -1587,13 +1632,265 @@
       "lon": 23.72778
     },
     {
-      "qid": "Q2091482",
-      "name": "USS Charrette",
-      "city": "Athens",
-      "country": "Greece",
-      "url": "https://sightclock.com/en/greece/athens/uss-charrette/",
-      "lat": 37.9342,
-      "lon": 23.6847
+      "qid": "Q623345",
+      "name": "Aquincum",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/aquincum/",
+      "lat": 47.56414,
+      "lon": 19.04947
+    },
+    {
+      "qid": "Q46313",
+      "name": "Buda Castle",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/buda-castle/",
+      "lat": 47.49611,
+      "lon": 19.03972
+    },
+    {
+      "qid": "Q109933478",
+      "name": "Carmelite Monastery of Buda",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/carmelite-monastery-of-buda/",
+      "lat": 47.49833,
+      "lon": 19.03781
+    },
+    {
+      "qid": "Q427016",
+      "name": "City Park",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/city-park/",
+      "lat": 47.51389,
+      "lon": 19.08472
+    },
+    {
+      "qid": "Q754397",
+      "name": "Dohány Street Synagogue",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/dohany-street-synagogue/",
+      "lat": 47.4959,
+      "lon": 19.0607
+    },
+    {
+      "qid": "Q17394000",
+      "name": "Ferencváros Stadion",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/ferencvaros-stadion/",
+      "lat": 47.47528,
+      "lon": 19.09611
+    },
+    {
+      "qid": "Q493117",
+      "name": "Fisherman's Bastion",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/fishermans-bastion/",
+      "lat": 47.50222,
+      "lon": 19.03472
+    },
+    {
+      "qid": "Q288130",
+      "name": "Fiume Road Graveyard",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/fiume-road-graveyard/",
+      "lat": 47.49577,
+      "lon": 19.09059
+    },
+    {
+      "qid": "Q646140",
+      "name": "Gellért Baths",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/gellert-baths/",
+      "lat": 47.48371,
+      "lon": 19.05097
+    },
+    {
+      "qid": "Q299973",
+      "name": "Heroes' Square",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/heroes-square/",
+      "lat": 47.51528,
+      "lon": 19.07806
+    },
+    {
+      "qid": "Q372376",
+      "name": "House of Terror",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/house-of-terror/",
+      "lat": 47.50683,
+      "lon": 19.06514
+    },
+    {
+      "qid": "Q914141",
+      "name": "Hungarian National Museum",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/hungarian-national-museum/",
+      "lat": 47.49111,
+      "lon": 19.06278
+    },
+    {
+      "qid": "Q11819",
+      "name": "Hungarian Parliament Building",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/hungarian-parliament-building/",
+      "lat": 47.50694,
+      "lon": 19.04556
+    },
+    {
+      "qid": "Q36833",
+      "name": "Hungarian State Opera House",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/hungarian-state-opera-house/",
+      "lat": 47.50278,
+      "lon": 19.05833
+    },
+    {
+      "qid": "Q915195",
+      "name": "Liberty Bridge",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/liberty-bridge/",
+      "lat": 47.48556,
+      "lon": 19.055
+    },
+    {
+      "qid": "Q493133",
+      "name": "Matthias Church",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/matthias-church/",
+      "lat": 47.50194,
+      "lon": 19.03417
+    },
+    {
+      "qid": "Q1069906",
+      "name": "Memento Park",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/memento-park/",
+      "lat": 47.4263,
+      "lon": 18.9989
+    },
+    {
+      "qid": "Q840886",
+      "name": "Museum of Fine Arts",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/museum-of-fine-arts/",
+      "lat": 47.51587,
+      "lon": 19.07678
+    },
+    {
+      "qid": "Q96395325",
+      "name": "MVM Dome",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/mvm-dome/",
+      "lat": 47.47378,
+      "lon": 19.10048
+    },
+    {
+      "qid": "Q60761124",
+      "name": "National Athletics Centre",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/national-athletics-centre/",
+      "lat": 47.46333,
+      "lon": 19.07
+    },
+    {
+      "qid": "Q39069592",
+      "name": "Puskás Aréna",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/puskas-arena/",
+      "lat": 47.50303,
+      "lon": 19.09793
+    },
+    {
+      "qid": "Q927806",
+      "name": "Sándor Palace",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/sandor-palace/",
+      "lat": 47.4978,
+      "lon": 19.0382
+    },
+    {
+      "qid": "Q473811",
+      "name": "Shoes on the Danube Bank",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/shoes-on-the-danube-bank/",
+      "lat": 47.5039,
+      "lon": 19.04478
+    },
+    {
+      "qid": "Q98077851",
+      "name": "Statue of Columbo",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/statue-of-columbo/",
+      "lat": 47.5126,
+      "lon": 19.0489
+    },
+    {
+      "qid": "Q338665",
+      "name": "St. Stephen's Basilica",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/st-stephens-basilica/",
+      "lat": 47.50083,
+      "lon": 19.05389
+    },
+    {
+      "qid": "Q465534",
+      "name": "Széchenyi Chain Bridge",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/szechenyi-chain-bridge/",
+      "lat": 47.49891,
+      "lon": 19.04353
+    },
+    {
+      "qid": "Q194783",
+      "name": "Széchenyi thermal bath",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/szechenyi-thermal-bath/",
+      "lat": 47.51833,
+      "lon": 19.08222
+    },
+    {
+      "qid": "Q1092030",
+      "name": "Vajdahunyad Castle",
+      "city": "Budapest",
+      "country": "Hungary",
+      "url": "https://sightclock.com/en/hungary/budapest/vajdahunyad-castle/",
+      "lat": 47.51528,
+      "lon": 19.08195
+    },
+    {
+      "qid": "Q388448",
+      "name": "Bargello",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/bargello/",
+      "lat": 43.7704,
+      "lon": 11.25801
     },
     {
       "qid": "Q573881",
@@ -1603,6 +1900,24 @@
       "url": "https://sightclock.com/en/italy/florence/basilica-of-san-lorenzo/",
       "lat": 43.775,
       "lon": 11.25389
+    },
+    {
+      "qid": "Q72786",
+      "name": "Belvedere (Florence)",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/belvedere-florence/",
+      "lat": 43.76305,
+      "lon": 11.25374
+    },
+    {
+      "qid": "Q888825",
+      "name": "Boboli Gardens",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/boboli-gardens/",
+      "lat": 43.7618,
+      "lon": 11.24661
     },
     {
       "qid": "Q732511",
@@ -1632,6 +1947,33 @@
       "lon": 11.25889
     },
     {
+      "qid": "Q13453137",
+      "name": "Museo Nazionale di San Marco",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/museo-nazionale-di-san-marco/",
+      "lat": 43.7782,
+      "lon": 11.25933
+    },
+    {
+      "qid": "Q2517185",
+      "name": "Officina Profumo-Farmaceutica di Santa Maria Novella",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/officina-profumo-farmaceutica-di-santa-maria-novella/",
+      "lat": 43.77457,
+      "lon": 11.24697
+    },
+    {
+      "qid": "Q860816",
+      "name": "Orsanmichele",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/orsanmichele/",
+      "lat": 43.77071,
+      "lon": 11.25505
+    },
+    {
       "qid": "Q911047",
       "name": "Palazzo Medici Riccardi",
       "city": "Florence",
@@ -1650,6 +1992,24 @@
       "lon": 11.25001
     },
     {
+      "qid": "Q923702",
+      "name": "Palazzo Rucellai",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/palazzo-rucellai/",
+      "lat": 43.77128,
+      "lon": 11.2496
+    },
+    {
+      "qid": "Q521619",
+      "name": "Palazzo Strozzi",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/palazzo-strozzi/",
+      "lat": 43.7713,
+      "lon": 11.25239
+    },
+    {
       "qid": "Q271928",
       "name": "Palazzo Vecchio",
       "city": "Florence",
@@ -1659,6 +2019,15 @@
       "lon": 11.25611
     },
     {
+      "qid": "Q600355",
+      "name": "Pazzi Chapel",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/pazzi-chapel/",
+      "lat": 43.76738,
+      "lon": 11.26282
+    },
+    {
       "qid": "Q599034",
       "name": "Perseus with the Head of Medusa",
       "city": "Florence",
@@ -1666,6 +2035,15 @@
       "url": "https://sightclock.com/en/italy/florence/perseus-with-the-head-of-medusa/",
       "lat": 43.7692,
       "lon": 11.2558
+    },
+    {
+      "qid": "Q2252810",
+      "name": "Piazza del Duomo (Florence)",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/piazza-del-duomo-florence/",
+      "lat": 43.77287,
+      "lon": 11.25656
     },
     {
       "qid": "Q849846",
@@ -1695,6 +2073,15 @@
       "lon": 11.25319
     },
     {
+      "qid": "Q844337",
+      "name": "San Miniato al Monte",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/san-miniato-al-monte/",
+      "lat": 43.75944,
+      "lon": 11.265
+    },
+    {
       "qid": "Q51177",
       "name": "Santa Croce",
       "city": "Florence",
@@ -1711,6 +2098,24 @@
       "url": "https://sightclock.com/en/italy/florence/santa-maria-novella/",
       "lat": 43.7743,
       "lon": 11.24937
+    },
+    {
+      "qid": "Q2287001",
+      "name": "Santissima Annunziata",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/santissima-annunziata/",
+      "lat": 43.7769,
+      "lon": 11.26128
+    },
+    {
+      "qid": "Q1519975",
+      "name": "Santo Spirito",
+      "city": "Florence",
+      "country": "Italy",
+      "url": "https://sightclock.com/en/italy/florence/santo-spirito/",
+      "lat": 43.76722,
+      "lon": 11.24778
     },
     {
       "qid": "Q270474",
@@ -2811,6 +3216,15 @@
       "lon": 139.74838
     },
     {
+      "qid": "Q1807688",
+      "name": "Aalsmeer Flower Auction",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/aalsmeer-flower-auction/",
+      "lat": 52.26107,
+      "lon": 4.78223
+    },
+    {
       "qid": "Q165366",
       "name": "Anne Frank House",
       "city": "Amsterdam",
@@ -2847,6 +3261,15 @@
       "lon": 4.89278
     },
     {
+      "qid": "Q51411",
+      "name": "Homomonument",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/homomonument/",
+      "lat": 52.37444,
+      "lon": 4.88472
+    },
+    {
       "qid": "Q207109",
       "name": "Johan Cruyff Arena",
       "city": "Amsterdam",
@@ -2865,6 +3288,24 @@
       "lon": 4.88297
     },
     {
+      "qid": "Q473851",
+      "name": "National Monument",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/national-monument/",
+      "lat": 52.37284,
+      "lon": 4.89367
+    },
+    {
+      "qid": "Q1422000",
+      "name": "NEMO",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/nemo/",
+      "lat": 52.37411,
+      "lon": 4.91239
+    },
+    {
       "qid": "Q503319",
       "name": "Olympic Stadium",
       "city": "Amsterdam",
@@ -2881,6 +3322,15 @@
       "url": "https://sightclock.com/en/netherlands/amsterdam/oude-kerk/",
       "lat": 52.37417,
       "lon": 4.89806
+    },
+    {
+      "qid": "Q1535378",
+      "name": "Paradiso",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/paradiso/",
+      "lat": 52.36214,
+      "lon": 4.88387
     },
     {
       "qid": "Q1853707",
@@ -2908,6 +3358,15 @@
       "url": "https://sightclock.com/en/netherlands/amsterdam/royal-palace-of-amsterdam/",
       "lat": 52.37317,
       "lon": 4.89136
+    },
+    {
+      "qid": "Q3329876",
+      "name": "Sexmuseum Amsterdam",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/sexmuseum-amsterdam/",
+      "lat": 52.37658,
+      "lon": 4.89728
     },
     {
       "qid": "Q924335",
@@ -2944,6 +3403,24 @@
       "url": "https://sightclock.com/en/netherlands/amsterdam/westerkerk/",
       "lat": 52.3745,
       "lon": 4.8839
+    },
+    {
+      "qid": "Q1822492",
+      "name": "Yab Yum",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/yab-yum/",
+      "lat": 52.37056,
+      "lon": 4.88861
+    },
+    {
+      "qid": "Q71922",
+      "name": "Ziggo Dome",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://sightclock.com/en/netherlands/amsterdam/ziggo-dome/",
+      "lat": 52.31333,
+      "lon": 4.93694
     },
     {
       "qid": "Q721152",
@@ -3207,6 +3684,312 @@
       "lon": -9.09139
     },
     {
+      "qid": "Q2744014",
+      "name": "ArtScience Museum",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/artscience-museum/",
+      "lat": 1.28611,
+      "lon": 103.859
+    },
+    {
+      "qid": "Q113800717",
+      "name": "Bird Paradise",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/bird-paradise/",
+      "lat": 1.40747,
+      "lon": 103.78182
+    },
+    {
+      "qid": "Q1108329",
+      "name": "Bishan Stadium",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/bishan-stadium/",
+      "lat": 1.35455,
+      "lon": 103.85147
+    },
+    {
+      "qid": "Q839965",
+      "name": "Buddha Tooth Relic Temple and Museum",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/buddha-tooth-relic-temple-and-museum/",
+      "lat": 1.28155,
+      "lon": 103.844
+    },
+    {
+      "qid": "Q1318670",
+      "name": "Chinatown",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/chinatown/",
+      "lat": 1.28361,
+      "lon": 103.84417
+    },
+    {
+      "qid": "Q3238227",
+      "name": "City Harvest Church",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/city-harvest-church/",
+      "lat": 1.29376,
+      "lon": 103.85745
+    },
+    {
+      "qid": "Q559113",
+      "name": "Esplanade – Theatres on the Bay",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/esplanade-theatres-on-the-bay/",
+      "lat": 1.28972,
+      "lon": 103.85528
+    },
+    {
+      "qid": "Q1438470",
+      "name": "Fort Canning Hill",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/fort-canning-hill/",
+      "lat": 1.29444,
+      "lon": 103.847
+    },
+    {
+      "qid": "Q630135",
+      "name": "Gardens by the Bay",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/gardens-by-the-bay/",
+      "lat": 1.28332,
+      "lon": 103.86527
+    },
+    {
+      "qid": "Q28873239",
+      "name": "Guoco Tower",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/guoco-tower/",
+      "lat": 1.2771,
+      "lon": 103.8461
+    },
+    {
+      "qid": "Q1018484",
+      "name": "Haw Par Villa",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/haw-par-villa/",
+      "lat": 1.28417,
+      "lon": 103.78222
+    },
+    {
+      "qid": "Q3270373",
+      "name": "Jalan Besar Stadium",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/jalan-besar-stadium/",
+      "lat": 1.31002,
+      "lon": 103.86035
+    },
+    {
+      "qid": "Q28419359",
+      "name": "Jewel Changi Airport",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/jewel-changi-airport/",
+      "lat": 1.36022,
+      "lon": 103.98976
+    },
+    {
+      "qid": "Q5164818",
+      "name": "Kwan Im Thong Hood Cho Temple",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/kwan-im-thong-hood-cho-temple/",
+      "lat": 1.30087,
+      "lon": 103.853
+    },
+    {
+      "qid": "Q548679",
+      "name": "Marina Bay Sands",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/marina-bay-sands/",
+      "lat": 1.2825,
+      "lon": 103.86
+    },
+    {
+      "qid": "Q6819812",
+      "name": "Merlion Park",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/merlion-park/",
+      "lat": 1.28683,
+      "lon": 103.855
+    },
+    {
+      "qid": "Q6970475",
+      "name": "National Gallery Singapore",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/national-gallery-singapore/",
+      "lat": 1.29049,
+      "lon": 103.85186
+    },
+    {
+      "qid": "Q4201688",
+      "name": "National Stadium",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/national-stadium/",
+      "lat": 1.30441,
+      "lon": 103.87426
+    },
+    {
+      "qid": "Q2234723",
+      "name": "Night Safari",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/night-safari/",
+      "lat": 1.40402,
+      "lon": 103.78922
+    },
+    {
+      "qid": "Q333305",
+      "name": "One Raffles Place",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/one-raffles-place/",
+      "lat": 1.28426,
+      "lon": 103.85106
+    },
+    {
+      "qid": "Q3365482",
+      "name": "Parkview Square",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/parkview-square/",
+      "lat": 1.30014,
+      "lon": 103.858
+    },
+    {
+      "qid": "Q870844",
+      "name": "Sentosa",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/sentosa/",
+      "lat": 1.248,
+      "lon": 103.83
+    },
+    {
+      "qid": "Q3046409",
+      "name": "Singapore Botanic Gardens",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/singapore-botanic-gardens/",
+      "lat": 1.3151,
+      "lon": 103.8162
+    },
+    {
+      "qid": "Q752407",
+      "name": "Singapore Flyer",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/singapore-flyer/",
+      "lat": 1.28939,
+      "lon": 103.86322
+    },
+    {
+      "qid": "Q618988",
+      "name": "Singapore Indoor Stadium",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/singapore-indoor-stadium/",
+      "lat": 1.30056,
+      "lon": 103.87444
+    },
+    {
+      "qid": "Q2709506",
+      "name": "Singapore Zoo",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/singapore-zoo/",
+      "lat": 1.40471,
+      "lon": 103.79105
+    },
+    {
+      "qid": "Q2428845",
+      "name": "Sri Mariamman Temple",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/sri-mariamman-temple/",
+      "lat": 1.28261,
+      "lon": 103.845
+    },
+    {
+      "qid": "Q168806",
+      "name": "St Andrew's Cathedral",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/st-andrews-cathedral/",
+      "lat": 1.29222,
+      "lon": 103.85222
+    },
+    {
+      "qid": "Q1907146",
+      "name": "Sultan Mosque",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/sultan-mosque/",
+      "lat": 1.30214,
+      "lon": 103.859
+    },
+    {
+      "qid": "Q843531",
+      "name": "The Istana",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/the-istana/",
+      "lat": 1.30686,
+      "lon": 103.84315
+    },
+    {
+      "qid": "Q7757213",
+      "name": "The Pinnacle@Duxton",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/the-pinnacle-duxton/",
+      "lat": 1.27667,
+      "lon": 103.84139
+    },
+    {
+      "qid": "Q2158122",
+      "name": "Thian Hock Keng Temple",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/thian-hock-keng-temple/",
+      "lat": 1.28106,
+      "lon": 103.84753
+    },
+    {
+      "qid": "Q3537543",
+      "name": "Transformers: The Ride – 3D",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/transformers-the-ride-3d/",
+      "lat": 1.25389,
+      "lon": 103.821
+    },
+    {
+      "qid": "Q1186714",
+      "name": "Universal Studios Singapore",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://sightclock.com/en/singapore/singapore/universal-studios-singapore/",
+      "lat": 1.255,
+      "lon": 103.82167
+    },
+    {
       "qid": "Q631075",
       "name": "Arc de Triomf",
       "city": "Barcelona",
@@ -3252,6 +4035,24 @@
       "lon": 2.15064
     },
     {
+      "qid": "Q2160663",
+      "name": "Church of Colònia Güell",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/church-of-colonia-guell/",
+      "lat": 41.3638,
+      "lon": 2.02785
+    },
+    {
+      "qid": "Q2288815",
+      "name": "Columbus Monument",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/columbus-monument/",
+      "lat": 41.3758,
+      "lon": 2.17776
+    },
+    {
       "qid": "Q275715",
       "name": "Estadi Olímpic Lluís Companys",
       "city": "Barcelona",
@@ -3268,6 +4069,15 @@
       "url": "https://sightclock.com/en/spain/barcelona/johan-cruyff-stadium/",
       "lat": 41.37422,
       "lon": 2.05051
+    },
+    {
+      "qid": "Q337522",
+      "name": "La Monumental",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/la-monumental/",
+      "lat": 41.4,
+      "lon": 2.18111
     },
     {
       "qid": "Q207870",
@@ -3288,6 +4098,15 @@
       "lon": 2.16617
     },
     {
+      "qid": "Q126453",
+      "name": "Montjuïc Cemetery",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/montjuic-cemetery/",
+      "lat": 41.35213,
+      "lon": 2.15363
+    },
+    {
       "qid": "Q861252",
       "name": "Museu Nacional d'Art de Catalunya",
       "city": "Barcelona",
@@ -3295,6 +4114,15 @@
       "url": "https://sightclock.com/en/spain/barcelona/museu-nacional-dart-de-catalunya/",
       "lat": 41.36833,
       "lon": 2.15331
+    },
+    {
+      "qid": "Q1050032",
+      "name": "Museu Picasso",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/museu-picasso/",
+      "lat": 41.38522,
+      "lon": 2.18089
     },
     {
       "qid": "Q327940",
@@ -3333,6 +4161,24 @@
       "lon": 2.15278
     },
     {
+      "qid": "Q822881",
+      "name": "Plaça de Catalunya",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/placa-de-catalunya/",
+      "lat": 41.38703,
+      "lon": 2.17008
+    },
+    {
+      "qid": "Q2013874",
+      "name": "Plaça d'Espanya",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/placa-despanya/",
+      "lat": 41.37504,
+      "lon": 2.14911
+    },
+    {
       "qid": "Q473223",
       "name": "RCDE Stadium",
       "city": "Barcelona",
@@ -3340,6 +4186,15 @@
       "url": "https://sightclock.com/en/spain/barcelona/rcde-stadium/",
       "lat": 41.34786,
       "lon": 2.07567
+    },
+    {
+      "qid": "Q1519964",
+      "name": "Royal Square",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/royal-square/",
+      "lat": 41.38,
+      "lon": 2.175
     },
     {
       "qid": "Q48435",
@@ -3376,6 +4231,24 @@
       "url": "https://sightclock.com/en/spain/barcelona/torre-glories/",
       "lat": 41.40349,
       "lon": 2.18952
+    },
+    {
+      "qid": "Q7919738",
+      "name": "Venetian Towers",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/venetian-towers/",
+      "lat": 41.37423,
+      "lon": 2.14997
+    },
+    {
+      "qid": "Q2648632",
+      "name": "W Barcelona",
+      "city": "Barcelona",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/barcelona/w-barcelona/",
+      "lat": 41.36863,
+      "lon": 2.19
     },
     {
       "qid": "Q576339",
@@ -3531,6 +4404,60 @@
       "lon": -3.68835
     },
     {
+      "qid": "Q1369462",
+      "name": "Butarque Stadium",
+      "city": "Madrid",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/madrid/butarque-stadium/",
+      "lat": 40.3404,
+      "lon": -3.7607
+    },
+    {
+      "qid": "Q1046524",
+      "name": "Casa de Campo",
+      "city": "Madrid",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/madrid/casa-de-campo/",
+      "lat": 40.42291,
+      "lon": -3.75595
+    },
+    {
+      "qid": "Q2916187",
+      "name": "El Rastro",
+      "city": "Madrid",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/madrid/el-rastro/",
+      "lat": 40.40889,
+      "lon": -3.7075
+    },
+    {
+      "qid": "Q929109",
+      "name": "Estadio Coliseum",
+      "city": "Madrid",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/madrid/estadio-coliseum/",
+      "lat": 40.32556,
+      "lon": -3.71472
+    },
+    {
+      "qid": "Q756621",
+      "name": "Las Ventas",
+      "city": "Madrid",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/madrid/las-ventas/",
+      "lat": 40.43208,
+      "lon": -3.66328
+    },
+    {
+      "qid": "Q3288223",
+      "name": "Liria Palace",
+      "city": "Madrid",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/madrid/liria-palace/",
+      "lat": 40.4277,
+      "lon": -3.7124
+    },
+    {
       "qid": "Q1369687",
       "name": "Metropolitano Stadium",
       "city": "Madrid",
@@ -3585,6 +4512,24 @@
       "lon": -3.69167
     },
     {
+      "qid": "Q9054619",
+      "name": "Palacio de las Cortes",
+      "city": "Madrid",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/madrid/palacio-de-las-cortes/",
+      "lat": 40.4164,
+      "lon": -3.69654
+    },
+    {
+      "qid": "Q1635932",
+      "name": "Palacio Vistalegre",
+      "city": "Madrid",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/madrid/palacio-vistalegre/",
+      "lat": 40.38611,
+      "lon": -3.73889
+    },
+    {
       "qid": "Q1131807",
       "name": "Parque del Buen Retiro",
       "city": "Madrid",
@@ -3601,6 +4546,15 @@
       "url": "https://sightclock.com/en/spain/madrid/plaza-de-cibeles/",
       "lat": 40.41917,
       "lon": -3.69306
+    },
+    {
+      "qid": "Q1326261",
+      "name": "Plaza de España",
+      "city": "Madrid",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/madrid/plaza-de-espana/",
+      "lat": 40.42339,
+      "lon": -3.71223
     },
     {
       "qid": "Q1123493",
@@ -3648,6 +4602,15 @@
       "lon": -3.71431
     },
     {
+      "qid": "Q211250",
+      "name": "Teatro Real",
+      "city": "Madrid",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/madrid/teatro-real/",
+      "lat": 40.41824,
+      "lon": -3.71037
+    },
+    {
       "qid": "Q1140249",
       "name": "Temple of Debod",
       "city": "Madrid",
@@ -3664,6 +4627,15 @@
       "url": "https://sightclock.com/en/spain/madrid/thyssen-bornemisza-museum/",
       "lat": 40.41604,
       "lon": -3.69493
+    },
+    {
+      "qid": "Q519568",
+      "name": "Torre Moeve",
+      "city": "Madrid",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/madrid/torre-moeve/",
+      "lat": 40.47556,
+      "lon": -3.68778
     },
     {
       "qid": "Q1364394",
@@ -4071,6 +5043,15 @@
       "lon": 55.27917
     },
     {
+      "qid": "Q62939",
+      "name": "Burj Al Arab",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "url": "https://sightclock.com/en/united-arab-emirates/dubai/burj-al-arab/",
+      "lat": 25.14139,
+      "lon": 55.18528
+    },
+    {
       "qid": "Q12495",
       "name": "Burj Khalifa",
       "city": "Dubai",
@@ -4089,6 +5070,15 @@
       "lon": 55.27506
     },
     {
+      "qid": "Q20386392",
+      "name": "Dubai Frame",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "url": "https://sightclock.com/en/united-arab-emirates/dubai/dubai-frame/",
+      "lat": 25.23553,
+      "lon": 55.30032
+    },
+    {
       "qid": "Q5310547",
       "name": "Dubai Gold Souk",
       "city": "Dubai",
@@ -4105,6 +5095,15 @@
       "url": "https://sightclock.com/en/united-arab-emirates/dubai/dubai-international-financial-centre/",
       "lat": 25.21417,
       "lon": 55.28139
+    },
+    {
+      "qid": "Q1133309",
+      "name": "Dubai Mall",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "url": "https://sightclock.com/en/united-arab-emirates/dubai/dubai-mall/",
+      "lat": 25.1975,
+      "lon": 55.27917
     },
     {
       "qid": "Q2125281",
@@ -4134,6 +5133,15 @@
       "lon": 55.28194
     },
     {
+      "qid": "Q2298717",
+      "name": "Jumeirah Mosque",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "url": "https://sightclock.com/en/united-arab-emirates/dubai/jumeirah-mosque/",
+      "lat": 25.23397,
+      "lon": 55.2655
+    },
+    {
       "qid": "Q22948398",
       "name": "Museum of the Future",
       "city": "Dubai",
@@ -4141,6 +5149,15 @@
       "url": "https://sightclock.com/en/united-arab-emirates/dubai/museum-of-the-future/",
       "lat": 25.21912,
       "lon": 55.2821
+    },
+    {
+      "qid": "Q277294",
+      "name": "Palm Jumeirah",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "url": "https://sightclock.com/en/united-arab-emirates/dubai/palm-jumeirah/",
+      "lat": 25.11722,
+      "lon": 55.13444
     },
     {
       "qid": "Q7590104",

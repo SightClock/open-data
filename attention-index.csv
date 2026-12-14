@@ -1,4 +1,4 @@
-# CC BY 4.0 — SightClock — https://sightclock.com/en/data/ — generated 2026-12-13
+# CC BY 4.0 — SightClock — https://sightclock.com/en/data/ — generated 2026-12-14
 qid,attraction,city,country,period,january,february,march,april,may,june,july,august,september,october,november,december,quietest_month,busiest_month,spread
 Q371908,Albertina,Vienna,Austria,Dec 2023–Nov 2026,102,85,98,105,106,91,97,108,102,106,95,106,February,August,23
 Q17310225,Allianz Stadion,Vienna,Austria,Dec 2023–Nov 2026,65,82,119,116,87,83,104,196,91,89,85,82,January,August,131
@@ -153,17 +153,21 @@ Q1728667,Church of Panagia Kapnikarea,Athens,Greece,Dec 2023–Nov 2026,75,71,86
 Q2615369,Church of the Holy Apostles,Athens,Greece,Dec 2023–Nov 2026,101,90,109,111,124,113,85,91,107,103,85,81,December,May,43
 Q500444,Daphni Monastery,Athens,Greece,Dec 2023–Nov 2026,92,87,111,114,114,100,93,98,100,105,94,93,February,April,27
 Q12881012,Ellinikon Metropolitan Park,Athens,Greece,Dec 2023–Nov 2026,88,80,80,109,104,98,123,131,101,100,94,93,February,August,51
+Q242741,Erechtheion,Athens,Greece,Dec 2023–Nov 2026,104,92,101,100,114,96,91,85,112,127,99,79,December,October,48
 Q1362125,First Cemetery of Athens,Athens,Greece,Dec 2023–Nov 2026,102,94,108,111,101,95,111,102,103,100,94,81,December,April,30
 Q651638,Greek cruiser Georgios Averof,Athens,Greece,Dec 2023–Nov 2026,101,91,114,92,97,82,84,94,105,98,141,101,June,November,59
 Q1455447,Hadrian's Library,Athens,Greece,Dec 2023–Nov 2026,69,74,99,123,145,125,111,105,124,113,64,50,December,May,95
 Q213508,Karaiskakis Stadium,Athens,Greece,Dec 2023–Nov 2026,66,74,116,101,178,76,70,102,116,114,128,60,December,May,118
+Q630974,Kerameikos,Athens,Greece,Dec 2023–Nov 2026,103,99,122,124,113,99,88,88,101,112,81,70,December,April,54
 Q620473,Leoforos Alexandras Stadium,Athens,Greece,Dec 2023–Nov 2026,86,84,85,82,167,84,120,104,114,115,87,73,December,May,94
 Q981372,Metropolitan Cathedral of Athens,Athens,Greece,Dec 2023–Nov 2026,93,83,99,111,121,99,97,98,116,114,83,86,February,May,38
+Q1357713,Mount Lycabettus,Athens,Greece,Dec 2023–Nov 2026,81,81,101,114,124,117,106,109,119,107,75,66,December,May,58
 Q637187,National Archaeological Museum,Athens,Greece,Dec 2023–Nov 2026,98,91,101,114,116,105,101,100,107,108,84,73,December,May,43
 Q1328165,Odeon of Herodes Atticus,Athens,Greece,Dec 2023–Nov 2026,78,69,125,95,107,136,129,89,125,112,71,63,December,June,73
 Q7084890,Old Royal Palace,Athens,Greece,Dec 2023–Nov 2026,108,101,111,105,100,93,100,99,97,102,91,93,November,March,20
 Q189663,Olympic Stadium (Athens),Athens,Greece,Dec 2023–Nov 2026,72,79,89,83,133,105,128,140,97,109,103,62,December,August,78
 Q208811,Panathenaic Stadium,Athens,Greece,Dec 2023–Nov 2026,66,69,85,98,107,103,149,183,119,98,73,50,December,August,133
+Q10288,Parthenon,Athens,Greece,Dec 2023–Nov 2026,104,93,102,101,118,104,96,94,112,116,86,74,December,May,44
 Q2720176,Peace and Friendship Stadium,Athens,Greece,Dec 2023–Nov 2026,96,82,103,119,133,130,109,78,82,106,86,75,December,May,58
 Q1760491,Philopappos Monument,Athens,Greece,Dec 2023–Nov 2026,71,75,93,120,132,107,104,103,117,119,86,74,January,May,61
 Q1125096,Pnyx,Athens,Greece,Dec 2023–Nov 2026,117,95,106,111,107,87,92,85,107,108,109,76,December,January,41
@@ -173,22 +177,63 @@ Q17511186,Stavros Niarchos Foundation Cultural Center,Athens,Greece,Dec 2023–N
 Q936234,Stoa Poikile,Athens,Greece,Dec 2023–Nov 2026,110,100,106,98,107,92,92,87,101,114,104,89,August,October,27
 Q1137997,Syntagma Square,Athens,Greece,Dec 2023–Nov 2026,91,96,114,113,126,112,104,100,100,99,73,72,December,May,54
 Q384813,Temple of Athena Nike,Athens,Greece,Dec 2023–Nov 2026,99,89,104,105,118,105,100,99,108,116,87,70,December,May,48
+Q756824,Temple of Hephaestus,Athens,Greece,Dec 2023–Nov 2026,92,85,103,106,121,99,92,91,109,114,83,106,November,May,38
 Q1123019,Temple of Olympian Zeus,Athens,Greece,Dec 2023–Nov 2026,84,82,98,114,125,106,108,115,111,112,79,66,December,May,59
 Q1227044,Theatre of Dionysus,Athens,Greece,Dec 2023–Nov 2026,99,96,106,108,119,98,91,87,111,119,93,74,December,May,45
-Q2091482,USS Charrette,Athens,Greece,Dec 2023–Nov 2026,74,73,84,96,122,93,108,125,113,112,95,104,February,August,52
+Q623345,Aquincum,Budapest,Hungary,Dec 2023–Nov 2026,98,83,93,95,93,85,94,100,92,96,171,99,February,November,88
+Q46313,Buda Castle,Budapest,Hungary,Dec 2023–Nov 2026,103,91,105,100,109,96,109,112,99,101,86,88,November,August,26
+Q109933478,Carmelite Monastery of Buda,Budapest,Hungary,Dec 2023–Nov 2026,85,118,129,92,86,92,114,88,104,108,113,71,December,March,58
+Q427016,City Park,Budapest,Hungary,Dec 2023–Nov 2026,92,84,102,122,111,96,98,107,94,97,91,106,February,April,38
+Q754397,Dohány Street Synagogue,Budapest,Hungary,Dec 2023–Nov 2026,96,81,96,105,116,102,105,106,107,114,86,86,February,May,35
+Q17394000,Ferencváros Stadion,Budapest,Hungary,Dec 2023–Nov 2026,84,112,68,63,78,87,91,174,115,136,92,100,April,August,111
+Q493117,Fisherman's Bastion,Budapest,Hungary,Dec 2023–Nov 2026,99,81,97,107,112,98,109,109,96,102,92,98,February,May,31
+Q288130,Fiume Road Graveyard,Budapest,Hungary,Dec 2023–Nov 2026,82,81,83,85,83,78,109,118,114,140,130,97,June,October,62
+Q646140,Gellért Baths,Budapest,Hungary,Dec 2023–Nov 2026,99,94,108,107,118,102,109,115,98,85,89,76,December,May,42
+Q299973,Heroes' Square,Budapest,Hungary,Dec 2023–Nov 2026,89,90,104,113,121,107,108,95,106,99,77,89,November,May,44
+Q372376,House of Terror,Budapest,Hungary,Dec 2023–Nov 2026,98,100,105,105,117,91,98,102,104,108,88,83,December,May,34
+Q914141,Hungarian National Museum,Budapest,Hungary,Dec 2023–Nov 2026,113,93,113,106,102,92,101,107,97,97,94,86,December,January,27
+Q11819,Hungarian Parliament Building,Budapest,Hungary,Dec 2023–Nov 2026,94,89,101,103,105,94,97,99,98,100,124,95,February,November,35
+Q36833,Hungarian State Opera House,Budapest,Hungary,Dec 2023–Nov 2026,112,93,104,96,103,91,91,98,103,113,95,101,June,October,22
+Q915195,Liberty Bridge,Budapest,Hungary,Dec 2023–Nov 2026,101,90,100,113,120,104,97,98,97,103,88,89,November,May,32
+Q493133,Matthias Church,Budapest,Hungary,Dec 2023–Nov 2026,92,76,92,99,107,98,104,106,106,111,102,107,February,October,35
+Q1069906,Memento Park,Budapest,Hungary,Dec 2023–Nov 2026,94,87,102,107,104,92,101,111,102,107,92,101,February,August,24
+Q840886,Museum of Fine Arts,Budapest,Hungary,Dec 2023–Nov 2026,107,102,108,103,98,88,99,102,99,106,96,93,June,March,20
+Q96395325,MVM Dome,Budapest,Hungary,Dec 2023–Nov 2026,82,85,108,116,124,109,81,69,105,81,99,139,August,December,70
+Q60761124,National Athletics Centre,Budapest,Hungary,Dec 2023–Nov 2026,73,76,87,72,82,98,147,208,157,72,70,58,December,August,150
+Q39069592,Puskás Aréna,Budapest,Hungary,Dec 2023–Nov 2026,53,60,82,71,201,188,87,110,102,82,100,63,January,May,148
+Q927806,Sándor Palace,Budapest,Hungary,Dec 2023–Nov 2026,111,96,66,84,112,99,105,110,103,117,100,98,March,October,51
+Q473811,Shoes on the Danube Bank,Budapest,Hungary,Dec 2023–Nov 2026,89,84,96,117,116,97,92,94,96,105,113,100,February,April,33
+Q98077851,Statue of Columbo,Budapest,Hungary,Dec 2023–Nov 2026,93,88,96,92,99,109,103,106,101,121,103,90,February,October,33
+Q338665,St. Stephen's Basilica,Budapest,Hungary,Dec 2023–Nov 2026,82,80,97,115,112,97,95,107,102,106,89,118,February,December,38
+Q465534,Széchenyi Chain Bridge,Budapest,Hungary,Dec 2023–Nov 2026,104,92,103,104,108,100,95,100,97,104,95,98,February,May,16
+Q194783,Széchenyi thermal bath,Budapest,Hungary,Dec 2023–Nov 2026,96,85,97,97,102,93,98,113,109,112,98,100,February,August,28
+Q1092030,Vajdahunyad Castle,Budapest,Hungary,Dec 2023–Nov 2026,96,85,102,102,104,88,97,115,101,111,97,105,February,August,30
+Q388448,Bargello,Florence,Italy,Dec 2023–Nov 2026,100,95,106,112,114,102,95,89,94,103,105,84,December,May,30
 Q573881,Basilica of San Lorenzo,Florence,Italy,Dec 2023–Nov 2026,93,90,105,118,123,104,96,94,106,112,85,73,December,May,50
+Q72786,Belvedere (Florence),Florence,Italy,Dec 2023–Nov 2026,97,167,100,104,108,86,104,93,97,103,75,67,December,February,100
+Q888825,Boboli Gardens,Florence,Italy,Dec 2023–Nov 2026,84,81,111,133,146,113,98,95,108,96,73,62,December,May,84
 Q732511,Florence Baptistery,Florence,Italy,Dec 2023–Nov 2026,99,89,115,109,118,100,92,84,100,100,81,111,November,May,37
 Q191739,Florence Cathedral,Florence,Italy,Dec 2023–Nov 2026,93,83,99,114,121,112,101,96,112,107,83,79,December,May,42
 Q10855544,Galleria dell'Accademia,Florence,Italy,Dec 2023–Nov 2026,96,88,114,117,130,109,107,104,105,95,70,64,December,May,66
+Q13453137,Museo Nazionale di San Marco,Florence,Italy,Dec 2023–Nov 2026,84,96,115,115,109,104,86,88,100,117,94,92,January,October,33
+Q2517185,Officina Profumo-Farmaceutica di Santa Maria Novella,Florence,Italy,Dec 2023–Nov 2026,71,67,82,95,119,103,103,109,127,134,95,95,February,October,67
+Q860816,Orsanmichele,Florence,Italy,Dec 2023–Nov 2026,96,105,109,110,115,96,78,89,107,118,94,83,July,October,40
 Q911047,Palazzo Medici Riccardi,Florence,Italy,Dec 2023–Nov 2026,109,104,109,114,110,99,91,97,101,104,83,80,December,April,34
 Q29286,Palazzo Pitti,Florence,Italy,Dec 2023–Nov 2026,89,84,107,116,124,113,101,101,110,105,76,73,December,May,51
+Q923702,Palazzo Rucellai,Florence,Italy,Dec 2023–Nov 2026,132,118,116,108,114,90,69,65,85,112,105,87,August,January,67
+Q521619,Palazzo Strozzi,Florence,Italy,Dec 2023–Nov 2026,107,101,108,112,105,94,88,87,111,114,92,81,December,October,33
 Q271928,Palazzo Vecchio,Florence,Italy,Dec 2023–Nov 2026,92,87,104,112,122,111,104,108,107,102,78,74,December,May,48
+Q600355,Pazzi Chapel,Florence,Italy,Dec 2023–Nov 2026,121,105,110,117,108,90,72,74,101,108,106,89,July,January,49
 Q599034,Perseus with the Head of Medusa,Florence,Italy,Dec 2023–Nov 2026,116,97,105,99,113,94,104,89,105,102,99,77,December,January,39
+Q2252810,Piazza del Duomo (Florence),Florence,Italy,Dec 2023–Nov 2026,104,90,114,118,122,115,107,92,100,93,74,72,December,May,50
 Q849846,Piazza della Signoria,Florence,Italy,Dec 2023–Nov 2026,83,101,104,116,131,111,101,94,115,101,73,70,December,May,61
 Q1348158,Piazzale Michelangelo,Florence,Italy,Dec 2023–Nov 2026,80,74,107,120,136,118,113,105,109,105,70,63,December,May,73
 Q208633,Ponte Vecchio,Florence,Italy,Dec 2023–Nov 2026,130,91,102,113,119,113,127,90,98,88,67,63,December,January,67
+Q844337,San Miniato al Monte,Florence,Italy,Dec 2023–Nov 2026,96,95,111,116,125,106,90,87,109,109,83,72,December,May,53
 Q51177,Santa Croce,Florence,Italy,Dec 2023–Nov 2026,92,83,110,118,131,110,98,90,106,110,78,73,December,May,58
 Q51175,Santa Maria Novella,Florence,Italy,Dec 2023–Nov 2026,99,91,112,115,117,102,89,87,104,114,89,82,December,May,35
+Q2287001,Santissima Annunziata,Florence,Italy,Dec 2023–Nov 2026,96,105,114,111,107,107,90,91,94,110,93,83,December,March,31
+Q1519975,Santo Spirito,Florence,Italy,Dec 2023–Nov 2026,98,91,117,115,126,107,94,87,105,114,79,67,December,May,59
 Q270474,Stadio Artemio Franchi,Florence,Italy,Dec 2023–Nov 2026,93,88,109,107,162,80,75,121,93,101,83,88,July,May,87
 Q51252,Uffizi,Florence,Italy,Dec 2023–Nov 2026,93,86,107,111,128,105,98,97,101,100,96,79,December,May,49
 Q913058,Vasari Corridor,Florence,Italy,Dec 2023–Nov 2026,122,106,107,104,107,87,90,91,87,82,65,151,November,December,86
@@ -311,21 +356,29 @@ Q1069457,Yoyogi National Stadium,Tokyo,Japan,Dec 2023–Nov 2026,95,83,110,110,1
 Q1204253,Yoyogi Park,Tokyo,Japan,Dec 2023–Nov 2026,114,102,129,132,112,89,88,89,87,93,88,77,December,April,55
 Q2855971,Yūshūkan,Tokyo,Japan,Dec 2023–Nov 2026,111,91,110,108,101,95,90,110,92,101,91,97,July,January,21
 Q249139,Zōjō-ji,Tokyo,Japan,Dec 2023–Nov 2026,109,93,112,112,113,90,90,84,93,104,100,100,August,May,29
+Q1807688,Aalsmeer Flower Auction,Amsterdam,Netherlands,Dec 2023–Nov 2026,105,120,121,135,115,100,82,85,81,88,88,78,December,April,57
 Q165366,Anne Frank House,Amsterdam,Netherlands,Dec 2023–Nov 2026,124,109,122,107,118,102,94,98,85,82,85,74,December,January,50
 Q1350750,Basilica of Saint Nicholas,Amsterdam,Netherlands,Dec 2023–Nov 2026,77,82,110,119,110,94,97,101,96,99,104,111,January,April,42
 Q849957,Concertgebouw,Amsterdam,Netherlands,Dec 2023–Nov 2026,131,104,112,106,107,96,90,93,82,87,95,96,September,January,49
 Q839050,Dam Square,Amsterdam,Netherlands,Dec 2023–Nov 2026,89,82,139,139,119,92,95,92,90,91,93,79,December,March,60
+Q51411,Homomonument,Amsterdam,Netherlands,Dec 2023–Nov 2026,87,96,107,108,180,99,112,92,84,95,80,60,December,May,120
 Q207109,Johan Cruyff Arena,Amsterdam,Netherlands,Dec 2023–Nov 2026,92,111,113,89,111,121,129,84,98,83,100,69,December,July,60
 Q1409805,Leidseplein,Amsterdam,Netherlands,Dec 2023–Nov 2026,66,65,72,187,142,103,117,114,95,76,82,82,February,April,122
+Q473851,National Monument,Amsterdam,Netherlands,Dec 2023–Nov 2026,67,71,98,136,137,94,92,107,162,89,76,71,January,September,95
+Q1422000,NEMO,Amsterdam,Netherlands,Dec 2023–Nov 2026,93,98,115,107,112,100,108,114,95,93,82,81,December,March,34
 Q503319,Olympic Stadium,Amsterdam,Netherlands,Dec 2023–Nov 2026,93,88,102,101,117,102,118,139,88,95,84,74,December,August,65
 Q623558,Oude Kerk,Amsterdam,Netherlands,Dec 2023–Nov 2026,91,94,103,110,115,96,103,115,102,105,86,79,December,May,36
+Q1535378,Paradiso,Amsterdam,Netherlands,Dec 2023–Nov 2026,126,105,116,101,107,85,91,91,105,101,98,75,December,January,51
 Q1853707,Portuguese Synagogue,Amsterdam,Netherlands,Dec 2023–Nov 2026,98,88,110,108,110,92,98,101,106,104,100,85,December,March,25
 Q190804,Rijksmuseum,Amsterdam,Netherlands,Dec 2023–Nov 2026,104,95,111,112,111,101,107,102,94,97,85,80,December,April,32
 Q1056152,Royal Palace of Amsterdam,Amsterdam,Netherlands,Dec 2023–Nov 2026,104,87,102,148,101,114,98,95,92,94,84,80,December,April,68
+Q3329876,Sexmuseum Amsterdam,Amsterdam,Netherlands,Dec 2023–Nov 2026,98,93,105,105,115,100,113,110,97,95,83,85,November,May,32
 Q924335,Stedelijk Museum Amsterdam,Amsterdam,Netherlands,Dec 2023–Nov 2026,96,91,115,109,105,101,100,100,94,122,89,76,December,October,46
 Q224124,Van Gogh Museum,Amsterdam,Netherlands,Dec 2023–Nov 2026,119,104,120,104,104,92,93,93,101,98,93,79,December,March,41
 Q1419691,Vondelpark,Amsterdam,Netherlands,Dec 2023–Nov 2026,96,86,138,130,121,122,114,115,78,74,69,57,December,March,81
 Q1130722,Westerkerk,Amsterdam,Netherlands,Dec 2023–Nov 2026,89,80,93,106,109,91,98,94,101,102,150,87,February,November,70
+Q1822492,Yab Yum,Amsterdam,Netherlands,Dec 2023–Nov 2026,123,112,117,88,88,105,86,125,86,94,92,84,December,August,41
+Q71922,Ziggo Dome,Amsterdam,Netherlands,Dec 2023–Nov 2026,78,90,123,110,124,105,97,87,91,110,107,79,January,May,46
 Q721152,25 de Abril Bridge,Lisbon,Portugal,Dec 2023–Nov 2026,85,89,109,119,117,107,108,110,108,103,79,68,December,April,51
 Q623228,Águas Livres Aqueduct,Lisbon,Portugal,Dec 2023–Nov 2026,82,90,98,105,122,101,125,103,117,119,75,64,December,July,61
 Q1144592,Belém Palace,Lisbon,Portugal,Dec 2023–Nov 2026,95,87,118,107,109,96,105,98,103,99,91,92,February,March,31
@@ -355,25 +408,69 @@ Q637590,Rua Augusta Arch,Lisbon,Portugal,Dec 2023–Nov 2026,89,84,103,108,113,1
 Q636780,São Jorge Castle,Lisbon,Portugal,Dec 2023–Nov 2026,78,77,108,110,125,118,118,110,114,106,75,59,December,May,66
 Q233737,Vasco da Gama Bridge,Lisbon,Portugal,Dec 2023–Nov 2026,101,90,112,107,109,95,96,108,152,92,72,66,December,September,86
 Q1756313,Vasco da Gama Tower,Lisbon,Portugal,Dec 2023–Nov 2026,86,85,113,103,108,107,115,100,103,108,88,83,December,July,32
+Q2744014,ArtScience Museum,Singapore,Singapore,Dec 2023–Nov 2026,131,116,189,105,92,80,85,78,76,88,83,77,September,March,113
+Q113800717,Bird Paradise,Singapore,Singapore,Dec 2023–Nov 2026,128,115,119,98,94,102,103,100,84,80,90,87,October,January,48
+Q1108329,Bishan Stadium,Singapore,Singapore,Dec 2023–Nov 2026,66,65,83,163,160,74,70,98,90,125,96,110,February,April,98
+Q839965,Buddha Tooth Relic Temple and Museum,Singapore,Singapore,Dec 2023–Nov 2026,116,111,110,115,110,85,96,98,89,87,88,96,June,January,31
+Q1318670,Chinatown,Singapore,Singapore,Dec 2023–Nov 2026,108,103,110,119,105,92,104,91,94,94,93,87,December,April,32
+Q3238227,City Harvest Church,Singapore,Singapore,Dec 2023–Nov 2026,112,100,109,99,106,101,105,104,101,88,87,88,November,January,25
+Q559113,Esplanade – Theatres on the Bay,Singapore,Singapore,Dec 2023–Nov 2026,107,111,120,110,96,86,113,103,94,94,85,82,December,March,38
+Q1438470,Fort Canning Hill,Singapore,Singapore,Dec 2023–Nov 2026,97,108,105,98,95,89,97,110,97,112,103,88,December,October,24
+Q630135,Gardens by the Bay,Singapore,Singapore,Dec 2023–Nov 2026,112,107,142,109,103,87,89,97,92,89,90,81,December,March,61
+Q28873239,Guoco Tower,Singapore,Singapore,Dec 2023–Nov 2026,126,99,106,105,102,89,96,102,97,96,92,89,June,January,37
+Q1018484,Haw Par Villa,Singapore,Singapore,Dec 2023–Nov 2026,109,113,102,99,90,88,97,106,98,116,96,86,December,October,30
+Q3270373,Jalan Besar Stadium,Singapore,Singapore,Dec 2023–Nov 2026,95,75,100,152,113,77,71,85,80,82,100,170,July,December,99
+Q28419359,Jewel Changi Airport,Singapore,Singapore,Dec 2023–Nov 2026,134,103,114,103,106,93,97,93,87,97,88,85,December,January,49
+Q5164818,Kwan Im Thong Hood Cho Temple,Singapore,Singapore,Dec 2023–Nov 2026,132,155,121,100,90,112,90,83,80,76,76,84,October,February,79
+Q548679,Marina Bay Sands,Singapore,Singapore,Dec 2023–Nov 2026,137,120,118,103,93,83,95,96,88,99,87,81,December,January,56
+Q6819812,Merlion Park,Singapore,Singapore,Dec 2023–Nov 2026,119,108,108,113,97,90,98,113,96,91,87,78,December,January,41
+Q6970475,National Gallery Singapore,Singapore,Singapore,Dec 2023–Nov 2026,118,107,112,112,106,88,95,99,91,97,91,83,December,January,35
+Q4201688,National Stadium,Singapore,Singapore,Dec 2023–Nov 2026,130,139,174,92,113,77,108,77,70,71,76,74,September,March,104
+Q2234723,Night Safari,Singapore,Singapore,Dec 2023–Nov 2026,100,99,114,105,108,103,105,102,84,87,91,101,September,March,30
+Q333305,One Raffles Place,Singapore,Singapore,Dec 2023–Nov 2026,101,96,99,95,97,100,104,107,98,106,95,101,April,August,12
+Q3365482,Parkview Square,Singapore,Singapore,Dec 2023–Nov 2026,126,105,109,100,89,86,96,99,94,112,97,87,June,January,40
+Q870844,Sentosa,Singapore,Singapore,Dec 2023–Nov 2026,125,92,111,105,107,96,97,99,91,98,94,86,December,January,39
+Q3046409,Singapore Botanic Gardens,Singapore,Singapore,Dec 2023–Nov 2026,102,105,171,100,100,90,94,92,91,95,85,78,December,March,93
+Q752407,Singapore Flyer,Singapore,Singapore,Dec 2023–Nov 2026,120,102,191,130,100,80,82,86,85,82,71,73,November,March,120
+Q618988,Singapore Indoor Stadium,Singapore,Singapore,Dec 2023–Nov 2026,94,90,153,98,116,96,102,99,90,104,85,74,December,March,79
+Q2709506,Singapore Zoo,Singapore,Singapore,Dec 2023–Nov 2026,111,107,122,105,106,96,106,93,88,84,89,93,October,March,38
+Q2428845,Sri Mariamman Temple,Singapore,Singapore,Dec 2023–Nov 2026,113,107,113,109,102,90,103,117,90,99,78,78,November,August,39
+Q168806,St Andrew's Cathedral,Singapore,Singapore,Dec 2023–Nov 2026,131,107,119,108,91,82,84,97,91,93,95,102,June,January,49
+Q1907146,Sultan Mosque,Singapore,Singapore,Dec 2023–Nov 2026,108,108,135,117,93,87,95,92,89,101,85,89,November,March,50
+Q843531,The Istana,Singapore,Singapore,Dec 2023–Nov 2026,94,100,93,119,180,82,87,112,86,90,81,75,December,May,105
+Q7757213,The Pinnacle@Duxton,Singapore,Singapore,Dec 2023–Nov 2026,105,94,113,95,108,93,98,95,106,101,97,95,June,March,20
+Q2158122,Thian Hock Keng Temple,Singapore,Singapore,Dec 2023–Nov 2026,110,118,104,101,97,88,103,104,94,97,92,90,June,February,30
+Q3537543,Transformers: The Ride – 3D,Singapore,Singapore,Dec 2023–Nov 2026,107,88,134,101,102,112,119,102,84,86,80,85,November,March,54
+Q1186714,Universal Studios Singapore,Singapore,Singapore,Dec 2023–Nov 2026,115,100,109,118,111,102,101,93,82,88,90,91,September,April,36
 Q631075,Arc de Triomf,Barcelona,Spain,Dec 2023–Nov 2026,86,83,104,116,127,113,106,106,98,114,81,66,December,May,61
 Q17155,Barcelona Cathedral,Barcelona,Spain,Dec 2023–Nov 2026,102,99,126,123,118,105,94,92,94,101,77,69,December,March,57
 Q159848,Camp Nou,Barcelona,Spain,Dec 2023–Nov 2026,80,89,116,165,129,80,82,80,91,103,111,73,December,April,92
 Q461371,Casa Batlló,Barcelona,Spain,Dec 2023–Nov 2026,94,89,119,122,119,108,97,90,101,107,83,73,December,April,49
 Q746333,Casa Vicens,Barcelona,Spain,Dec 2023–Nov 2026,91,86,115,126,119,100,84,83,118,106,89,83,August,April,43
+Q2160663,Church of Colònia Güell,Barcelona,Spain,Dec 2023–Nov 2026,88,81,102,119,106,100,90,90,101,114,95,112,February,April,38
+Q2288815,Columbus Monument,Barcelona,Spain,Dec 2023–Nov 2026,92,94,110,118,124,104,101,94,93,126,81,64,December,October,62
 Q275715,Estadi Olímpic Lluís Companys,Barcelona,Spain,Dec 2023–Nov 2026,81,94,140,238,137,56,65,75,76,117,73,48,December,April,190
 Q29043488,Johan Cruyff Stadium,Barcelona,Spain,Dec 2023–Nov 2026,82,74,103,102,106,80,96,101,168,115,103,69,December,September,99
+Q337522,La Monumental,Barcelona,Spain,Dec 2023–Nov 2026,91,100,117,115,116,108,103,96,105,104,79,67,December,March,50
 Q207870,La Pedrera,Barcelona,Spain,Dec 2023–Nov 2026,94,90,120,116,110,100,91,87,99,104,82,108,November,March,38
 Q2500125,Montjuïc Castle,Barcelona,Spain,Dec 2023–Nov 2026,93,86,110,123,127,111,107,98,98,107,77,65,December,May,62
+Q126453,Montjuïc Cemetery,Barcelona,Spain,Dec 2023–Nov 2026,80,87,97,106,115,102,114,115,106,120,88,69,December,October,51
 Q861252,Museu Nacional d'Art de Catalunya,Barcelona,Spain,Dec 2023–Nov 2026,96,95,104,108,117,101,98,100,100,111,92,77,December,May,40
+Q1050032,Museu Picasso,Barcelona,Spain,Dec 2023–Nov 2026,87,94,109,109,124,114,95,92,108,116,83,68,December,May,56
 Q327940,Palau de la Música Catalana,Barcelona,Spain,Dec 2023–Nov 2026,98,93,110,114,118,99,92,89,103,111,92,81,December,May,37
 Q597051,Palau Güell,Barcelona,Spain,Dec 2023–Nov 2026,83,86,105,124,116,102,87,86,108,111,83,111,January,April,41
 Q301135,Parc de la Ciutadella,Barcelona,Spain,Dec 2023–Nov 2026,106,100,111,120,121,106,99,101,94,96,76,69,December,May,52
 Q212867,Park Güell,Barcelona,Spain,Dec 2023–Nov 2026,95,92,119,124,119,110,101,93,100,101,83,64,December,April,60
+Q822881,Plaça de Catalunya,Barcelona,Spain,Dec 2023–Nov 2026,101,90,117,124,116,103,103,95,102,100,81,69,December,April,55
+Q2013874,Plaça d'Espanya,Barcelona,Spain,Dec 2023–Nov 2026,100,98,108,113,109,104,96,95,102,111,88,77,December,April,36
 Q473223,RCDE Stadium,Barcelona,Spain,Dec 2023–Nov 2026,77,80,92,118,152,157,87,93,83,87,78,96,January,June,80
+Q1519964,Royal Square,Barcelona,Spain,Dec 2023–Nov 2026,86,82,112,120,126,108,105,107,108,105,78,64,December,May,62
 Q48435,Sagrada Família,Barcelona,Spain,Dec 2023–Nov 2026,88,80,107,128,111,98,99,98,104,109,91,86,February,April,48
 Q908802,Santa Maria del Mar,Barcelona,Spain,Dec 2023–Nov 2026,97,101,115,133,111,102,99,100,90,98,85,70,December,April,63
 Q1189293,Temple Expiatori del Sagrat Cor,Barcelona,Spain,Dec 2023–Nov 2026,97,90,111,117,121,103,101,103,99,107,82,70,December,May,51
 Q336246,Torre Glòries,Barcelona,Spain,Dec 2023–Nov 2026,98,94,102,109,114,105,100,94,109,119,87,70,December,October,49
+Q7919738,Venetian Towers,Barcelona,Spain,Dec 2023–Nov 2026,94,95,103,112,109,100,102,113,97,109,85,79,December,August,34
+Q2648632,W Barcelona,Barcelona,Spain,Dec 2023–Nov 2026,85,90,110,119,117,106,108,111,93,91,92,79,December,April,40
 Q576339,Albaicín,Granada,Spain,Dec 2023–Nov 2026,101,95,112,118,118,103,91,84,104,112,84,78,December,April,40
 Q47476,Alhambra,Granada,Spain,Dec 2023–Nov 2026,104,88,102,103,133,120,122,86,90,93,80,77,December,May,56
 Q954839,Corral del Carbón,Granada,Spain,Dec 2023–Nov 2026,97,93,109,131,135,100,81,80,106,107,84,78,December,May,57
@@ -391,21 +488,32 @@ Q2842387,Sacromonte,Granada,Spain,Dec 2023–Nov 2026,114,100,138,91,102,86,95,9
 Q645670,Alfredo Di Stéfano Stadium,Madrid,Spain,Dec 2023–Nov 2026,95,100,163,125,142,98,87,69,88,84,78,72,August,March,94
 Q849711,Almudena Cathedral,Madrid,Spain,Dec 2023–Nov 2026,90,86,107,115,123,115,90,80,101,110,102,82,August,May,43
 Q164027,Bernabéu,Madrid,Spain,Dec 2023–Nov 2026,82,107,117,174,150,90,76,63,74,101,97,69,August,April,111
+Q1369462,Butarque Stadium,Madrid,Spain,Dec 2023–Nov 2026,134,121,98,123,90,75,65,99,81,85,143,86,July,November,78
+Q1046524,Casa de Campo,Madrid,Spain,Dec 2023–Nov 2026,103,101,104,117,123,97,95,96,99,96,90,81,December,May,42
+Q2916187,El Rastro,Madrid,Spain,Dec 2023–Nov 2026,82,129,168,138,125,86,65,70,95,88,82,72,July,March,103
+Q929109,Estadio Coliseum,Madrid,Spain,Dec 2023–Nov 2026,164,129,107,115,94,59,75,86,116,114,72,69,June,January,105
+Q756621,Las Ventas,Madrid,Spain,Dec 2023–Nov 2026,95,90,105,110,128,109,98,99,102,104,83,76,December,May,52
+Q3288223,Liria Palace,Madrid,Spain,Dec 2023–Nov 2026,102,85,104,125,101,85,102,80,88,129,108,91,August,October,49
 Q1369687,Metropolitano Stadium,Madrid,Spain,Dec 2023–Nov 2026,102,85,206,120,103,71,67,73,135,84,75,80,July,March,139
 Q160112,Museo del Prado,Madrid,Spain,Dec 2023–Nov 2026,110,107,113,106,110,90,81,87,92,97,101,105,July,March,32
 Q460889,Museo Nacional Centro de Arte Reina Sofía,Madrid,Spain,Dec 2023–Nov 2026,113,97,118,114,107,96,81,84,100,123,91,77,December,October,46
 Q1367970,Palace of Moncloa,Madrid,Spain,Dec 2023–Nov 2026,113,95,107,135,100,91,102,75,97,100,101,84,August,April,60
 Q604921,Palace of Zarzuela,Madrid,Spain,Dec 2023–Nov 2026,102,80,93,101,113,100,120,96,97,99,112,87,February,July,40
 Q1849031,Palacio de Cibeles,Madrid,Spain,Dec 2023–Nov 2026,88,93,107,114,123,117,81,77,110,118,95,78,August,May,46
+Q9054619,Palacio de las Cortes,Madrid,Spain,Dec 2023–Nov 2026,97,89,106,105,112,100,111,79,98,100,110,92,August,May,33
+Q1635932,Palacio Vistalegre,Madrid,Spain,Dec 2023–Nov 2026,109,115,107,106,124,74,78,69,77,99,104,137,August,December,68
 Q1131807,Parque del Buen Retiro,Madrid,Spain,Dec 2023–Nov 2026,92,91,107,117,131,108,93,88,104,107,90,72,December,May,59
 Q1537446,Plaza de Cibeles,Madrid,Spain,Dec 2023–Nov 2026,84,87,99,108,177,136,94,74,122,88,74,58,December,May,119
+Q1326261,Plaza de España,Madrid,Spain,Dec 2023–Nov 2026,81,78,106,110,162,89,84,91,124,116,97,61,December,May,101
 Q1123493,Plaza Mayor,Madrid,Spain,Dec 2023–Nov 2026,83,88,102,104,120,98,80,173,113,105,78,57,December,August,116
 Q1140634,Puerta de Alcalá,Madrid,Spain,Dec 2023–Nov 2026,98,95,109,110,129,108,95,95,101,118,82,59,December,May,70
 Q427163,Puerta del Sol,Madrid,Spain,Dec 2023–Nov 2026,107,89,108,109,112,97,92,94,105,106,86,96,November,May,26
 Q1368571,Royal Palace of El Pardo,Madrid,Spain,Dec 2023–Nov 2026,115,93,96,100,107,96,107,94,92,100,115,84,December,January,31
 Q171517,Royal Palace of Madrid,Madrid,Spain,Dec 2023–Nov 2026,102,90,110,112,116,98,101,90,99,104,98,81,December,May,35
+Q211250,Teatro Real,Madrid,Spain,Dec 2023–Nov 2026,100,94,102,92,127,86,74,72,91,93,92,176,August,December,104
 Q1140249,Temple of Debod,Madrid,Spain,Dec 2023–Nov 2026,93,95,107,111,119,101,91,88,110,113,99,74,December,May,45
 Q176251,Thyssen-Bornemisza Museum,Madrid,Spain,Dec 2023–Nov 2026,108,91,115,110,110,88,86,86,105,113,100,88,July,March,29
+Q519568,Torre Moeve,Madrid,Spain,Dec 2023–Nov 2026,110,98,112,108,113,98,92,86,95,105,94,90,August,May,27
 Q1364394,Torre Picasso,Madrid,Spain,Dec 2023–Nov 2026,92,87,89,99,99,86,89,91,143,106,91,130,June,September,57
 Q983806,Vallecas Stadium,Madrid,Spain,Dec 2023–Nov 2026,83,137,78,70,98,53,56,196,126,75,109,119,June,August,143
 Q216511,Basilica Cistern,Istanbul,Turkey,Dec 2023–Nov 2026,90,79,106,120,130,100,105,93,105,114,84,73,December,May,57
@@ -451,14 +559,19 @@ Q15961492,The Museum of Innocence,Istanbul,Turkey,Dec 2023–Nov 2026,108,98,112
 Q170495,Topkapı Palace,Istanbul,Turkey,Dec 2023–Nov 2026,98,88,109,112,111,94,98,99,103,108,92,88,February,April,24
 Q911734,Yıldız Palace,Istanbul,Turkey,Dec 2023–Nov 2026,105,92,114,109,110,88,104,108,94,99,88,89,June,March,26
 Q16471100,At the Top,Dubai,United Arab Emirates,Dec 2023–Nov 2026,140,103,108,91,89,99,92,90,90,99,100,98,May,January,51
+Q62939,Burj Al Arab,Dubai,United Arab Emirates,Dec 2023–Nov 2026,133,111,111,107,98,80,85,85,95,103,99,93,June,January,53
 Q12495,Burj Khalifa,Dubai,United Arab Emirates,Dec 2023–Nov 2026,146,109,111,108,108,88,86,91,88,91,88,86,July,January,60
 Q2384491,Dubai Fountain,Dubai,United Arab Emirates,Dec 2023–Nov 2026,141,117,123,110,97,81,74,80,85,99,95,97,July,January,67
+Q20386392,Dubai Frame,Dubai,United Arab Emirates,Dec 2023–Nov 2026,160,143,132,110,91,70,60,69,73,88,103,103,July,January,100
 Q5310547,Dubai Gold Souk,Dubai,United Arab Emirates,Dec 2023–Nov 2026,126,118,126,106,90,74,73,79,87,114,104,103,July,January,53
 Q3269086,Dubai International Financial Centre,Dubai,United Arab Emirates,Dec 2023–Nov 2026,119,95,113,99,99,133,89,86,91,94,92,91,August,June,47
+Q1133309,Dubai Mall,Dubai,United Arab Emirates,Dec 2023–Nov 2026,148,122,149,120,97,77,74,77,79,82,83,90,July,March,75
 Q2125281,Dubai Museum,Dubai,United Arab Emirates,Dec 2023–Nov 2026,154,128,115,124,99,73,67,80,81,90,95,95,July,January,87
 Q369338,Dubai World Trade Centre,Dubai,United Arab Emirates,Dec 2023–Nov 2026,184,130,107,113,101,68,73,73,88,98,90,75,June,January,116
 Q1049027,Jumeirah Emirates Towers Hotel,Dubai,United Arab Emirates,Dec 2023–Nov 2026,126,107,107,89,89,74,84,105,101,106,106,106,June,January,52
+Q2298717,Jumeirah Mosque,Dubai,United Arab Emirates,Dec 2023–Nov 2026,132,128,139,120,93,76,66,71,82,95,104,95,July,March,73
 Q22948398,Museum of the Future,Dubai,United Arab Emirates,Dec 2023–Nov 2026,164,130,111,106,96,67,64,101,83,95,96,87,July,January,100
+Q277294,Palm Jumeirah,Dubai,United Arab Emirates,Dec 2023–Nov 2026,134,125,128,131,102,79,73,79,77,89,92,92,July,January,61
 Q7590104,St. Mary's Catholic Church,Dubai,United Arab Emirates,Dec 2023–Nov 2026,93,88,121,106,84,78,97,89,83,91,103,168,June,December,90
 Q212834,20 Fenchurch Street,London,United Kingdom,Dec 2023–Nov 2026,94,135,97,91,89,85,99,139,95,105,85,86,June,August,54
 Q18602,22 Bishopsgate,London,United Kingdom,Dec 2023–Nov 2026,109,130,107,142,96,81,92,87,91,95,86,86,June,April,61

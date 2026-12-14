@@ -1,4 +1,4 @@
-# CC BY 4.0 — SightClock — https://sightclock.com/en/data/ — generated 2026-12-13
+# CC BY 4.0 — SightClock — https://sightclock.com/en/data/ — generated 2026-12-14
 qid,attraction,city,adult_price,currency,ticket_label,checked,source_url
 Q371908,Albertina,Vienna,€20.90,EUR,Albertina admission,2026-12-10,https://www.albertina.at/besuch/tickets/
 Q17310225,Allianz Stadion,Vienna,€16,EUR,"Open combined tour: Allianz Stadion and Rapideum (90 min), full price",2026-12-10,https://www.skrapid.at/stadion/stadiontour/
@@ -74,14 +74,26 @@ Q1435551,Roman Agora,Athens,€10,EUR,"Full ticket, Roman Agora",2026-12-13,http
 Q384813,Temple of Athena Nike,Athens,€30,EUR,Acropolis ticket (combined; the temple is on the Acropolis),2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2384
 Q1123019,Temple of Olympian Zeus,Athens,€20,EUR,"Full ticket, Olympieio archaeological site",2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2488
 Q1227044,Theatre of Dionysus,Athens,€30,EUR,"Combined ticket, Acropolis and its Slopes (incl. South Slope)",2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2409
+Q372376,House of Terror,Budapest,"HUF 4,000",HUF,Full-price ticket,2026-12-14,https://www.terrorhaza.hu/en/visitor-information
+Q36833,Hungarian State Opera House,Budapest,"HUF 12,000",HUF,"OperaTour, 60-minute English-language guided tour with a short concert",2026-12-14,https://www.opera.hu/en/about-us/guided-tours/operatour-8211-guided-tours-at-the-restored-opera-house/
+Q493133,Matthias Church,Budapest,"HUF 3,400",HUF,"Church ticket, adult (tower ticket separate)",2026-12-14,https://matyas-templom.hu/en/buy-tickets/
+Q1069906,Memento Park,Budapest,"HUF 3,000",HUF,Admission per person,2026-12-14,https://www.mementopark.hu/en/tickets/
+Q840886,Museum of Fine Arts,Budapest,"HUF 5,800",HUF,"Permanent exhibitions, full price",2026-12-14,https://www.szepmuveszeti.hu/belepok/
+Q39069592,Puskás Aréna,Budapest,"HUF 4,200",HUF,"Arena tour, adult (18–65), Hungarian-language guided tour",2026-12-14,https://puskasarena.com/hirek/arenatura-informaciok-2026-ban
+Q388448,Bargello,Florence,€12,EUR,Full price,2026-12-14,https://bargellomusei.it/en/museum/museo-nazionale-del-bargello
 Q573881,Basilica of San Lorenzo,Florence,€9,EUR,"Basilica complex: basilica, cloisters, treasury, Old Sacristy",2026-12-05,https://sanlorenzofirenze.it/info-visite/
+Q72786,Belvedere (Florence),Florence,€8,EUR,"Full price (over 25), summer season; online presale EUR 1",2026-12-14,https://ticketsmuseums.comune.fi.it/7_forte-belvedere/
+Q888825,Boboli Gardens,Florence,€10,EUR,Single named ticket bought on the day of entry (13 EUR if bought in advance),2026-12-05,https://www.uffizi.it/en/boboli-garden
 Q191739,Florence Cathedral,Florence,Free,EUR,"Cathedral entry is free (Dome, Bell Tower, Baptistery, Museum need a pass)",2026-12-05,https://duomo.firenze.it/en/713/tickets
 Q10855544,Galleria dell'Accademia,Florence,€20,EUR,Full price admission,2026-12-04,https://www.galleriaaccademiafirenze.it/en/tickets/
+Q13453137,Museo Nazionale di San Marco,Florence,€11,EUR,Full ticket,2026-12-14,https://www.museiitaliani.it/musei/59c352df-5739-47c0-957d-e62f0cf828bc
 Q911047,Palazzo Medici Riccardi,Florence,€10,EUR,"Full price, 2 Nov to 28 Feb",2026-12-04,https://www.palazzomediciriccardi.it/en/timetable-and-tickets/
 Q29286,Palazzo Pitti,Florence,€16,EUR,"Regular, bought on the day of the visit",2026-12-04,https://www.uffizi.it/en/tickets
 Q271928,Palazzo Vecchio,Florence,€18,EUR,"Museum, full price (Museo - intero)",2026-12-04,https://musefirenze.it/musei/museo-di-palazzo-vecchio/
+Q844337,San Miniato al Monte,Florence,Free,EUR,"Free entry, no booking needed",2026-12-14,https://sanminiatoalmonte.it/contatti/
 Q51177,Santa Croce,Florence,€10,EUR,"Full price, individual visitors",2026-12-04,https://www.santacroceopera.it/en/organise-your-visit/
 Q51175,Santa Maria Novella,Florence,€10,EUR,Full ticket,2026-12-04,https://www.smn.it/en/tickets/
+Q1519975,Santo Spirito,Florence,Free,EUR,Free entry to the basilica; Augustinian museum route EUR 2,2026-12-14,https://www.basilicasantospirito.it/visitare-la-basilica-di-santo-spirito/
 Q51252,Uffizi,Florence,€25,EUR,"Regular, bought on the day of the visit",2026-12-04,https://www.uffizi.it/en/tickets
 Q913058,Vasari Corridor,Florence,€43,EUR,"Uffizi + Vasari Corridor, bought on the day",2026-12-04,https://www.uffizi.it/en/tickets
 Q1071570,Basilica of Sant'Ambrogio,Milan,Free,EUR,"Basilica only, individual visitors: free, no ticket or booking",2026-12-07,https://www.basilicasantambrogio.it/pianifica-la-visita-new
@@ -138,14 +150,32 @@ Q215003,Belém Tower,Lisbon,€15,EUR,Belém Tower ticket,2026-12-09,https://mos
 Q211262,Calouste Gulbenkian Museum,Lisbon,€16,EUR,Museum ticket (includes the CAM collection),2026-12-09,https://gulbenkian.pt/informacoes-uteis/bilhetes/
 Q1470414,Carmo Convent,Lisbon,€7,EUR,Adult admission,2026-12-09,https://www.museuarqueologicodocarmo.pt/info_en.html
 Q805446,Christ the King,Lisbon,€10,EUR,"Monument visit (chapel, terrace, multimedia room), ages 13 and over",2026-12-09,https://cristorei.pt/visitas/bilheteira/
+Q1601019,Church of Santa Engrácia,Lisbon,€10,EUR,"Standard ticket (Bilhete normal), National Pantheon",2026-12-14,https://www.panteaonacional.gov.pt/visitar
 Q7875112,Estádio da Luz,Lisbon,€19,EUR,"Guided stadium tour (75 min), from, public price",2026-12-09,https://www.slbenfica.pt/pt-pt/loja/bilhetes/estadio-e-museu
 Q287359,Estádio José Alvalade,Lisbon,€20.90,EUR,"Stadium Tour (guided, 60 min), adult 13–64",2026-12-09,https://sportingexperience.pt/pt
 Q272781,Jerónimos Monastery,Lisbon,€18,EUR,Jerónimos Monastery ticket,2026-12-09,https://mosteirojeronimos.torrebelem.gov.pt/visitar
 Q432290,Lisbon Cathedral,Lisbon,€7,EUR,"Tourist visit, adult (upper choir, tower balcony, Treasury museum)",2026-12-09,https://www.sedelisboa.pt/bilheteira/
+Q652806,Lisbon Oceanarium,Lisbon,€25.50,EUR,"Oceanarium ticket, 13-64 years, from (varies by time slot)",2026-12-14,https://oceanario.pt/en/plan-your-visit/
+Q1776168,Monastery of São Vicente de Fora,Lisbon,€8,EUR,Adult ticket,2026-12-14,https://mosteirodesaovicentedefora.com/en/tickets/
 Q1133712,Monument of the Discoveries,Lisbon,€10,EUR,"Viewpoint, exhibition and film",2026-12-09,https://padraodosdescobrimentos.pt/bilheteira/
+Q1478288,Palace of Ajuda,Lisbon,€15,EUR,Ticket (Bilhete),2026-12-14,https://www.pnajuda.gov.pt/paginas/118103a3-visite
+Q1073173,Palace of Queluz,Lisbon,€20,EUR,"Essential Visit + Parterres, adults 18-64",2026-12-14,https://www.parquesdesintra.pt/en/plan-your-visit/opening-times-and-prices/
 Q637590,Rua Augusta Arch,Lisbon,€5,EUR,Arch viewpoint ticket,2026-12-09,https://shop.visitlisboa.com/products/the-arch-in-rua-augusta
 Q636780,São Jorge Castle,Lisbon,€17,EUR,Adult ticket,2026-12-09,https://castelodesaojorge.pt/en/plan-your-visit/choose-your-ticket/
 Q233737,Vasco da Gama Bridge,Lisbon,€3.40,EUR,"Car toll, class 1 vehicle, charged towards Lisbon only",2026-12-09,https://www.lusoponte.pt/vasco-da-gama/informacoes-gerais
+Q113800717,Bird Paradise,Singapore,SGD 49,SGD,"Single-park ticket, adult, tourist rate (regular days)",2026-12-14,https://www.mandai.com/en/tickets-and-passes/single-attractions.html
+Q839965,Buddha Tooth Relic Temple and Museum,Singapore,Free,SGD,Free entry,2026-12-14,https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/buddha-tooth-relic-temple/
+Q630135,Gardens by the Bay,Singapore,SGD 46,SGD,"Flower Dome & Cloud Forest conservatories, adult, non-resident",2026-12-14,https://www.gardensbythebay.com.sg/en/things-to-do/attractions/flower-dome.html
+Q548679,Marina Bay Sands,Singapore,SGD 35,SGD,"SkyPark Observation Deck, adult, non-peak (9:30–16:30)",2026-12-14,https://www.marinabaysands.com/attractions/skypark-observation-deck.html
+Q6970475,National Gallery Singapore,Singapore,SGD 20,SGD,"General Admission, other nationalities (standard)",2026-12-14,https://www.nationalgallery.sg/sg/en/visit/visitor-information.html
+Q2234723,Night Safari,Singapore,SGD 58,SGD,"Single-park ticket, adult, tourist rate (regular days)",2026-12-14,https://www.mandai.com/en/tickets-and-passes/single-attractions.html
+Q3046409,Singapore Botanic Gardens,Singapore,Free,SGD,Free admission,2026-12-14,https://www.nparks.gov.sg/sbg/
+Q752407,Singapore Flyer,Singapore,SGD 46,SGD,"Singapore Flyer ticket, adult 13+",2026-12-14,https://www.singaporeflyer.com/en/ticket/singapore-flyer-ticket
+Q2709506,Singapore Zoo,Singapore,SGD 49,SGD,"Single-park ticket, adult, tourist rate (regular days)",2026-12-14,https://www.mandai.com/en/tickets-and-passes/single-attractions.html
+Q2428845,Sri Mariamman Temple,Singapore,Free,SGD,Free entry,2026-12-14,https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/sri-mariamman-temple/
+Q1907146,Sultan Mosque,Singapore,Free,SGD,Free entry for visitors,2026-12-14,https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/kampong-gelam/sultan-mosque/
+Q2158122,Thian Hock Keng Temple,Singapore,Free,SGD,Free entry,2026-12-14,https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/thian-hock-keng-temple/
+Q1186714,Universal Studios Singapore,Singapore,SGD 89,SGD,"One-Day ticket, adult 13+, super-peak date (price varies by date)",2026-12-14,https://www.rwsentosa.com/en/play/universal-studios-singapore/tickets
 Q17155,Barcelona Cathedral,Barcelona,€16,EUR,"Cultural and tourist visit, individual",2026-12-08,https://catedralbcn.org/visita-turistica/horaris-visita-turistica/
 Q159848,Camp Nou,Barcelona,€28,EUR,"Museum + digital audio guide + construction viewpoint, from (varies by date)",2026-12-08,https://www.fcbarcelona.com/en/tickets/camp-nou-experience
 Q461371,Casa Batlló,Barcelona,€29,EUR,"General Visit, from (price varies by date)",2026-11-28,https://www.casabatllo.es/en/online-tickets/
@@ -188,6 +218,8 @@ Q848397,Maiden's Tower,Istanbul,€35,EUR,Maiden's Tower admission,2026-12-11,ht
 Q15961492,The Museum of Innocence,Istanbul,TRY 800,TRY,General admission,2026-12-11,https://www.masumiyetmuzesi.org/en/zi-yaret-g%C3%BCn-ve-saatleri
 Q170495,Topkapı Palace,Istanbul,"TRY 2,750",TRY,"Combined ticket for foreign visitors (palace, Hagia Irene, Harem)",2026-12-11,https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi
 Q911734,Yıldız Palace,Istanbul,TRY 900,TRY,Foreign visitors,2026-12-11,https://www.millisaraylar.gov.tr/Lokasyon/5/Yildiz-Sarayi
+Q16471100,At the Top,Dubai,AED 189,AED,"At the Top Silver ticket, levels 124 and 125",2026-12-14,https://ticket.atthetop.ae/tickets/book-tickets/
+Q12495,Burj Khalifa,Dubai,AED 189,AED,"At the Top Silver ticket, levels 124 and 125",2026-12-14,https://ticket.atthetop.ae/tickets/book-tickets/
 Q41225,Big Ben,London,£55,GBP,"Adult, guided Big Ben tour (tours from 1 August 2026)",2026-12-06,https://www.parliament.uk/visiting/visiting-and-tours/big-ben-tour/
 Q6373,British Museum,London,Free,GBP,Free entry (free timed ticket advised),2026-12-03,https://www.britishmuseum.org/visit
 Q42182,Buckingham Palace,London,£35,GBP,"Adult, State Rooms, summer 2027 (8 Jul-26 Sep), booked in advance",2026-12-06,https://www.rct.uk/visit/buckingham-palace
