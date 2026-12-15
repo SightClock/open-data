@@ -9,7 +9,7 @@
     "Official prices: observed manually on official websites; facts only (amount, currency, ticket label, date, URL)."
   ],
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T19:47:55.708Z",
+  "generated_at": "2026-12-15T15:29:45.330Z",
   "data": [
     {
       "qid": "Q371908",
@@ -3216,15 +3216,6 @@
       "lon": 139.74838
     },
     {
-      "qid": "Q1807688",
-      "name": "Aalsmeer Flower Auction",
-      "city": "Amsterdam",
-      "country": "Netherlands",
-      "url": "https://sightclock.com/en/netherlands/amsterdam/aalsmeer-flower-auction/",
-      "lat": 52.26107,
-      "lon": 4.78223
-    },
-    {
       "qid": "Q165366",
       "name": "Anne Frank House",
       "city": "Amsterdam",
@@ -3529,24 +3520,6 @@
       "url": "https://sightclock.com/en/portugal/lisbon/estadio-jose-alvalade/",
       "lat": 38.7612,
       "lon": -9.16078
-    },
-    {
-      "qid": "Q3059095",
-      "name": "Estádio José Gomes",
-      "city": "Lisbon",
-      "country": "Portugal",
-      "url": "https://sightclock.com/en/portugal/lisbon/estadio-jose-gomes/",
-      "lat": 38.75204,
-      "lon": -9.22797
-    },
-    {
-      "qid": "Q1327324",
-      "name": "Estádio Nacional",
-      "city": "Lisbon",
-      "country": "Portugal",
-      "url": "https://sightclock.com/en/portugal/lisbon/estadio-nacional/",
-      "lat": 38.70881,
-      "lon": -9.26083
     },
     {
       "qid": "Q272781",
@@ -4033,15 +4006,6 @@
       "url": "https://sightclock.com/en/spain/barcelona/casa-vicens/",
       "lat": 41.40349,
       "lon": 2.15064
-    },
-    {
-      "qid": "Q2160663",
-      "name": "Church of Colònia Güell",
-      "city": "Barcelona",
-      "country": "Spain",
-      "url": "https://sightclock.com/en/spain/barcelona/church-of-colonia-guell/",
-      "lat": 41.3638,
-      "lon": 2.02785
     },
     {
       "qid": "Q2288815",
@@ -4654,6 +4618,141 @@
       "url": "https://sightclock.com/en/spain/madrid/vallecas-stadium/",
       "lat": 40.39194,
       "lon": -3.65896
+    },
+    {
+      "qid": "Q498261",
+      "name": "Alcázar of Seville",
+      "city": "Seville",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/seville/alcazar-of-seville/",
+      "lat": 37.38443,
+      "lon": -5.99119
+    },
+    {
+      "qid": "Q1046529",
+      "name": "Casa de Pilatos",
+      "city": "Seville",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/seville/casa-de-pilatos/",
+      "lat": 37.39027,
+      "lon": -5.98699
+    },
+    {
+      "qid": "Q126844",
+      "name": "Estadio Benito Villamarín",
+      "city": "Seville",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/seville/estadio-benito-villamarin/",
+      "lat": 37.3564,
+      "lon": -5.98161
+    },
+    {
+      "qid": "Q368737",
+      "name": "Estadio de La Cartuja",
+      "city": "Seville",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/seville/estadio-de-la-cartuja/",
+      "lat": 37.41724,
+      "lon": -6.00456
+    },
+    {
+      "qid": "Q477051",
+      "name": "General Archive of the Indies",
+      "city": "Seville",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/seville/general-archive-of-the-indies/",
+      "lat": 37.38478,
+      "lon": -5.99308
+    },
+    {
+      "qid": "Q2274061",
+      "name": "Maestranza",
+      "city": "Seville",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/seville/maestranza/",
+      "lat": 37.38596,
+      "lon": -5.99841
+    },
+    {
+      "qid": "Q3087671",
+      "name": "Metropol Parasol",
+      "city": "Seville",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/seville/metropol-parasol/",
+      "lat": 37.39325,
+      "lon": -5.99188
+    },
+    {
+      "qid": "Q2163496",
+      "name": "Museum of Fine Arts of Seville",
+      "city": "Seville",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/seville/museum-of-fine-arts-of-seville/",
+      "lat": 37.39265,
+      "lon": -6.00013
+    },
+    {
+      "qid": "Q7126325",
+      "name": "Palacio de las Dueñas",
+      "city": "Seville",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/seville/palacio-de-las-duenas/",
+      "lat": 37.39472,
+      "lon": -5.98917
+    },
+    {
+      "qid": "Q2627907",
+      "name": "Parque de María Luisa",
+      "city": "Seville",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/seville/parque-de-maria-luisa/",
+      "lat": 37.37574,
+      "lon": -5.98889
+    },
+    {
+      "qid": "Q956018",
+      "name": "Plaza de España (Seville)",
+      "city": "Seville",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/seville/plaza-de-espana-seville/",
+      "lat": 37.37708,
+      "lon": -5.9869
+    },
+    {
+      "qid": "Q275429",
+      "name": "Ramón Sánchez-Pizjuán Stadium",
+      "city": "Seville",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/seville/ramon-sanchez-pizjuan-stadium/",
+      "lat": 37.38388,
+      "lon": -5.97047
+    },
+    {
+      "qid": "Q2421643",
+      "name": "Santa Cruz",
+      "city": "Seville",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/seville/santa-cruz/",
+      "lat": 37.385,
+      "lon": -5.99028
+    },
+    {
+      "qid": "Q231606",
+      "name": "Seville Cathedral",
+      "city": "Seville",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/seville/seville-cathedral/",
+      "lat": 37.38574,
+      "lon": -5.9931
+    },
+    {
+      "qid": "Q943873",
+      "name": "Torre del Oro",
+      "city": "Seville",
+      "country": "Spain",
+      "url": "https://sightclock.com/en/spain/seville/torre-del-oro/",
+      "lat": 37.38246,
+      "lon": -5.9963
     },
     {
       "qid": "Q216511",

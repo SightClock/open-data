@@ -1,4 +1,4 @@
-# CC BY 4.0 — SightClock — https://sightclock.com/en/data/ — generated 2026-12-14
+# CC BY 4.0 — SightClock — https://sightclock.com/en/data/ — generated 2026-12-15
 qid,attraction,city,score_version,january,february,march,april,may,june,july,august,september,october,november,december
 Q371908,Albertina,Vienna,wtg-1,66,88,69,71,55,83,78,65,73,66,75,59
 Q17310225,Allianz Stadion,Vienna,wtg-1,75,90,52,62,71,89,72,46,83,80,84,61
@@ -356,7 +356,6 @@ Q1069457,Yoyogi National Stadium,Tokyo,wtg-1,72,82,63,63,51,79,70,62,73,72,63,92
 Q1204253,Yoyogi Park,Tokyo,wtg-1,56,66,47,46,54,84,81,80,78,77,78,94
 Q2855971,Yūshūkan,Tokyo,wtg-1,58,75,63,65,63,79,80,63,74,70,75,78
 Q249139,Zōjō-ji,Tokyo,wtg-1,60,73,61,61,53,83,80,85,73,68,68,75
-Q1807688,Aalsmeer Flower Auction,Amsterdam,wtg-1,50,58,50,46,51,75,90,88,91,68,68,68
 Q165366,Anne Frank House,Amsterdam,wtg-1,34,68,49,65,49,73,80,77,88,73,70,72
 Q1350750,Basilica of Saint Nicholas,Amsterdam,wtg-1,90,90,59,55,55,80,78,74,78,76,72,58
 Q849957,Concertgebouw,Amsterdam,wtg-1,46,72,58,66,58,78,83,81,90,86,79,71
@@ -391,8 +390,6 @@ Q1601019,Church of Santa Engrácia,Lisbon,wtg-1,65,85,58,66,57,70,71,71,74,69,79
 Q7875112,Estádio da Luz,Lisbon,wtg-1,77,73,50,79,43,68,76,80,69,75,90,85
 Q1370811,Estádio do Restelo,Lisbon,wtg-1,85,50,63,71,50,82,77,85,89,67,71,81
 Q287359,Estádio José Alvalade,Lisbon,wtg-1,92,87,53,70,43,79,93,89,81,61,51,82
-Q3059095,Estádio José Gomes,Lisbon,wtg-1,55,73,60,85,86,91,68,46,78,77,75,65
-Q1327324,Estádio Nacional,Lisbon,wtg-1,94,90,65,77,43,46,65,96,96,93,92,89
 Q272781,Jerónimos Monastery,Lisbon,wtg-1,82,83,49,58,47,67,74,74,69,67,89,89
 Q432290,Lisbon Cathedral,Lisbon,wtg-1,76,83,56,58,53,72,78,70,65,62,86,89
 Q652806,Lisbon Oceanarium,Lisbon,wtg-1,69,73,48,65,63,70,72,70,74,76,87,87
@@ -447,7 +444,6 @@ Q17155,Barcelona Cathedral,Barcelona,wtg-1,66,76,50,56,56,71,80,78,80,70,90,89
 Q159848,Camp Nou,Barcelona,wtg-1,84,84,58,50,47,92,90,88,83,69,62,86
 Q461371,Casa Batlló,Barcelona,wtg-1,73,84,55,57,55,68,78,80,74,65,85,86
 Q746333,Casa Vicens,Barcelona,wtg-1,75,87,59,53,55,75,88,85,60,66,80,78
-Q2160663,Church of Colònia Güell,Barcelona,wtg-1,78,91,70,59,66,75,83,80,74,60,75,54
 Q2288815,Columbus Monument,Barcelona,wtg-1,74,80,63,60,51,72,74,76,81,50,87,89
 Q275715,Estadi Olímpic Lluís Companys,Barcelona,wtg-1,83,80,46,50,46,100,100,92,95,57,94,89
 Q29043488,Johan Cruyff Stadium,Barcelona,wtg-1,83,97,69,73,66,92,78,70,50,59,69,89
@@ -516,6 +512,21 @@ Q176251,Thyssen-Bornemisza Museum,Madrid,wtg-1,61,83,59,67,63,85,87,83,71,60,71,
 Q519568,Torre Moeve,Madrid,wtg-1,59,77,61,68,60,77,61,62,79,67,76,72
 Q1364394,Torre Picasso,Madrid,wtg-1,74,86,80,76,72,87,63,58,50,66,79,39
 Q983806,Vallecas Stadium,Madrid,wtg-1,82,50,90,100,73,100,79,25,53,92,64,48
+Q498261,Alcázar of Seville,Seville,wtg-1,70,77,60,66,52,58,67,65,73,52,76,84
+Q1046529,Casa de Pilatos,Seville,wtg-1,75,81,46,51,48,65,77,73,78,48,77,84
+Q126844,Estadio Benito Villamarín,Seville,wtg-1,67,63,55,50,46,79,79,58,50,86,96,72
+Q368737,Estadio de La Cartuja,Seville,wtg-1,93,90,89,50,84,73,72,64,50,86,84,69
+Q477051,General Archive of the Indies,Seville,wtg-1,65,78,60,67,62,59,69,58,73,58,76,76
+Q2274061,Maestranza,Seville,wtg-1,77,80,58,50,46,57,67,70,78,55,79,85
+Q3087671,Metropol Parasol,Seville,wtg-1,73,71,57,58,51,57,71,73,67,50,80,89
+Q2163496,Museum of Fine Arts of Seville,Seville,wtg-1,58,65,46,67,64,67,73,74,83,49,77,80
+Q7126325,Palacio de las Dueñas,Seville,wtg-1,72,80,54,50,58,67,65,71,88,47,70,79
+Q2627907,Parque de María Luisa,Seville,wtg-1,69,72,46,50,50,58,70,72,77,60,85,89
+Q956018,Plaza de España (Seville),Seville,wtg-1,75,78,53,58,46,64,76,69,63,60,79,88
+Q275429,Ramón Sánchez-Pizjuán Stadium,Seville,wtg-1,68,68,67,50,46,72,70,68,81,73,96,78
+Q2421643,Santa Cruz,Seville,wtg-1,63,75,47,54,55,62,71,68,73,64,90,81
+Q231606,Seville Cathedral,Seville,wtg-1,65,81,60,60,56,80,88,85,81,50,82,75
+Q943873,Torre del Oro,Seville,wtg-1,67,71,54,61,55,59,74,69,77,53,78,82
 Q216511,Basilica Cistern,Istanbul,wtg-1,80,93,59,55,35,75,67,77,71,60,88,98
 Q14914703,Beşiktaş Stadium,Istanbul,wtg-1,81,90,73,84,35,68,80,48,72,83,89,93
 Q794349,Beylerbeyi Palace,Istanbul,wtg-1,73,80,55,60,51,78,75,68,75,68,87,87

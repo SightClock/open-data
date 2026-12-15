@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "SightClock open data: least busy months and official ticket prices of tourist attractions"
+authors:
+  - name: "SightClock"
+    website: "https://sightclock.com/en/"
+doi: "10.5281/zenodo.25166229"
+url: "https://sightclock.com/en/data/"
+repository-code: "https://github.com/SightClock/open-data"
+license: CC-BY-4.0
+date-released: "2026-12-15"
+version: "2026-12-15"
+abstract: "Monthly online interest (English Wikipedia page views), when-to-go scores and observed official adult ticket prices for 670 tourist attractions in 22 cities, identified by Wikidata ids."
+keywords:
+  - tourism
+  - travel
+  - tourist attractions
+  - best time to visit
+  - least busy months
+  - crowds
+  - ticket prices
+  - museums
+  - wikipedia pageviews
+  - wikidata

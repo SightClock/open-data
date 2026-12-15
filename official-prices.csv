@@ -1,4 +1,4 @@
-# CC BY 4.0 — SightClock — https://sightclock.com/en/data/ — generated 2026-12-14
+# CC BY 4.0 — SightClock — https://sightclock.com/en/data/ — generated 2026-12-15
 qid,attraction,city,adult_price,currency,ticket_label,checked,source_url
 Q371908,Albertina,Vienna,€20.90,EUR,Albertina admission,2026-12-10,https://www.albertina.at/besuch/tickets/
 Q17310225,Allianz Stadion,Vienna,€16,EUR,"Open combined tour: Allianz Stadion and Rapideum (90 min), full price",2026-12-10,https://www.skrapid.at/stadion/stadiontour/
@@ -50,18 +50,25 @@ Q162111,Alte Nationalgalerie,Berlin,€16,EUR,"Day ticket, Alte Nationalgalerie"
 Q156722,Altes Museum,Berlin,€14,EUR,"Day ticket, Altes Museum",2026-12-11,https://www.smb.museum/en/museums-institutions/altes-museum/plan-your-visit/prices-tickets/
 Q154563,Berlin Cathedral,Berlin,€15,EUR,"Standard ticket, incl. audio guide",2026-12-11,https://www.berlinerdom.de/besuchen-wissen/service/besucherservice/
 Q390508,Berlin-Hohenschönhausen Memorial,Berlin,€9,EUR,Public guided tour of the former Stasi prison (visits only with a tour),2026-12-11,https://www.stiftung-hsh.de/ihr-besuch/faq
+Q312576,Berlin State Opera,Berlin,€15,EUR,Guided tour through the opera house and stage area (approx. 1.5 h),2026-12-15,https://www.staatsoper-berlin.de/en/veranstaltungen/guided-tour.3686/
+Q154987,Berlin Victory Column,Berlin,€4.50,EUR,"Viewing platform (285 steps), cash only",2026-12-15,https://www.visitberlin.de/en/siegessaule
 Q154828,Berlin Zoo,Berlin,€25,EUR,"Adult (16+), zoo only, bought at the ticket office",2026-12-11,https://www.zoo-berlin.de/de/tickets-service/tickets-preise
 Q157825,Bode Museum,Berlin,€14,EUR,"Day ticket, Bode Museum",2026-12-11,https://www.smb.museum/en/museums-institutions/bode-museum/plan-your-visit/prices-tickets/
 Q573322,DDR Museum,Berlin,€13.90,EUR,Adult ticket,2026-12-11,https://www.ddr-museum.de/en/visit
 Q151356,Fernsehturm Berlin,Berlin,€20,EUR,"Standard ticket, observation deck, from (online price)",2026-12-11,https://tv-turm.de/ticket-bundles/
+Q95517,Gedenkstätte Berliner Mauer,Berlin,Free,EUR,Free admission,2026-12-15,https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/visit/information
 Q20196262,Humboldt Forum,Berlin,€9,EUR,Standard exhibition ticket (Ethnological and Asian Art collections),2026-12-11,https://www.humboldtforum.org/en/visit/prices-and-tickets/
 Q157003,Jewish Museum Berlin,Berlin,Free,EUR,Core exhibition: free entry (time-slot ticket),2026-12-11,https://www.jmberlin.de/en/planning-your-visit
 Q160700,Memorial to the Murdered Jews of Europe,Berlin,Free,EUR,Free entry (Field of Stelae and Information Centre),2026-12-11,https://www.stiftung-denkmal.de/en/memorials/memorial-to-the-murdered-jews-of-europe/
+Q233098,Museum für Naturkunde Berlin,Berlin,€11,EUR,Adult single ticket,2026-12-15,https://www.museumfuernaturkunde.berlin/en/plan-your-visit/
+Q32659772,Neue Nationalgalerie,Berlin,€20,EUR,"Museum ticket, all exhibitions",2026-12-15,https://www.smb.museum/en/museums-institutions/neue-nationalgalerie/plan-your-visit/prices-tickets/
 Q157316,Neues Museum,Berlin,€14,EUR,"Day ticket, Neues Museum",2026-12-11,https://www.smb.museum/en/museums-institutions/neues-museum/plan-your-visit/prices-tickets/
-Q151374,Olympiastadion,Berlin,€17,EUR,Highlight Tour (1-hour guided stadium tour),2026-12-11,https://olympiastadion.berlin/fuehrungen/highlight-tour/
+Q151374,Olympiastadion,Berlin,€11,EUR,"Stadium visit, self-guided (adults)",2026-12-15,https://olympiastadion.berlin/en/visit/
 Q151897,Reichstag building,Berlin,Free,EUR,"Dome and roof terrace: free entry, advance registration required",2026-12-11,https://www.bundestag.de/en/visittheBundestag/dome/registration-245686
 Q154996,Schloss Charlottenburg,Berlin,€12,EUR,Old Palace (Altes Schloss) ticket,2026-12-11,https://www.spsg.de/schloesser-gaerten/objekt/schloss-charlottenburg-altes-schloss/
 Q749172,Stadion An der Alten Försterei,Berlin,€12,EUR,"Public stadium tour (90 minutes), full price",2026-12-11,https://www.altefoersterei.berlin/de/stadion/stadionfuehrung-xcFo
+Q170123,St. Hedwig's Cathedral,Berlin,Free,EUR,Free entry,2026-12-15,https://www.hedwigs-kathedrale.de/besuchen/
+Q2402748,Tempelhofer Feld,Berlin,Free,EUR,Free admission (public park),2026-12-15,https://www.tempelhoferfeld.de/en/service-infos/plan-your-visit/
 Q819081,Topography of Terror,Berlin,Free,EUR,Free admission,2026-12-11,https://www.topographie.de/en/
 Q131013,Acropolis of Athens,Athens,€30,EUR,"Full ticket, Acropolis and its Slopes",2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2384
 Q395367,Ancient Agora of Athens,Athens,€20,EUR,"Full ticket, site and museum of the Ancient Agora",2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2485
@@ -74,12 +81,17 @@ Q1435551,Roman Agora,Athens,€10,EUR,"Full ticket, Roman Agora",2026-12-13,http
 Q384813,Temple of Athena Nike,Athens,€30,EUR,Acropolis ticket (combined; the temple is on the Acropolis),2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2384
 Q1123019,Temple of Olympian Zeus,Athens,€20,EUR,"Full ticket, Olympieio archaeological site",2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2488
 Q1227044,Theatre of Dionysus,Athens,€30,EUR,"Combined ticket, Acropolis and its Slopes (incl. South Slope)",2026-12-06,http://odysseus.culture.gr/h/3/eh355.jsp?obj_id=2409
+Q623345,Aquincum,Budapest,"HUF 3,000",HUF,"Aquincum Museum and Archaeological Park, adult",2026-12-14,https://www.aquincum.hu/en/latogatoknak/hasznos-informaciok/jegyarak/
+Q288130,Fiume Road Graveyard,Budapest,Free,HUF,Free entry during opening hours,2026-12-14,https://fiumeiutisirkert.nori.gov.hu/
 Q372376,House of Terror,Budapest,"HUF 4,000",HUF,Full-price ticket,2026-12-14,https://www.terrorhaza.hu/en/visitor-information
+Q914141,Hungarian National Museum,Budapest,"HUF 3,500",HUF,"Permanent exhibitions, full price",2026-12-14,https://mnm.hu/en/tickets
 Q36833,Hungarian State Opera House,Budapest,"HUF 12,000",HUF,"OperaTour, 60-minute English-language guided tour with a short concert",2026-12-14,https://www.opera.hu/en/about-us/guided-tours/operatour-8211-guided-tours-at-the-restored-opera-house/
 Q493133,Matthias Church,Budapest,"HUF 3,400",HUF,"Church ticket, adult (tower ticket separate)",2026-12-14,https://matyas-templom.hu/en/buy-tickets/
 Q1069906,Memento Park,Budapest,"HUF 3,000",HUF,Admission per person,2026-12-14,https://www.mementopark.hu/en/tickets/
 Q840886,Museum of Fine Arts,Budapest,"HUF 5,800",HUF,"Permanent exhibitions, full price",2026-12-14,https://www.szepmuveszeti.hu/belepok/
 Q39069592,Puskás Aréna,Budapest,"HUF 4,200",HUF,"Arena tour, adult (18–65), Hungarian-language guided tour",2026-12-14,https://puskasarena.com/hirek/arenatura-informaciok-2026-ban
+Q194783,Széchenyi thermal bath,Budapest,"HUF 13,200",HUF,"Entry with locker, Monday to Thursday (Fri/weekend and peak days cost more)",2026-12-14,https://www.szechenyifurdo.hu/arak-2026
+Q1092030,Vajdahunyad Castle,Budapest,"HUF 3,600",HUF,"Museum of Agriculture in the castle, adult (tower visits separate)",2026-12-14,https://www.mezogazdasagimuzeum.hu/informaciok/jegyarak
 Q388448,Bargello,Florence,€12,EUR,Full price,2026-12-14,https://bargellomusei.it/en/museum/museo-nazionale-del-bargello
 Q573881,Basilica of San Lorenzo,Florence,€9,EUR,"Basilica complex: basilica, cloisters, treasury, Old Sacristy",2026-12-05,https://sanlorenzofirenze.it/info-visite/
 Q72786,Belvedere (Florence),Florence,€8,EUR,"Full price (over 25), summer season; online presale EUR 1",2026-12-14,https://ticketsmuseums.comune.fi.it/7_forte-belvedere/
@@ -207,6 +219,15 @@ Q1368571,Royal Palace of El Pardo,Madrid,€9,EUR,"Basic price, mandatory guided
 Q171517,Royal Palace of Madrid,Madrid,€18,EUR,Basic price,2026-12-09,https://www.patrimonionacional.es/en/visita/royal-palace-madrid
 Q1140249,Temple of Debod,Madrid,Free,EUR,Free entry; advance booking recommended,2026-12-09,https://www.madrid.es/portales/munimadrid/es/Inicio/Cultura-ocio-y-deporte/Cultura-y-ocio/Templo-de-Debod/?vgnextfmt=default&vgnextoid=13b432df1d51c010VgnVCM2000000c205a0aRCRD&vgnextchannel=c937f073808fe410VgnVCM2000000c205a0aRCRD&idCapitulo=5518208&rm=46caa0d03aa8b010VgnVCM100000d90ca8c0RCRD
 Q176251,Thyssen-Bornemisza Museum,Madrid,€14,EUR,General ticket,2026-12-09,https://www.museothyssen.org/en/visit/opening-hours-prices
+Q498261,Alcázar of Seville,Seville,€15.50,EUR,General admission (Entrada General),2026-12-15,https://alcazarsevilla.org/prepara-la-visita/
+Q1046529,Casa de Pilatos,Seville,€12,EUR,"Main floor (Planta Principal), guide or audio guide included",2026-12-15,https://fundacionmedinaceli.org/monumentos/casa-de-pilatos/
+Q477051,General Archive of the Indies,Seville,Free,EUR,"Free entry, no booking needed",2026-12-15,https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/agi/visitas.html
+Q2274061,Maestranza,Seville,€12,EUR,"General ticket, bullring and museum visit",2026-12-15,https://visitaplazadetorosdesevilla.com/en/timetables-and-prices/
+Q3087671,Metropol Parasol,Seville,€16,EUR,"Standard ticket, from (viewpoint, film and light show)",2026-12-15,https://setasdesevilla.com/experiencia-general
+Q2163496,Museum of Fine Arts of Seville,Seville,€1.50,EUR,General admission (visitors from outside the EU),2026-12-15,https://www.museosdeandalucia.es/web/museodebellasartesdesevilla/informacion-general
+Q7126325,Palacio de las Dueñas,Seville,€15,EUR,General visit with audio guide,2026-12-15,https://www.lasduenas.es/info-al-visitante
+Q275429,Ramón Sánchez-Pizjuán Stadium,Seville,€14,EUR,"Stadium tour, individual ticket with free audio guide, from",2026-12-15,https://sevillafc.es/tour-sevillafc
+Q943873,Torre del Oro,Seville,€3,EUR,"General admission, Naval Museum",2026-12-15,https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/cienciaorgano/prefLang-en/01cienciamuseo--09museosfiliales--05museotoro
 Q216511,Basilica Cistern,Istanbul,"TRY 2,250",TRY,"Basilica Cistern e-ticket, valid 30 days",2026-12-11,https://yerebatansarnici.gov.tr/en/buy-ticket/
 Q794349,Beylerbeyi Palace,Istanbul,TRY 800,TRY,Foreign visitors,2026-12-11,https://www.millisaraylar.gov.tr/Lokasyon/4/Beylerbeyi-Sarayi
 Q274141,Dolmabahçe Palace,Istanbul,"TRY 2,000",TRY,"Foreign visitors: Selamlık, Harem and Painting Museum together",2026-12-11,https://www.millisaraylar.gov.tr/Lokasyon/3/Dolmabahce-Sarayi
@@ -215,18 +236,32 @@ Q736676,Hagia Irene,Istanbul,"TRY 1,050",TRY,"Hagia Irene ticket, foreign visit
 Q636978,Istanbul Archaeology Museums,Istanbul,€15,EUR,Museum admission,2026-12-11,https://muze.gov.tr/muze-detay?SectionId=IAR01&DistId=IAR
 Q1721042,Kafes,Istanbul,"TRY 1,050",TRY,"Inside only with the Topkapı Palace Harem ticket, foreign visitors",2026-12-11,https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi
 Q848397,Maiden's Tower,Istanbul,€35,EUR,Maiden's Tower admission,2026-12-11,https://muze.gov.tr/muze-detay?sectionId=KZK02&distId=MRK
+Q90801,Rumelihisarı,Istanbul,€6,EUR,Rumeli Fortress Museum admission,2026-12-15,https://muze.gov.tr/muze-detay?SectionId=HIS01&DistId=MRK
 Q15961492,The Museum of Innocence,Istanbul,TRY 800,TRY,General admission,2026-12-11,https://www.masumiyetmuzesi.org/en/zi-yaret-g%C3%BCn-ve-saatleri
 Q170495,Topkapı Palace,Istanbul,"TRY 2,750",TRY,"Combined ticket for foreign visitors (palace, Hagia Irene, Harem)",2026-12-11,https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi
 Q911734,Yıldız Palace,Istanbul,TRY 900,TRY,Foreign visitors,2026-12-11,https://www.millisaraylar.gov.tr/Lokasyon/5/Yildiz-Sarayi
 Q16471100,At the Top,Dubai,AED 189,AED,"At the Top Silver ticket, levels 124 and 125",2026-12-14,https://ticket.atthetop.ae/tickets/book-tickets/
 Q12495,Burj Khalifa,Dubai,AED 189,AED,"At the Top Silver ticket, levels 124 and 125",2026-12-14,https://ticket.atthetop.ae/tickets/book-tickets/
+Q212834,20 Fenchurch Street,London,Free,GBP,"Sky Garden: free ticket, booked online (released weekly, up to 3 weeks ahead)",2026-12-15,https://skygarden.london/visit/how-to-visit-2-2/
+Q18602,22 Bishopsgate,London,Free,GBP,"Horizon 22 viewing gallery: free ticket, booked online",2026-12-15,https://horizon22.co.uk/visit
+Q653858,Barbican Centre,London,Free,GBP,Free entry to the building and foyers; events and exhibitions ticketed,2026-12-15,https://www.barbican.org.uk/your-visit/general-info/opening-hours
 Q41225,Big Ben,London,£55,GBP,"Adult, guided Big Ben tour (tours from 1 August 2026)",2026-12-06,https://www.parliament.uk/visiting/visiting-and-tours/big-ben-tour/
 Q6373,British Museum,London,Free,GBP,Free entry (free timed ticket advised),2026-12-03,https://www.britishmuseum.org/visit
 Q42182,Buckingham Palace,London,£35,GBP,"Adult, State Rooms, summer 2027 (8 Jul-26 Sep), booked in advance",2026-12-06,https://www.rct.uk/visit/buckingham-palace
+Q171255,Cutty Sark,London,£22,GBP,Adult (16+),2026-12-15,https://www.rmg.co.uk/plan-your-visit/tickets-prices
+Q163995,Emirates Stadium,London,£34,GBP,"Stadium Tour (self-guided, museum included), adult, from",2026-12-15,https://arsenaldirect.arsenal.com/tour/emirates-stadium-tour
+Q757178,HMS Belfast,London,£26.80,GBP,"Adult, standard ticket, 2 Sep 2026 to 31 Mar 2027",2026-12-15,https://www.iwm.org.uk/visits/hms-belfast/booking
+Q207385,Kensington Palace,London,£16,GBP,"Adult (18-64), 25 Nov 2026 to 3 Jan 2027, with Victoria's Countryside Christmas",2026-12-15,https://www.hrp.org.uk/kensington-palace/visit/tickets-and-prices/
+Q188617,Kew Gardens,London,£17,GBP,"Adult, off-peak (1 Nov to 31 Jan), online (£20 at the gate)",2026-12-15,https://www.kew.org/kew-gardens/visit-kew-gardens/tickets
 Q160659,London Eye,London,£29,GBP,"Standard, online from (walk-up £39)",2026-12-03,https://www.londoneye.com/tickets-and-prices/entry-tickets/
+Q186309,Madame Tussauds,London,£27,GBP,"Standard ticket, adult, online from (walk-up £39)",2026-12-15,https://www.madametussauds.com/london/tickets-prices/ways-to-visit/general-admission/
+Q309388,Natural History Museum,London,Free,GBP,Free entry; free ticket can be booked; paid exhibitions extra,2026-12-15,https://www.nhm.ac.uk/visit.html
 Q173882,St Paul's Cathedral,London,£27,GBP,"Adults 18+, Mon-Sat sightseeing",2026-12-03,https://www.stpauls.co.uk/ticket-types-and-prices
+Q193375,Tate Modern,London,Free,GBP,Free admission; exhibitions charge,2026-12-15,https://www.tate.org.uk/visit/tate-modern
 Q18536,The Shard,London,£28,GBP,"Standard (13+), from",2026-12-03,https://www.theviewfromtheshard.com/ticket-types/
+Q83125,Tower Bridge,London,£18,GBP,"Adult (18+), entry to the towers, walkways and Engine Rooms",2026-12-15,https://www.towerbridge.org.uk/whats-on/entry-to-tower-bridge
 Q62378,Tower of London,London,£38,GBP,"Adult (18-64), day ticket",2026-12-03,https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/
+Q213322,Victoria and Albert Museum,London,Free,GBP,Free admission; some exhibitions charge,2026-12-15,https://www.vam.ac.uk/south-kensington
 Q5933,Westminster Abbey,London,£32,GBP,"Adults, general admission",2026-12-03,https://www.westminster-abbey.org/visit-us/opening-times-and-prices/
 Q217717,American Museum of Natural History,New York,US$37,USD,"General admission, adult, visitors from outside New York State",2026-12-11,https://www.amnh.org/plan-your-visit
 Q9188,Empire State Building,New York,US$46,USD,"86th Floor Observation Deck, from (price varies by date)",2026-12-05,https://www.esbnyc.com/buy-tickets
