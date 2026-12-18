@@ -47,6 +47,8 @@ Attractions are identified by their Wikidata id (`qid`), so the files join with 
 
 ## Method in short
 
+Full method, formulas and versions: [METHODOLOGY.md](METHODOLOGY.md); changes: [CHANGELOG.md](CHANGELOG.md).
+
 - **Online interest** is not footfall. It is how often people open the attraction's English Wikipedia article, a public proxy for attention that is available for every attraction in the same way. Details: <https://sightclock.com/en/methodology/attention-index/>.
 - **Official prices** are observed by a person or an agent viewing the public page of the official website; every row has its date and URL. Prices change — check the source before relying on a number. Details: <https://sightclock.com/en/methodology/how-we-check-prices/>.
 
